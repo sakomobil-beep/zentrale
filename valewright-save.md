@@ -137,3 +137,5 @@
 - 28.11.2026, 21:45 · Alpha 0.0.0.4.34: builder._umschlag_panel, Umschlag.pick überspringt paused.
 - 28.11.2026, 22:00 · Alpha 0.0.0.4.34: terrain._ground_color grüner + Berge dunkler (mh>4), ground.gdshader Bergstruktur (mtn-Maske über Sättigung); decor.MAX_PLOTS 5. Offen: Hopfen an Stangen (Hopfengarten) – Vorschlag an Kingman.
 - 28.11.2026, 22:15 · Alpha 0.0.0.4.34: Räucherei-Rezept fisch + bretter (RECIPE_IN, REC, game.json io).
+
+- 28.11.2026 22:25 – Alpha 0.0.0.4.35: Wurst raus (Metzger nur Schinken), im Hinterkopf behalten.
