@@ -139,3 +139,4 @@
 - 28.11.2026, 22:15 · Alpha 0.0.0.4.34: Räucherei-Rezept fisch + bretter (RECIPE_IN, REC, game.json io).
 
 - 28.11.2026 22:25 – Alpha 0.0.0.4.35: Wurst raus (Metzger nur Schinken), im Hinterkopf behalten.
+- 28.11.2026 22:35 – Alpha 0.0.0.4.36: Nächster Verbrauch je Ware im Hausfenster.
