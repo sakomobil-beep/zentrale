@@ -2362,7 +2362,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br>28.11.2026, 21:25 Uhr<b>26.11.2026, 20:25 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br>28.11.2026, 21:35 Uhr<b>26.11.2026, 20:25 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -3454,7 +3454,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 body.dark #spiel .sgTag{background:#1f3a22;color:#a8e0a0}body.dark #spiel .sgTag.o{background:#4a3a10;color:#f3d48a}
 #spiel svg text{font-family:inherit}
 </style>
-<div class="sgHero"><div><h2>🎮 Spielentwicklung</h2><div style="font-size:20px;font-weight:700">⚒️ Odenforge</div><div style="opacity:.85">Kingmans Spieleschmiede · Stand: <b id="sgStand">Alpha 0.0.0.4.30 · 28.11.2026, 21:25 Uhr</b></div></div>
+<div class="sgHero"><div><h2>🎮 Spielentwicklung</h2><div style="font-size:20px;font-weight:700">⚒️ Odenforge</div><div style="opacity:.85">Kingmans Spieleschmiede · Stand: <b id="sgStand">Alpha 0.0.0.4.31 · 28.11.2026, 21:35 Uhr</b></div></div>
 <div><a class="sgBtn" href="https://sakomobil-beep.github.io/odenwaldsiedler/" target="_blank" rel="noopener">▶ Valewright spielen (Browser)</a><a class="sgBtn alt" href="https://sakomobil-beep.github.io/valewright/" target="_blank" rel="noopener">🧪 Godot-Version</a><a class="sgBtn alt" href="https://odenforge.itch.io/" target="_blank" rel="noopener">🕹️ itch.io</a></div></div>
 
 <div class="card"><h3 style="margin-top:0">🧠 valewright-save</h3>
@@ -3502,6 +3502,7 @@ body.dark #spiel .sgTag{background:#1f3a22;color:#a8e0a0}body.dark #spiel .sgTag
 <li><b>28.11.2026, 20:55 Uhr · Alpha 0.0.0.4.28</b> – Bäume am Bauplatz: verschwinden jetzt zuverlässig (wachsende Setzlinge setzten sich vorher durch ihre laufende Wachstums-Animation wieder hin; der Förster pflanzt auch keine bereits angelegten Bäume mehr auf einen inzwischen bebauten Platz) und im etwas größeren Umkreis (+2,5 m statt +1,2 m, damit keine Baumkronen ins Gebäude ragen). Gras: wird früher nachgestreut (nach 9 m statt 14 m Kamerafahrt) und mit mehr Rechenzeit pro Bild (7 ms statt 4 ms) – kommt deutlich schneller.</li>
 <li><b>28.11.2026, 21:15 Uhr · Alpha 0.0.0.4.29</b> – Lagergrenzen (Mischung aus automatisch und einstellbar): Betriebe pausieren, sobald im Lager genug liegt. Automatisch: Baustoffe (Stämme, Bretter, Stein, Ziegel) 50 + was offene Baustellen noch brauchen, alle anderen Waren 60 (vorher Baustoffe fest 250). Im Haupthaus neuer Reiter „⚖️ Grenzen“: je Ware Vorrat/Grenze mit Balken, −10/+10 für eine eigene Grenze, „Auto“ schaltet zurück; wird mitgespeichert. Pausierende Betriebe zeigen „📦 ⏸“ über dem Dach.</li>
 <li><b>28.11.2026, 21:25 Uhr · Alpha 0.0.0.4.30</b> – Wohnhäuser verbrauchen je Ware in eigenem Takt (Prüfung weiter alle 1½ Min.): Essen und Wasser alle 3 Min., Bier und Wein alle 4½ Min., Kleidung, Schmuck und Kuchen alle 6 Min. Pause vor dem Haus: Jeder Betrieb mit Arbeitsablauf hat einen Holzschemel neben der Tür; hat der Arbeiter nichts zu tun (Rohstoffe fehlen, Lager voll, pausiert), setzt er sich darauf und liest Zeitung, raucht Pfeife (Rauchwölkchen) oder döst („z z“) – im Wechsel; geht die Arbeit weiter, steht er auf. Der Arbeiter bleibt dabei fest seinem Gebäude zugeordnet.</li>
+<li><b>28.11.2026, 21:35 Uhr · Alpha 0.0.0.4.31</b> – Spieltempo (Variante A): „Normal“ läuft jetzt so ruhig wie bisher „Gemütlich“ – Herstellung, Bauen, Wachstum und Hausbedarf dauern 40 % länger, die Figuren laufen gleich schnell. „Gemütlich“ ist noch etwas ruhiger (×1,8), „Schnell“ bleibt unverändert (auch fürs Tutorial).</li>
 <li><b>27.11.2026, 19:55 Uhr</b> – Gedächtnisdatei <b>valewright-save</b> angelegt (valewright-save.md im Zentrale-Repo, Karte oben auf dieser Seite): alles zum Spiel für Claude dauerhaft gespeichert, wird nach jeder Änderung ergänzt.</li>
 <li><a href="https://github.com/sakomobil-beep/odenwaldsiedler" target="_blank" rel="noopener">GitHub-Repo „odenwaldsiedler“</a> · <a href="https://github.com/sakomobil-beep/odenwaldsiedler/commits/main" target="_blank" rel="noopener">Änderungsverlauf</a></li>
 <li><a href="https://drive.google.com/drive/folders/1WVVa1wKV8VNe3kHX9RpiAXZ5Vc5WSm_6" target="_blank" rel="noopener">Vorschau-Bilder (Drive „Siedlerspiel“)</a></li></ul></div>
