@@ -140,3 +140,4 @@
 
 - 28.11.2026 22:25 – Alpha 0.0.0.4.35: Wurst raus (Metzger nur Schinken), im Hinterkopf behalten.
 - 28.11.2026 22:35 – Alpha 0.0.0.4.36: Nächster Verbrauch je Ware im Hausfenster.
+- 28.11.2026 23:10 – Alpha 0.0.0.4.37: Alpenflora an Bergen, Förster-Umkreis 15 m, Wachstube neu (scripts/guardhouse.gd).
