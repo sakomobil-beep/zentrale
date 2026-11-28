@@ -144,3 +144,4 @@
 - 28.11.2026 23:20 – Alpha 0.0.0.4.38: Baumenü-Bild Wachstube neu.
 - 28.11.2026 23:25 – Alpha 0.0.0.4.39: Räucherei/Räucherfisch raus (im Hinterkopf).
 - 29.11.2026 00:05 – Alpha 0.0.0.4.40: Freischalt-Stufen neu + Ausblenden/Banner/NEU/Ziel; Siedler mit Namen (scripts/people.gd, Klick-Fenster, Folgen). Konzepte im Projekt.
+- 29.11.2026 00:50 – Alpha 0.0.0.4.41: Tipp-Kärtchen, Reiter Freischaltungen/Bewohner, Favoriten, Sprechblasen, Aussehen-Varianten, Hilfeseiten.
