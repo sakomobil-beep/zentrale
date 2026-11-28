@@ -142,3 +142,4 @@
 - 28.11.2026 22:35 – Alpha 0.0.0.4.36: Nächster Verbrauch je Ware im Hausfenster.
 - 28.11.2026 23:10 – Alpha 0.0.0.4.37: Alpenflora an Bergen, Förster-Umkreis 15 m, Wachstube neu (scripts/guardhouse.gd).
 - 28.11.2026 23:20 – Alpha 0.0.0.4.38: Baumenü-Bild Wachstube neu.
+- 28.11.2026 23:25 – Alpha 0.0.0.4.39: Räucherei/Räucherfisch raus (im Hinterkopf).
