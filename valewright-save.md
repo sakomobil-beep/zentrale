@@ -153,3 +153,4 @@
 - 29.11.2026 11:55 – Alpha 0.0.0.4.47: Gras-Randausblendung im Shader (fade_center), kein Nachladen.
 - 29.11.2026 12:05 – Alpha 0.0.0.4.48: Tutorial-Texte TUT_5/TUT_12 zum Freischalten.
 - 29.11.2026 13:40 – Alpha 0.0.0.4.49: Tutorial 26 Schritte (missions.gd), Bot-Test sim/_tut.gd, Fix Rutengänger-Schwelle + Start-Gold.
+- 29.11.2026 14:00 – Alpha 0.0.0.4.50: Tutorial-Kapitel einzeln starten (missions.prepare_chapter, gameui.tutorial_menu).
