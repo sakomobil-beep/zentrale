@@ -148,3 +148,4 @@
 - 29.11.2026 00:20 – Alpha 0.0.0.4.42: Sprechblase klein, Sitzen mit Knie, Zeitung neu, UI weicht Minikarte aus.
 - 29.11.2026 00:50 – Alpha 0.0.0.4.43: Gras bis an Gebäude, Menü-/Text-Check.
 - 29.11.2026 01:10 – Alpha 0.0.0.4.44: Werkstatt-Icons mit Zubehör neu (tools/icon_new.gd rendert alle Workshops).
+- 29.11.2026 09:50 – Alpha 0.0.0.4.45: Gras weltfest gestreut (kein Umspringen).
