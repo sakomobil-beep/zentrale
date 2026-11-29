@@ -151,3 +151,4 @@
 - 29.11.2026 09:50 – Alpha 0.0.0.4.45: Gras weltfest gestreut (kein Umspringen).
 - 29.11.2026 10:30 – Alpha 0.0.0.4.46: Valewright-Wappen (valewright_icon.svg) + neues Setup (setup_art/, NEUERUNGEN.txt).
 - 29.11.2026 11:55 – Alpha 0.0.0.4.47: Gras-Randausblendung im Shader (fade_center), kein Nachladen.
+- 29.11.2026 12:05 – Alpha 0.0.0.4.48: Tutorial-Texte TUT_5/TUT_12 zum Freischalten.
