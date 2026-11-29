@@ -1,0 +1,26 @@
+name: Zentrale-Stand automatisch
+# Setzt bei jeder Änderung an der Zentrale:
+#  - „Zentrale-Stand“ (Seitenleiste unten) = Uhrzeit der Änderung
+#  - „Stand“ oben in 🌦️ Wetterfunktionen = neuester Eintrag im Änderungsprotokoll
+#  - „Stand“ oben in 🎬 Was kann Max = neuester datierter Eintrag dort
+on:
+  push:
+    branches: [main]
+    paths: [index.html]
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: zentrale-stand, cancel-in-progress: false}
+jobs:
+  stand:
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.head_commit.author.name != 'zentrale-bot' && github.event.head_commit.author.name != 'stand-bot') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stand-Angaben setzen
+        run: |
+          export T=$(git log -1 --format=%ct -- index.html)
+          python3 .github/scripts/stand.py
+          git diff --quiet && { echo "unverändert"; exit 0; }
+          git config user.name stand-bot; git config user.email bot@users.noreply.github.com
+          git commit -qam "Stand-Angaben aktualisiert"
+          for i in 1 2 3 4 5; do git push -q && exit 0; git pull -q --rebase; sleep 3; done; exit 1
