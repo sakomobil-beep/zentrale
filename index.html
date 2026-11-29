@@ -2363,7 +2363,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>29.11.2026, 12:55 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>29.11.2026, 13:00 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2694,6 +2694,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <li><b>Kreis-Lernen: Nachtrag 3 Monate erledigt</b> (23.11.2026, 07:38 Uhr): der einmalige Ablauf lief am 23.11. um 2:36 Uhr erfolgreich (ca. 350 WU-Abfragen) und hat sich abgeschaltet; je Ort jetzt ca. 2.100–2.180 Lern-Stunden ab 24.08.2026 mit Wetterlage. Ergebnis ICON-D2 (Fehler roh → korrigiert): Bad König 0,89 → 0,73 °C, Breuberg 1,40 → 1,02, Höchst 1,18 → 1,00, Michelstadt 0,74 → 0,68, Mossautal 0,78 → 0,74, Reichelsheim 1,11 → 0,86, Brombachtal 1,31 → 1,10; Oberzent 0,49 → 0,52 (Korrektur bringt dort noch nichts – beobachten). Klare Nächte: Täler 1,5–2 °C kälter als die Modelle, Brombachtal fast 4 °C (Kaltluftsee), Oberzent dagegen ca. 0,8 °C wärmer; bei Wind kaum Unterschied. Luftdruck IBROMB18 nachgemessen (32 Std.): im Mittel 5,4 hPa über IBADKN33 (5,1–6,1) – Korrektur −5,4 hPa bestätigt <span class="tg">neu 23.11.</span></li>
 <li><b>Netatmo-Speicher repariert</b> (22.11.2026, 20:30 Uhr): der Worker speicherte die Netatmo-Daten über die Cache-Schnittstelle – die wirkt auf workers.dev nicht, dadurch fragte jeder Abruf neu bei Netatmo an und lief um 20:10/20:20 Uhr in Fehler 503. Jetzt Speicher im KV „netatmo_daten“ (15 Min.), nur wenn alle 4 Kacheln geklappt haben; bei Netatmo-Fehlern liefert er den letzten guten Stand. Abruf aus „Aktuell Odenwald“ mit 40 s Wartezeit <span class="tg">neu 22.11.</span></li>
 <li><b>Böen-Gegenprobe mit Netatmo</b> (22.11.2026, 20:00 Uhr): viele WU-Stationen stehen windgeschützt (z. B. IBREUB3 Breuberg). „Aktuell Odenwald“ vergleicht je Ort die Böen mit den Netatmo-Windmessern im Umkreis 5 km (letzte Stunde; im Kreis 15 Windmesser, mit Umland mehr). Messen mindestens 2 davon im Mittel ≥ 30 km/h und mindestens 15 km/h mehr als die Station, gilt der Netatmo-Wert – in der Tabelle mit Hinweis „Netatmo“ (Stationswert im Hinweistext); fließt damit auch in „Stärkste Böe“, „Max sagt“, Achtung-Spalte (Böen/Sturm) und das Messwert-Archiv. Je Ort gespeichert: g_netatmo, n_wind, g_netatmo_max <span class="tg">neu 22.11.</span></li>
+<li><b>Handy-Ansicht NEU – Vorschau</b> (29.11.2026, 13:00 Uhr): nur sichtbar mit sakomobil-beep.github.io/zentrale/?handy=neu (das Gerät merkt sich das, ?handy=alt schaltet zurück; alle anderen sehen die Zentrale unverändert). Statt der seitlich wischbaren Menüleiste oben: feste Leiste unten wie bei einer App (Zentrale: Start · Geld · Kalender · Wetter · Mehr; Wetterstation: Start · Plan · Max · App · Mehr), oben schlanker Kopf mit Seitentitel, ‹ zurück zur Zentrale und Hell/Dunkel; „☰ Mehr“ öffnet alle Bereiche als große Kacheln zum Antippen; größere Knöpfe, Eingabefelder ohne Hineinzoomen. Nur bis 760 px Breite, am PC bleibt alles wie es ist. <span class="tg">Vorschau 29.11.</span></li>
 <li><b>Zentrale: „Alte Ansicht“ entfernt, App-Reiter an die richtige Stelle</b> (29.11.2026, 12:55 Uhr): Der Link „↩︎ Alte Ansicht“ unten im Wetterstation-Menü ist weg. Der Bereich „📱 App“ steht jetzt im Wetterstation-Menü zwischen „🌐 Website“ und „🎨 Design-Zentrum“ (vorher im ausgeblendeten alten Menü, dadurch nicht sichtbar). <span class="tg">neu 29.11.</span></li>
 <li><b>Zentrale: Reiter „📱 App „Odenwetter““</b> (29.11.2026, 12:50 Uhr): neue Gruppe „App“ im Control Center unter „Website“. Zeigt Stand (Web-App-Version, APK-Version, Links), wie viele Geräte welche Benachrichtigungen haben (live vom Worker), Test-Nachricht an alle (Ablauf „App-Push Test“), Einladung für Freunde mit QR-Code und fertigem Text (Android- und iPhone-Anleitung inkl. Erlaubnis für Benachrichtigungen), Teilen/Kopieren/APK laden, die letzten Benachrichtigungen und „Was ist neu“. Die App bleibt privat (nur für Freunde, nicht auf der Website verlinkt). <span class="tg">neu 29.11.</span></li>
 <li><b>App-Push auf dem Handy bestätigt</b> (29.11.2026, 12:35 Uhr): Beide Test-Nachrichten kamen in der Android-App als „Odenwald-Wetter mit Max“ mit Max-Icon an. Wichtig: Die App selbst braucht die Erlaubnis für Benachrichtigungen (App-Info → Benachrichtigungen). Hatte man sie vorher schon der Web-Verknüpfung in Chrome gegeben, fragt die App nicht noch einmal. <span class="tg">neu 29.11.</span></li>
@@ -6670,6 +6671,89 @@ body.rf #cc .ccMehr>summary{display:none}
   }
   document.addEventListener('click',function(ev){if(ev.target&&ev.target.id==='wkKeySave'){var k=$w('wkKey').value.trim();if(k.length<6){$w('wkErr').textContent='Bitte den Schlüssel vollständig eingeben.';return}db.innenKey=k;save();$w('wkKey').value='';$w('wkErr').textContent='';wkLaden()}});
   window.wkLaden=wkLaden;setInterval(wkLaden,10*60000);
+})();
+</script>
+<!-- 29.11.2026: Handy-Ansicht NEU (Vorschau) – nur mit ?handy=neu (merkt sich das Gerät; ?handy=alt schaltet zurück) -->
+<style id="hnCss">
+@media(max-width:760px){
+body.hn nav{display:none!important}
+body.hn main{padding-bottom:96px!important}
+#hnBar{position:fixed;left:0;right:0;bottom:0;z-index:90;display:grid;grid-template-columns:repeat(5,1fr);background:rgba(15,23,42,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:6px 4px calc(8px + env(safe-area-inset-bottom));border-top:1px solid rgba(255,255,255,.1)}
+#hnBar button{background:none;border:0;color:#94a3b8;display:flex;flex-direction:column;align-items:center;gap:2px;font:600 11px system-ui;padding:6px 0;cursor:pointer}
+#hnBar button i{font-style:normal;font-size:22px;line-height:1.1}
+#hnBar button.an{color:#fff}#hnBar button.an i{transform:translateY(-1px)}
+#hnTop{position:sticky;top:0;z-index:80;display:flex;align-items:center;gap:8px;background:rgba(15,23,42,.96);color:#fff;padding:calc(10px + env(safe-area-inset-top)) 12px 10px}
+#hnTop b{font-size:17px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#hnTop button{background:rgba(255,255,255,.12);border:0;color:#fff;border-radius:10px;padding:7px 11px;font:600 14px system-ui}
+#hnTabs{display:flex;gap:6px;overflow-x:auto;padding:8px 10px;background:rgba(15,23,42,.9);position:sticky;top:52px;z-index:79;scrollbar-width:none}#hnTabs::-webkit-scrollbar{display:none}
+#hnTabs button{flex:0 0 auto;border:0;border-radius:99px;padding:7px 13px;background:rgba(255,255,255,.1);color:#cbd5e1;font:600 13px system-ui}
+#hnTabs button.an{background:#fff;color:#0f172a}
+#hnSheet{position:fixed;inset:0;z-index:95;background:rgba(0,0,0,.5);display:none;align-items:flex-end}#hnSheet.an{display:flex}
+#hnSheet>div{background:var(--card,#fff);color:inherit;width:100%;max-height:82vh;overflow:auto;border-radius:22px 22px 0 0;padding:14px 14px calc(18px + env(safe-area-inset-bottom))}
+body.dark #hnSheet>div{background:#1e293b;color:#e2e8f0}
+#hnSheet h4{margin:14px 4px 6px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.6}
+#hnSheet .hnG{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#hnSheet .hnG button{display:flex;align-items:center;gap:10px;text-align:left;border:1px solid rgba(127,127,127,.2);background:rgba(127,127,127,.07);border-radius:14px;padding:12px;font:600 14px system-ui;color:inherit;min-height:52px}
+#hnSheet .hnG button span{font-size:20px}
+#hnSheet .hnGriff{width:44px;height:5px;border-radius:9px;background:rgba(127,127,127,.4);margin:0 auto 6px}
+body.hn .card{border-radius:16px!important}
+body.hn .tiles{grid-template-columns:1fr 1fr!important}
+body.hn input,body.hn select,body.hn textarea{font-size:16px!important}
+body.hn button.b,body.hn button.g,body.hn a.g{min-height:42px}
+}
+</style>
+<script>
+(function(){
+ try{var q=new URLSearchParams(location.search).get('handy');if(q==='neu')localStorage.setItem('kz_handy','neu');if(q==='alt')localStorage.removeItem('kz_handy');if(localStorage.getItem('kz_handy')!=='neu')return}catch(e){return}
+ var mq=matchMedia('(max-width:760px)');
+ function $q(sel){return document.querySelector(sel)}
+ function navBtn(p){return [...document.querySelectorAll('nav button')].find(function(b){return b.dataset.p===p&&getComputedStyle(b).display!=='none'})||[...document.querySelectorAll('nav button')].find(function(b){return b.dataset.p===p})}
+ function navGrp(g){return document.querySelector('nav button.rfB[data-g="'+g+'"]')}
+ function geh(x){if(x.g){var b=navGrp(x.g);if(b)b.click()}else if(window.show){show(x.p)}else{var b=navBtn(x.p);if(b)b.click()}zu();setTimeout(baue,80)}
+ var Z=[{p:'home',i:'🏠',n:'Start'},{p:'hb',i:'💶',n:'Geld'},{p:'cal',i:'📅',n:'Kalender'},{p:'cc',i:'🌦️',n:'Wetter'}];
+ var W=[{g:'start',i:'🟢',n:'Start'},{g:'plan',i:'🗓️',n:'Plan'},{g:'max',i:'🎬',n:'Max'},{g:'app',i:'📱',n:'App'}];
+ var bar,top,tabs,sheet;
+ function wModus(){return document.body.classList.contains('wMode')}
+ function aktivP(){try{return sessionStorage.getItem('kz-page')}catch(e){return ''}}
+ function zu(){sheet&&sheet.classList.remove('an')}
+ function mehr(){
+  var w=wModus(),h='<div class="hnGriff"></div>';
+  if(w){
+   h+=[...document.querySelectorAll('nav button.rfB[data-g]')].map(function(b){var ic=(b.querySelector('.ic')||{}).textContent||'•',n=(b.querySelector('b')||{}).textContent||b.textContent;return '<button data-g="'+b.dataset.g+'"><span>'+ic+'</span>'+n+'</button>'}).join('');
+   h='<div class="hnGriff"></div><h4>Wetterstation</h4><div class="hnG">'+h.replace('<div class="hnGriff"></div>','')+'</div><h4>Zentrale</h4><div class="hnG"><button data-p="home"><span>🏠</span>Zur Zentrale</button><button data-dm="1"><span>🌙</span>Hell / Dunkel</button></div>';
+  }else{
+   var L=[...document.querySelectorAll('nav button.nZ')].filter(function(b){return !b.hidden&&b.style.display!=='none'});
+   h+='<h4>Kingmans Zentrale</h4><div class="hnG">'+L.map(function(b,i){var t=b.textContent.trim(),ic=t.split(' ')[0];return '<button data-i="'+i+'"><span>'+ic+'</span>'+t.slice(ic.length).trim()+'</button>'}).join('')+'<button data-dm="1"><span>🌙</span>Hell / Dunkel</button></div>';
+   sheet._L=L;
+  }
+  sheet.firstChild.innerHTML=h;
+  sheet.querySelectorAll('.hnG button').forEach(function(b){b.onclick=function(){if(b.dataset.dm){window.dmToggle&&dmToggle();zu();return}if(b.dataset.i!=null){var o=sheet._L[+b.dataset.i];if(o.dataset.p&&window.show)show(o.dataset.p);else o.click();zu();setTimeout(baue,80);return}geh({g:b.dataset.g,p:b.dataset.p})}});
+  sheet.classList.add('an');
+ }
+ function baue(){
+  if(!mq.matches){document.body.classList.remove('hn');[bar,top,tabs].forEach(function(e){e&&(e.style.display='none')});return}
+  document.body.classList.add('hn');[bar,top].forEach(function(e){e.style.display=''});
+  var w=wModus(),L=w?W:Z,p=aktivP(),g=(document.querySelector('nav button.rfB.active')||{}).dataset;
+  bar.innerHTML=L.map(function(x,i){var an=w?(g&&g.g===x.g):(p===x.p);return '<button class="'+(an?'an':'')+'" data-i="'+i+'"><i>'+x.i+'</i>'+x.n+'</button>'}).join('')+'<button data-m="1"><i>☰</i>Mehr</button>';
+  bar.querySelectorAll('button').forEach(function(b){b.onclick=function(){if(b.dataset.m)return mehr();geh(L[+b.dataset.i])}});
+  var akt=w?document.querySelector('nav button.rfB.active'):document.querySelector('nav button.nZ.active');
+  var titel=akt?((akt.querySelector('b')||akt).textContent.trim()):'Kingmans Zentrale';
+  top.innerHTML=(w?'<button id="hnZur">‹</button>':'')+'<b>'+(w?'🌦️ '+titel:'👑 '+titel.replace(/^\S+\s/,''))+'</b><button id="hnDm">🌙</button>';
+  var zb=$q('#hnZur');if(zb)zb.onclick=function(){geh({p:'home'})};$q('#hnDm').onclick=function(){window.dmToggle&&dmToggle()};
+  // Reiter des Bereichs (vom Refresh-Menü übernommen)
+  var rt=document.querySelector('.rfTabs:not([hidden])')||null;tabs.style.display='none';
+ }
+ function start(){
+  bar=document.createElement('div');bar.id='hnBar';document.body.appendChild(bar);
+  top=document.createElement('div');top.id='hnTop';document.body.insertBefore(top,document.body.firstChild);
+  tabs=document.createElement('div');tabs.id='hnTabs';tabs.style.display='none';
+  sheet=document.createElement('div');sheet.id='hnSheet';sheet.innerHTML='<div></div>';sheet.onclick=function(e){if(e.target===sheet)zu()};document.body.appendChild(sheet);
+  baue();
+  document.addEventListener('click',function(e){if(e.target.closest('nav button,[data-p]'))setTimeout(baue,120)});
+  mq.addEventListener('change',baue);
+  new MutationObserver(function(){clearTimeout(window._hnT);window._hnT=setTimeout(baue,150)}).observe(document.body,{attributes:true,attributeFilter:['class']});
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(start,400)});else setTimeout(start,400);
 })();
 </script>
 </body>
