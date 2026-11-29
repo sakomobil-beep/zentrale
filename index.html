@@ -2363,7 +2363,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>29.11.2026, 13:30 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>29.11.2026, 13:20 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2694,6 +2694,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <li><b>Kreis-Lernen: Nachtrag 3 Monate erledigt</b> (23.11.2026, 07:38 Uhr): der einmalige Ablauf lief am 23.11. um 2:36 Uhr erfolgreich (ca. 350 WU-Abfragen) und hat sich abgeschaltet; je Ort jetzt ca. 2.100–2.180 Lern-Stunden ab 24.08.2026 mit Wetterlage. Ergebnis ICON-D2 (Fehler roh → korrigiert): Bad König 0,89 → 0,73 °C, Breuberg 1,40 → 1,02, Höchst 1,18 → 1,00, Michelstadt 0,74 → 0,68, Mossautal 0,78 → 0,74, Reichelsheim 1,11 → 0,86, Brombachtal 1,31 → 1,10; Oberzent 0,49 → 0,52 (Korrektur bringt dort noch nichts – beobachten). Klare Nächte: Täler 1,5–2 °C kälter als die Modelle, Brombachtal fast 4 °C (Kaltluftsee), Oberzent dagegen ca. 0,8 °C wärmer; bei Wind kaum Unterschied. Luftdruck IBROMB18 nachgemessen (32 Std.): im Mittel 5,4 hPa über IBADKN33 (5,1–6,1) – Korrektur −5,4 hPa bestätigt <span class="tg">neu 23.11.</span></li>
 <li><b>Netatmo-Speicher repariert</b> (22.11.2026, 20:30 Uhr): der Worker speicherte die Netatmo-Daten über die Cache-Schnittstelle – die wirkt auf workers.dev nicht, dadurch fragte jeder Abruf neu bei Netatmo an und lief um 20:10/20:20 Uhr in Fehler 503. Jetzt Speicher im KV „netatmo_daten“ (15 Min.), nur wenn alle 4 Kacheln geklappt haben; bei Netatmo-Fehlern liefert er den letzten guten Stand. Abruf aus „Aktuell Odenwald“ mit 40 s Wartezeit <span class="tg">neu 22.11.</span></li>
 <li><b>Böen-Gegenprobe mit Netatmo</b> (22.11.2026, 20:00 Uhr): viele WU-Stationen stehen windgeschützt (z. B. IBREUB3 Breuberg). „Aktuell Odenwald“ vergleicht je Ort die Böen mit den Netatmo-Windmessern im Umkreis 5 km (letzte Stunde; im Kreis 15 Windmesser, mit Umland mehr). Messen mindestens 2 davon im Mittel ≥ 30 km/h und mindestens 15 km/h mehr als die Station, gilt der Netatmo-Wert – in der Tabelle mit Hinweis „Netatmo“ (Stationswert im Hinweistext); fließt damit auch in „Stärkste Böe“, „Max sagt“, Achtung-Spalte (Böen/Sturm) und das Messwert-Archiv. Je Ort gespeichert: g_netatmo, n_wind, g_netatmo_max <span class="tg">neu 22.11.</span></li>
+<li><b>Kalender bearbeiten fest eingeschaltet</b> (29.11.2026, 13:20 Uhr): Google-Termine lassen sich jetzt immer direkt in der Zentrale anlegen, ändern und löschen (Tag im Kalender antippen) – ohne Zusatz in der Adresse, am PC und am Handy. ?kal=alt schaltet es auf einem Gerät ab. <span class="tg">neu 29.11.</span></li>
 <li><b>Kalender: Google-Termine direkt in der Zentrale bearbeiten – Vorschau</b> (29.11.2026, 13:30 Uhr): Die Apps-Script-Brücke „Kalender Kingman Zentrale“ (Google-Konto) kann jetzt auch anlegen, ändern und löschen (Version 2, gleicher Link, gleicher Schlüssel; Termine in den Standardkalender, abonnierte Kalender wie FC Bayern/Feiertage und Serientermine bleiben nur zum Anschauen). In der Zentrale (Vorschau mit ?kal=neu): Tag antippen → Liste des Tages + „➕ Termin in Google eintragen“ (Titel, Datum, bis-Datum, ganztägig oder von/bis, Ort); eigenen Google-Termin antippen → ändern oder löschen (mit Rückfrage). Knopf „⬆️ eigene Termine in Google übertragen“ verschiebt die bisherigen Zentrale-Termine einmalig nach Google. Außerdem passt der Monatskalender am Handy jetzt ganz auf den Bildschirm (vorher nach Donnerstag abgeschnitten). <span class="tg">Vorschau 29.11.</span></li>
 <li><b>App 0.3.2: „Family and Friends Version“</b> (29.11.2026, 13:05 Uhr): Das gelbe Band oben in der App zeigt statt „VORSCHAU – noch nicht veröffentlicht“ jetzt „💛 Family and Friends Version“. <span class="tg">neu 29.11.</span></li>
 <li><b>App 0.3.1: rote Zahl bei „Heute“ wie bei WhatsApp</b> (29.11.2026, 13:10 Uhr): Die Zahl am Reiter „Heute“ zeigt nur noch Beiträge, die seit dem letzten Blick in „Heute“ neu erschienen sind; beim Öffnen von „Heute“ verschwindet sie. Je Gerät gemerkt, ab Mitternacht neu. <span class="tg">neu 29.11.</span></li>
@@ -4048,7 +4049,7 @@ body.dark #spiel .sgTag{background:#1f3a22;color:#a8e0a0}body.dark #spiel .sgTag
     <small>Der Link wird verschlüsselt mit deinen übrigen Daten gespeichert. Termine werden alle 15 Minuten abgeglichen (60 Tage zurück, 1 Jahr voraus).</small>
   </div>
   <div class="card">
-    <h2 style="font-size:17px">Eigener Termin</h2>
+    <h2 style="font-size:17px">Eigener Termin <small style="font-weight:400;color:var(--mut)">(nur in der Zentrale – Google-Termine: Tag im Kalender antippen)</small></h2>
     <div class="row"><input id="eDate" type="date"><input id="eText" placeholder="Was?" style="flex:1"><button class="b" id="eAdd">Eintragen</button></div>
     <div id="eList" style="margin-top:12px"></div>
   </div>
@@ -6762,7 +6763,7 @@ body.hn button.b,body.hn button.g,body.hn a.g{min-height:42px}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(start,400)});else setTimeout(start,400);
 })();
 </script>
-<!-- 29.11.2026: Kalender bearbeiten → Google (Vorschau mit ?kal=neu; nach Freigabe Standard) -->
+<!-- 29.11.2026: Kalender bearbeiten → Google – seit 13:20 Uhr fest an (Kingman); ?kal=alt schaltet auf einem Gerät ab -->
 <style id="kbCss">
 body.kb #cgrid .day{cursor:pointer}body.kb #cgrid .day:hover{outline:2px solid #2563eb33}
 body.kb #cgrid .pill.gc{cursor:pointer}
@@ -6786,7 +6787,7 @@ body.dark #kbDlg>div{background:#1e293b;color:#e2e8f0}
 </style>
 <script>
 (function(){
- try{var q=new URLSearchParams(location.search).get('kal');if(q==='neu')localStorage.setItem('kz_kal','neu');if(q==='alt')localStorage.removeItem('kz_kal');if(localStorage.getItem('kz_kal')!=='neu')return}catch(e){return}
+ try{var q=new URLSearchParams(location.search).get('kal');if(q==='alt')localStorage.setItem('kz_kal','alt');if(q==='neu')localStorage.removeItem('kz_kal');if(localStorage.getItem('kz_kal')==='alt')return}catch(e){}
  function $k(id){return document.getElementById(id)}
  function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
  function url(){try{return (db&&db.gcal&&db.gcal.url)||''}catch(e){return ''}}
