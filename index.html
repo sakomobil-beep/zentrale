@@ -2339,6 +2339,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nZ" data-p="sky">🌙 Himmel</button>
   <button class="nZ" data-p="garden" hidden>🌶️ Garten</button>
   <button class="nZ" data-p="car">🚗 Dacia</button>
+  <button class="nZ" data-p="gas">🔥 Gas</button>
   <button class="nZ" data-p="cc" style="margin-top:10px;border-top:1px solid rgba(255,255,255,.15);padding-top:12px">🌦️ Wetterstation verwalten</button>
   <button class="nZ" onclick="window.open('https://sakomobil-beep.github.io/lern-apps/','_blank','noopener')">🎓 Lern-Apps ↗</button>
   <button class="nZ" data-p="spiel">🎮 Spielentwicklung</button>
@@ -2413,6 +2414,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
     <div class="ktile" data-go="sky"><div class="ic">🌙</div><div class="kt">Himmel</div><div class="ks" id="homeSky"></div></div>
     <div class="ktile" data-go="garden" hidden><div class="ic">🌶️</div><div class="kt">Garten</div><div class="ks" id="homeGarden"></div></div>
     <div class="ktile" data-go="car"><div class="ic">🚗</div><div class="kt">Dacia Sandero</div><div class="ks" id="homeCar"></div></div>
+    <div class="ktile" data-go="gas"><div class="ic">🔥</div><div class="kt">Gas</div><div class="ks" id="homeGas"></div></div>
     <div class="ktile" data-go="notes"><div class="ic">📝</div><div class="kt">Notizen &amp; To-dos</div><div class="ks" id="homeNotes"></div></div>
     <div class="ktile soon"><div class="ic">➕</div><div class="kt">Neuer Bereich</div><div class="ks">Sag Claude, was hier rein soll</div></div>
   </div>
@@ -2760,6 +2762,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 
 <div class="card">
 <h3 style="margin-top:0">🎛️ Zentrale – Wetterstation verwalten</h3><ul>
+<li><b>🔥 Gas</b> (eigener Bereich unter Dacia + Kachel auf der Startseite): Zählerstand eintragen, Verbrauch seit der letzten Abrechnung (m³/kWh), Kosten bisher, bezahlte Abschläge, Prognose Guthaben/Nachzahlung (Hochrechnung mit dem Vorjahresverlauf aus der ENTEGA-Rechnung), Abschläge einzeln oder „ab Monat alle“ ändern, Empfehlung für ±0, Tarif ändern, neue Jahresabrechnung eintragen, Verbrauchsdiagramm und Jahresvergleich <span class="tg">neu 29.11.</span></li>
 <li>Zentrale am Handy: neue Ansicht mit fester Leiste unten, Kopfzeile und „☰ Mehr“-Kacheln (?handy=alt = alte Ansicht); Kalender: Google-Termine direkt in der Zentrale anlegen, ändern, löschen (Tag antippen; ?kal=alt = aus) <span class="tg">neu 29.11.</span></li>
 <li><b>Startseite (Control Center)</b>: Hinweise bei Problemen, Gesundheits-Check mit Ampeln, Heute gepostet, Heute in Zahlen mit Vorhersage-Abgleich, Warnung, Besucher, Wetterwissen-Vorrat, letzte Änderung <span class="tg">neu 19.11.</span></li>
 <li><b>Handbuch</b>: Suche über alles, Inhaltsverzeichnis, aufklappbare Kapitel, Reiter „📜 Änderungen“ als Zeitleiste mit Filter <span class="tg">neu 19.11.</span></li>
@@ -2812,6 +2815,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>Neuer Bereich „🔥 Gas“ in der Zentrale</b> (29.11.2026, 14:20 Uhr): Menüpunkt unter „🚗 Dacia“ und Startseiten-Kachel mit Prognose. Startwerte aus der ENTEGA-Rechnung vom 12.02.2026 (Zeitraum 07.02.2026–07.02.2027, Stand 28.172 m³, 10,72 ct/kWh, 120 €/Jahr Grundpreis, Faktor 10,953, Abschläge März 2026–Jan. 2027 à 190 €) und Zählerstand 29.047,211 m³ vom 29.11.2026. Zeigt Verbrauch, Kosten bisher, bezahlte Abschläge und Prognose (≈ 260 € Guthaben), Abschläge änderbar (einzeln, „ab Monat alle auf …“, Empfehlung für ±0 übernehmen), Tarif-Fenster, „Neue Abrechnung“ für nächstes Jahr, Diagramm m³ pro Tag mit Vorjahr und Jahresvergleich. Daten verschlüsselt wie alles andere in zentrale-daten. <span class="tg">neu 29.11.</span></li>
 <li><b>Doku-Routinen: Stand-Angaben automatisch + tägliche Doku-Kontrolle</b> (29.11.2026, 13:33 Uhr): A) Neue GitHub-Abläufe setzen die Stand-Angaben selbst: „Website-Stand auto“ (website-stand.yml, Repo wetterstation) setzt den Website-Stand auf die letzte echte Änderung (Bot-Läufe, Workflow-Dateien und reine Stand-Commits zählen nicht); „Zentrale-Stand auto“ (zentrale-stand.yml + .github/scripts/stand.py) setzt bei jeder Änderung an der Zentrale den Zentrale-Stand und „Stand“ oben in Wetterfunktionen (= neuester Protokolleintrag) und Was kann Max (= neuester Max-Eintrag). B) Geplante Aufgabe „Doku-Kontrolle Wetterstation &amp; Zentrale“ täglich 21:47 Uhr (nach den Abendposts, vor dem Nachtarchiv): Claude prüft die echten Änderungen der letzten 26 Stunden in wetterstation und zentrale und trägt Fehlendes in Änderungsprotokoll, Themenkarten und „Was kann Max“ nach, dann Gedächtnis-Doc; Push aufs Handy nur, wenn etwas nachgetragen wurde. Ändert nur Doku, nie Website, Max oder Abläufe. <span class="tg">neu 29.11.</span></li>
 <li><b>Wetterfunktionen neu sortiert</b> (29.11.2026, 13:30 Uhr): Die Sammelliste in der Karte „🗺️ Aktuell Odenwald“ (266 Einträge) ist aufgeteilt: alle 222 datierten Einträge stehen jetzt in der neuen Karte „📜 Änderungsprotokoll“ (neueste oben, über die ganze Breite); Funktionen kamen zu ihrem Thema – Startseite (3), Vorhersage (1), Push (1), Facebook &amp; Instagram (4), neuer Abschnitt „📡 Daten, Station &amp; Abläufe“ bei „Website – Grundlagen“ (11), neue Karte „🎛️ Zentrale – Wetterstation verwalten“ (11). In „Aktuell Odenwald“ stehen nur noch die 14 Odenwald-Funktionen. Nichts gelöscht; Handbuch und Änderungs-Zeitleiste lesen alles wie bisher. <span class="tg">neu 29.11.</span></li>
 <li><b>Doku nachgetragen</b> (29.11.2026, 13:24 Uhr): Funktionsübersicht um die Neuerungen vom 29.11. ergänzt – neue Karte „📱 App Odenwetter“, App-Push bei „Push-Nachrichten“, Ablauf „App-Push“ bei den Hintergrund-Abläufen, Handy-Ansicht und Kalender bei „Website – Grundlagen“, Max-Videos in der App bei „Was kann Max“; Stand-Angaben oben aktualisiert, Website-Stand auf 13:10 Uhr nachgezogen. <span class="tg">neu 29.11.</span></li>
@@ -4182,6 +4186,88 @@ body.dark #spiel .sgTag{background:#1f3a22;color:#a8e0a0}body.dark #spiel .sgTag
   </script>
   </div>
 </main>
+<main id="gas" hidden>
+<style>
+.gashero{background:linear-gradient(135deg,#1e3a8a,#2563eb 55%,#f97316);color:#fff;border-radius:16px;padding:20px 24px;margin-bottom:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.gashero h2{margin:0;color:#fff}.gashero small{color:#dbeafe}.gashero a{color:#fff;font-weight:600}
+.gashero input{padding:6px 8px;border-radius:8px;border:1px solid #ccc}
+#gas .gpos{color:#0f8a5f}#gas .gneg{color:#c0392b}
+#gas table{width:100%;border-collapse:collapse;font-size:14px}
+#gas td,#gas th{text-align:left;padding:5px 6px;border-bottom:1px solid var(--line)}
+#gas .gAbIn{width:80px;padding:4px 6px;border-radius:6px;border:1px solid var(--line);background:transparent;color:inherit}
+#gas .gAbD{padding:4px 6px;border-radius:6px;border:1px solid var(--line);background:transparent;color:inherit}
+#gas .grec{background:rgba(37,99,235,.09);border-radius:10px;padding:10px 12px;margin:10px 0;font-size:14px}
+#gas .gnote{font-size:13px;color:var(--mut);margin-top:8px}
+#gas td:nth-child(2){white-space:nowrap}
+@media(max-width:760px){#gas .gAbIn{width:62px}#gas .gAbD{max-width:140px}#gas td,#gas th{padding:4px 3px}}
+.gmod{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:999;display:flex;align-items:center;justify-content:center}
+.gmod>div{background:#fff;color:#222;max-width:560px;width:92%;max-height:88vh;overflow:auto;border-radius:16px;padding:22px 26px;position:relative}
+.gmod label{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:7px 0;font-size:14px}
+.gmod label input{width:150px;padding:6px 8px;border-radius:8px;border:1px solid #ccc}
+.gmod .gx{position:absolute;top:12px;right:14px;border:0;background:none;font-size:22px;cursor:pointer}
+</style>
+<div class="gmod" id="gTarifM" hidden onclick="if(event.target===this)this.hidden=true"><div><button class="gx" onclick="$('gTarifM').hidden=true">✕</button>
+ <h3 style="margin-top:0">⚙️ Tarif &amp; Abrechnungszeitraum</h3>
+ <label>Tarifname <input id="gtName"></label>
+ <label>Zählernummer <input id="gtZn"></label>
+ <label>Arbeitspreis brutto (ct/kWh) <input id="gtAp" type="number" step="0.01"></label>
+ <label>Grundpreis brutto (€/Jahr) <input id="gtGp" type="number" step="0.01"></label>
+ <label>Umrechnungsfaktor (kWh je m³) <input id="gtF" type="number" step="0.001"></label>
+ <label>Preisgarantie / Laufzeit bis <input id="gtLz" type="date"></label>
+ <hr style="border:0;border-top:1px solid #ddd">
+ <label>Abrechnungszeitraum ab <input id="gtStart" type="date"></label>
+ <label>Zählerstand zu Beginn (m³) <input id="gtStand" type="number" step="0.001"></label>
+ <label>Abrechnungszeitraum bis <input id="gtEnde" type="date"></label>
+ <div style="text-align:right;margin-top:12px"><button class="b" id="gtSave">Speichern</button></div>
+</div></div>
+<div class="gmod" id="gNeuM" hidden onclick="if(event.target===this)this.hidden=true"><div><button class="gx" onclick="$('gNeuM').hidden=true">✕</button>
+ <h3 style="margin-top:0">📄 Neue Jahresabrechnung eintragen</h3>
+ <p style="font-size:13px;margin:0 0 8px;color:#555">Wenn die neue Rechnung von ENTEGA kommt: Werte aus der Rechnung eintragen. Das laufende Jahr wandert in den Jahresvergleich, ab dem Stichtag beginnt ein neuer Zeitraum.</p>
+ <label>Abrechnung bis (Stichtag) <input id="gnEnde" type="date"></label>
+ <label>Zählerstand am Stichtag (m³) <input id="gnStand" type="number" step="0.001"></label>
+ <label>Gesamtverbrauch laut Rechnung (kWh) <input id="gnKwh" type="number"></label>
+ <label>Energiekosten laut Rechnung (€) <input id="gnKost" type="number" step="0.01"></label>
+ <label>Ergebnis (€, + Guthaben / − Nachzahlung) <input id="gnSaldo" type="number" step="0.01"></label>
+ <hr style="border:0;border-top:1px solid #ddd">
+ <label>Neuer Arbeitspreis brutto (ct/kWh) <input id="gnAp" type="number" step="0.01"></label>
+ <label>Neuer Grundpreis brutto (€/Jahr) <input id="gnGp" type="number" step="0.01"></label>
+ <label>Umrechnungsfaktor (kWh je m³) <input id="gnF" type="number" step="0.001"></label>
+ <label>Neuer monatlicher Abschlag (€) <input id="gnAb" type="number" step="1"></label>
+ <label>Erster Abschlag fällig am <input id="gnAbD" type="date"></label>
+ <label>Anzahl Abschläge <input id="gnAbN" type="number" value="11"></label>
+ <div style="text-align:right;margin-top:12px"><button class="b" id="gnSave">Übernehmen</button></div>
+</div></div>
+<div class="gashero"><div><h2>🔥 Gas</h2><small id="gTarifTxt"></small><br>
+  <a href="#" onclick="gasTarifOpen();return false">⚙️ Tarif</a> &nbsp;·&nbsp; <a href="#" onclick="gasNeuOpen();return false">📄 Neue Abrechnung</a> &nbsp;·&nbsp; <a href="https://www.meineentega.de" target="_blank" rel="noopener">meineentega.de ↗</a></div>
+ <div style="text-align:right"><div id="gStand" style="font-size:26px;font-weight:700"></div><small>aktueller Zählerstand</small>
+  <div style="display:flex;gap:6px;justify-content:flex-end;margin:6px 0;flex-wrap:wrap"><input id="gRDate" type="date" style="width:140px"><input id="gRIn" type="number" step="0.001" inputmode="decimal" placeholder="neuer Zählerstand m³" style="width:170px"><button class="b" id="gRAdd">✓</button></div>
+  <small id="gRLast" style="opacity:.85"></small></div></div>
+<div class="cartop">
+ <div class="tile"><div class="l" id="gT1l">Verbrauch</div><div class="v" id="gT1">–</div><div class="l" id="gT1s"></div></div>
+ <div class="tile"><div class="l">Kosten bisher</div><div class="v" id="gT2">–</div><div class="l" id="gT2s"></div></div>
+ <div class="tile"><div class="l">Abschläge bezahlt</div><div class="v" id="gT3">–</div><div class="l" id="gT3s"></div></div>
+ <div class="tile"><div class="l" id="gT4l">Prognose Jahresabrechnung</div><div class="v" id="gT4">–</div><div class="l" id="gT4s"></div></div>
+</div>
+<div class="c2">
+ <div class="card"><h3 style="margin-top:0">💶 Abschläge</h3>
+  <div id="gRec"></div>
+  <div id="gAbList"></div>
+  <h4 style="margin:14px 0 6px">✏️ Abschlag anpassen</h4>
+  <div class="gform"><small>ab</small><select id="gAbFrom" class="gAbD"></select><small>alle auf</small><input id="gAbNeu" type="number" step="1" placeholder="€" style="width:90px"><button class="b" id="gAbSet">Ändern</button></div>
+  <div class="gform" style="margin-top:8px"><input id="gAbAddD" type="date"><input id="gAbAddE" type="number" step="0.01" placeholder="Betrag €" style="width:100px"><button class="b" id="gAbAdd">+ Abschlag</button></div>
+  <div class="gnote">Der Status „bezahlt“ setzt sich am Fälligkeitstag von selbst; ein Klick darauf ändert ihn von Hand. Eine Änderung hier passt nur die Rechnung in der Zentrale an. Bei ENTEGA änderst du den Abschlag auf meineentega.de.</div>
+ </div>
+ <div class="card"><h3 style="margin-top:0">📟 Zählerstände &amp; Verbrauch</h3>
+  <div id="gChart"></div>
+  <div style="display:flex;gap:14px;font-size:12px;color:var(--mut);margin:4px 0 10px;flex-wrap:wrap"><span><span style="color:#9ca3af">■</span> Vorjahr (Rechnung)</span><span><span style="color:#2563eb">■</span> dieses Jahr</span><span><span style="color:#f97316">▭</span> Prognose</span><span>m³ pro Tag</span></div>
+  <div id="gRList"></div>
+ </div>
+</div>
+<div class="card" style="margin-top:18px"><h3 style="margin-top:0">📊 Jahresvergleich</h3>
+ <div id="gYear"></div>
+ <div class="gnote" id="gMeth"></div>
+</div>
+</main>
 <main id="garden" hidden>
   <h2>🌶️ Garten – Chili &amp; Tomaten</h2>
   <div class="gtop">
@@ -4795,6 +4881,96 @@ function initCar(){const c=cDb(),t=iso(new Date());$('fDate').value=$('dDate').v
   const nxt={'TÜV/HU':24,'Inspektion/Ölwechsel':12,'Versicherung':12,'Kfz-Steuer':12,'Winterreifen drauf':12,'Sommerreifen drauf':12}[d.kind];
   if(nxt&&confirm('„'+d.kind+'“ erledigt. Nächsten Termin in '+nxt+' Monaten automatisch anlegen?')){const n=new Date(d.date+'T12:00');n.setMonth(n.getMonth()+nxt);d.date=iso(n)}else c.dl=c.dl.filter(x=>x!==d);after()};
  renderCar()}
+/* ===== Gas ===== */
+const GASW=[17,14.5,12,8,4.5,2.5,2,2,3.5,7,11.5,15.5];/* typischer Heizgas-Anteil je Monat in % */
+function gasDb(){if(!db.gas){db.gas={tarif:{name:'ENTEGA Ökogas fix 24',zn:'50005397',ap:10.72,gp:120,f:10.953,lz:'2027-02-24'},per:{start:'2026-02-07',stand:28172,ende:'2027-02-07'},
+  reads:[{id:'g1',date:'2026-11-29',v:29047.211}],
+  abs:['2026-03-23','2026-04-21','2026-05-21','2026-06-22','2026-07-21','2026-08-21','2026-09-21','2026-10-21','2026-11-23','2026-12-21','2027-01-21'].map((d,i)=>({id:'a'+i,date:d,eur:190})),
+  hist:[{lbl:'2023/24',von:'2023-02-15',bis:'2024-02-16',kwh:15630},{lbl:'2024/25',von:'2024-02-17',bis:'2025-02-06',kwh:14814},
+   {lbl:'2025/26',von:'2025-02-07',bis:'2026-02-07',kwh:16638,m3:1519,kost:1913.02,saldo:-318.02,iv:[['2025-02-07','2025-02-14',67],['2025-02-14','2025-02-24',83],['2025-02-24','2025-06-30',367],['2025-06-30','2025-12-31',642],['2025-12-31','2026-02-07',360]]}]}}
+ const g=db.gas;g.reads=g.reads||[];g.abs=g.abs||[];g.hist=g.hist||[];return g}
+function gD(s){return new Date(s+'T12:00')}
+function gDays(a,b){return Math.round((gD(b)-gD(a))/864e5)}
+function gShare(a,b){let s=0;const d=gD(a),e=gD(b);while(d<e){const m=d.getMonth(),n=new Date(d.getFullYear(),m+1,0).getDate();s+=GASW[m]/n/100;d.setDate(d.getDate()+1)}return s}
+function gY1(s){const d=gD(s);d.setFullYear(d.getFullYear()-1);return iso(d)}
+function gHist(h,a,b){/* Vorjahresverbrauch zwischen a und b, innerhalb der Ablesezeiträume nach Heizprofil verteilt */let s=0;h.iv.forEach(v=>{const x=a>v[0]?a:v[0],y=b<v[1]?b:v[1];if(x<y){const t=gShare(v[0],v[1]);s+=t?v[2]*gShare(x,y)/t:0}});return s}
+function gPaid(a,t){return a.paid!=null?a.paid:a.date<=t}
+function gasCalc(){const g=gasDb(),T=g.tarif,P=g.per,t=iso(new Date());
+ const rs=g.reads.filter(r=>r.date>P.start).sort((a,b)=>a.date<b.date?-1:1),last=rs[rs.length-1];
+ const ld=last?last.date:P.start,lv=last?+last.v:+P.stand,m3=Math.max(0,lv-P.stand),kwh=m3*T.f,tage=gDays(P.start,ld),tot=gDays(P.start,P.ende);
+ const kAp=kwh*T.ap/100,kGp=T.gp*tage/365,kost=kAp+kGp;
+ const sObs=gShare(P.start,ld),h=g.hist[g.hist.length-1];let yr=sObs>.03?m3/sObs:null,restM3=yr?yr*gShare(ld,P.ende):null,meth='profil',vjR=null;
+ if(h&&h.iv&&h.iv.length&&tage>=20&&h.iv[0][0]<=gY1(P.start)&&h.iv[h.iv.length-1][1]>=gY1(P.ende)){const lo=gHist(h,gY1(P.start),gY1(ld));if(lo>0){vjR=m3/lo;restM3=vjR*gHist(h,gY1(ld),gY1(P.ende));yr=1;meth='vj'}}
+ const m3P=yr?m3+restM3:null,kwhP=yr?m3P*T.f:null,kostP=yr?kwhP*T.ap/100+T.gp*tot/365:null;
+ const ab=g.abs.filter(a=>a.date>=P.start&&a.date<P.ende).sort((a,b)=>a.date<b.date?-1:1);
+ const bez=ab.filter(a=>gPaid(a,t)).reduce((s,a)=>s+(+a.eur||0),0),alle=ab.reduce((s,a)=>s+(+a.eur||0),0),offen=ab.filter(a=>!gPaid(a,t));
+ const rec=yr&&offen.length?Math.max(0,Math.ceil((kostP-bez)/offen.length/5)*5):null;
+ return {g,T,P,t,rs,ld,lv,m3,kwh,tage,tot,kAp,kGp,kost,yr,restM3,m3P,kwhP,kostP,ab,bez,alle,offen,saldoP:yr?alle-kostP:null,rec,meth,vjR}}
+function gSaldo(v){return v==null?'–':'<span class="'+(v>=0?'gpos':'gneg')+'">≈ '+eur(Math.abs(Math.round(v)))+' '+(v>=0?'Guthaben':'Nachzahlung')+'</span>'}
+function renderGas(){if(!$('gas'))return;const c=gasCalc(),{g,T,P}=c;
+ $('gTarifTxt').textContent=T.name+' · Zähler '+T.zn+' · '+nf(T.ap,2)+' ct/kWh · Grundpreis '+nf(T.gp,2)+' €/Jahr'+(T.lz?' · Preis fest bis '+gDate(T.lz):'');
+ $('gStand').textContent=nf(c.lv,3)+' m³';$('gRLast').textContent=c.rs.length?'zuletzt abgelesen: '+gD(c.ld).toLocaleDateString('de-DE'):'Stand zu Beginn ('+gD(P.start).toLocaleDateString('de-DE')+')';
+ $('gT1l').textContent='Verbrauch seit '+gD(P.start).toLocaleDateString('de-DE');$('gT1').textContent=nf(c.m3,0)+' m³';
+ $('gT1s').innerHTML='≈ '+nf(c.kwh,0)+' kWh · '+c.tage+' Tage'+(c.tage?'<br>Ø '+nf(c.m3/c.tage,1)+' m³ pro Tag':'');
+ $('gT2').textContent=eur(c.kost);$('gT2s').innerHTML='Arbeitspreis '+eur(c.kAp)+'<br>+ Grundpreis '+eur(c.kGp);
+ const nb=c.ab.filter(a=>gPaid(a,c.t)).length,cur=c.offen[0]||c.ab[c.ab.length-1];
+ $('gT3').textContent=eur(c.bez);$('gT3s').innerHTML=nb+' von '+c.ab.length+' Abschlägen'+(cur?' · aktuell '+eur(+cur.eur):'')+'<br>bis heute '+(c.bez-c.kost>=0?'<span class="gpos">'+eur(c.bez-c.kost)+' im Plus</span>':'<span class="gneg">'+eur(c.kost-c.bez)+' im Minus</span>');
+ $('gT4l').textContent='Prognose bis '+gD(P.ende).toLocaleDateString('de-DE');$('gT4').innerHTML=gSaldo(c.saldoP);
+ $('gT4s').innerHTML=c.yr?'≈ '+nf(c.m3P,0)+' m³ · '+nf(c.kwhP,0)+' kWh<br>Kosten ≈ '+eur(Math.round(c.kostP))+' · Abschläge '+eur(c.alle):'Ab ein paar Wochen nach Beginn möglich';
+ /* Empfehlung */
+ let r='';if(c.rec!=null&&c.offen.length){const now=+c.offen[0].eur,diff=c.rec-now;
+  r='<div class="grec">💡 Damit die Abrechnung bei etwa ±0 landet, reichen für die '+c.offen.length+' offenen Abschläge je <b>'+eur(c.rec)+'</b>'+(Math.abs(diff)<5?' – passt also so.':(diff<0?' (statt '+eur(now)+'). Wenn du nichts änderst, gibt es voraussichtlich Geld zurück.':' (statt '+eur(now)+'). Sonst droht eine Nachzahlung.'))+(Math.abs(diff)>=5?' <button class="b" id="gRecSet" style="padding:4px 10px;margin-left:6px">'+eur(c.rec)+' übernehmen</button>':'')+'</div>'}
+ $('gRec').innerHTML=r;if($('gRecSet'))$('gRecSet').onclick=()=>{if(!confirm('Alle offenen Abschläge auf '+eur(c.rec)+' setzen?\n\nDenk daran, den Abschlag auch auf meineentega.de zu ändern.'))return;c.offen.forEach(a=>a.eur=c.rec);gasSave()};
+ /* Abschlagliste */
+ const all=[...g.abs].sort((a,b)=>a.date<b.date?-1:1);
+ $('gAbList').innerHTML=all.length?'<table><tr><th>Fällig</th><th>Betrag</th><th>Status</th><th></th></tr>'+all.map(a=>{const p=gPaid(a,c.t),inP=a.date>=P.start&&a.date<P.ende;
+  return `<tr${inP?'':' style="opacity:.5"'}><td><input type="date" class="gAbD" data-gad="${a.id}" value="${a.date}"></td><td><input type="number" step="0.01" class="gAbIn" data-gae="${a.id}" value="${+a.eur}"> €</td><td><a href="#" data-gap="${a.id}" style="text-decoration:none">${p?'✅ bezahlt':'⏳ offen'}</a>${a.paid!=null?' <small title="von Hand gesetzt">✋</small>':''}</td><td><button class="x" data-gadel="${a.id}">✕</button></td></tr>`}).join('')+'</table>':'<small>Noch keine Abschläge eingetragen.</small>';
+ $('gAbFrom').innerHTML=all.filter(a=>!gPaid(a,c.t)).map(a=>`<option value="${a.date}">${gD(a.date).toLocaleDateString('de-DE',{month:'long',year:'numeric'})}</option>`).join('')||'<option value="">– keine offenen –</option>';
+ /* Zählerstände */
+ const rl=[{date:P.start,v:+P.stand,start:1},...c.rs];
+ $('gRList').innerHTML='<table><tr><th>Datum</th><th>Zählerstand</th><th>seit vorher</th><th>pro Tag</th><th></th></tr>'+rl.map((x,i)=>{const pv=rl[i-1],d=pv?+x.v-pv.v:null,n=pv?gDays(pv.date,x.date):0;
+  return `<tr><td>${gD(x.date).toLocaleDateString('de-DE')}</td><td><b>${nf(+x.v,3)}</b> m³${x.start?' <small>(Abrechnung)</small>':''}</td><td>${d!=null?nf(d,1)+' m³':''}</td><td>${d!=null&&n?nf(d/n,1)+' m³':''}</td><td>${x.id?`<button class="x" data-grdel="${x.id}">✕</button>`:''}</td></tr>`}).reverse().join('')+'</table>';
+ /* Diagramm m³/Tag */
+ {const iv=[];const h=g.hist[g.hist.length-1];if(h&&h.iv)h.iv.forEach(v=>iv.push({a:v[0],b:v[1],r:v[2]/Math.max(1,gDays(v[0],v[1])),k:'old'}));
+  for(let i=1;i<rl.length;i++)iv.push({a:rl[i-1].date,b:rl[i].date,r:(rl[i].v-rl[i-1].v)/Math.max(1,gDays(rl[i-1].date,rl[i].date)),k:'cur'});
+  if(c.yr&&gDays(c.ld,P.ende)>0)iv.push({a:c.ld,b:P.ende,r:c.restM3/gDays(c.ld,P.ende),k:'pro'});
+  if(iv.length){const x0=gD(iv.reduce((m,v)=>v.a<m?v.a:m,iv[0].a)),x1=gD(iv.reduce((m,v)=>v.b>m?v.b:m,iv[0].b)),W=640,H=170,L=30,B=22,mx=Math.max(1,...iv.map(v=>v.r))*1.15;
+   const X=d=>L+(gD(d)-x0)/(x1-x0)*(W-L-6),Y=v=>H-B-v/mx*(H-B-8);let sv=`<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block">`;
+   for(let y=0;y<=mx;y+=Math.max(1,Math.ceil(mx/4))){sv+=`<line x1="${L}" x2="${W}" y1="${Y(y)}" y2="${Y(y)}" stroke="currentColor" stroke-opacity=".12"/><text x="${L-5}" y="${Y(y)+4}" font-size="10" text-anchor="end" fill="currentColor" opacity=".6">${y}</text>`}
+   iv.forEach(v=>{const a=X(v.a),b=X(v.b);sv+=v.k=='pro'?`<rect x="${a+1}" y="${Y(v.r)}" width="${Math.max(1,b-a-2)}" height="${H-B-Y(v.r)}" fill="#f97316" fill-opacity=".12" stroke="#f97316" stroke-dasharray="4 3"><title>Prognose: ${nf(v.r,1)} m³/Tag</title></rect>`:`<rect x="${a+1}" y="${Y(v.r)}" width="${Math.max(1,b-a-2)}" height="${H-B-Y(v.r)}" fill="${v.k=='old'?'#9ca3af':'#2563eb'}" rx="2"><title>${gD(v.a).toLocaleDateString('de-DE')} – ${gD(v.b).toLocaleDateString('de-DE')}: ${nf(v.r,1)} m³/Tag</title></rect>`});
+   const d=new Date(x0.getFullYear(),x0.getMonth()+1,1);while(d<x1){const xx=X(iso(d));if(d.getMonth()%2==0)sv+=`<text x="${xx}" y="${H-6}" font-size="10" text-anchor="middle" fill="currentColor" opacity=".6">${M[d.getMonth()].slice(0,3)}${d.getMonth()==0?' '+String(d.getFullYear()).slice(2):''}</text>`;d.setMonth(d.getMonth()+1)}
+   $('gChart').innerHTML=sv+'</svg>'}else $('gChart').innerHTML=''}
+ /* Jahresvergleich */
+ {const rows=g.hist.map(h=>({l:h.lbl,k:h.kwh,kost:h.kost,s:h.saldo,p:0}));if(c.yr)rows.push({l:gD(P.start).getFullYear()+'/'+String(gD(P.ende).getFullYear()).slice(2),k:c.kwhP,kost:c.kostP,s:c.saldoP,p:1});const mx=Math.max(1,...rows.map(r=>r.k));
+  $('gYear').innerHTML='<table><tr><th>Zeitraum</th><th style="width:40%"></th><th style="text-align:right">kWh</th><th style="text-align:right">Kosten</th><th style="text-align:right">Ergebnis</th></tr>'+rows.map(r=>`<tr${r.p?' style="font-weight:600"':''}><td>${r.l}${r.p?' <small>(Prognose)</small>':''}</td><td><div style="height:12px;border-radius:6px;width:${r.k/mx*100}%;background:${r.p?'repeating-linear-gradient(90deg,#f97316 0 6px,rgba(249,115,22,.35) 6px 10px)':'#2563eb'}"></div></td><td style="text-align:right">${(r.p?'≈ ':'')+nf(r.k,0)}</td><td style="text-align:right">${r.kost?(r.p?'≈ ':'')+eur(Math.round(r.kost)):'–'}</td><td style="text-align:right">${r.s==null?'–':r.p?gSaldo(r.s):'<span class="'+(r.s>=0?'gpos':'gneg')+'">'+(r.s>=0?'+':'−')+eur(Math.abs(r.s))+'</span>'}</td></tr>`).join('')+'</table>';
+  $('gMeth').textContent=(c.meth=='vj'?'So rechnet die Prognose: Ihr habt bisher '+nf(c.vjR*100,0)+' % von dem verbraucht, was ihr im gleichen Zeitraum des Vorjahres gebraucht habt (laut letzter Rechnung). Für den Rest des Abrechnungsjahres wird euer Vorjahresverbrauch im selben Verhältnis angesetzt.':'So rechnet die Prognose: Der bisherige Verbrauch wird mit dem typischen Heizgas-Verlauf über das Jahr hochgerechnet (z. B. Januar ≈ 17 %, Juli ≈ 2 % des Jahresverbrauchs).')+' Ein sehr kalter oder milder Winter kann das Ergebnis um gut 100 € verschieben. Je öfter du den Zählerstand einträgst, desto genauer wird es.'}
+ renderHomeGas()}
+function renderHomeGas(){if(!$('homeGas'))return;try{const c=gasCalc();$('homeGas').innerHTML=c.yr?'Prognose: '+gSaldo(c.saldoP):'Verbrauch, Abschläge & Prognose'}catch(e){}}
+function gasSave(){save();renderGas()}
+function gasTarifOpen(){const g=gasDb(),T=g.tarif,P=g.per;$('gtName').value=T.name||'';$('gtZn').value=T.zn||'';$('gtAp').value=T.ap;$('gtGp').value=T.gp;$('gtF').value=T.f;$('gtLz').value=T.lz||'';$('gtStart').value=P.start;$('gtStand').value=P.stand;$('gtEnde').value=P.ende;$('gTarifM').hidden=false}
+function gasNeuOpen(){const g=gasDb(),T=g.tarif,c=gasCalc();$('gnEnde').value=g.per.ende;$('gnStand').value='';$('gnKwh').value='';$('gnKost').value='';$('gnSaldo').value='';$('gnAp').value=T.ap;$('gnGp').value=T.gp;$('gnF').value=T.f;$('gnAb').value=c.ab.length?+c.ab[c.ab.length-1].eur:'';$('gnAbD').value='';$('gnAbN').value=11;$('gNeuM').hidden=false}
+function initGas(){if(!$('gas'))return;gasDb();$('gRDate').value=iso(new Date());$('gAbAddD').value=iso(new Date());
+ $('gRAdd').onclick=()=>{const v=+String($('gRIn').value).replace(',','.'),d=$('gRDate').value,g=gasDb();if(!v||!d)return alert('Bitte Datum und Zählerstand eingeben');
+  const prev=[{date:g.per.start,v:+g.per.stand},...g.reads].filter(r=>r.date<d).sort((a,b)=>a.date<b.date?-1:1).pop();if(prev&&v<prev.v&&!confirm('Der Zählerstand ist kleiner als der vorige ('+nf(prev.v,3)+' m³). Trotzdem speichern?'))return;
+  g.reads=g.reads.filter(r=>r.date!==d);g.reads.push({id:'g'+Date.now(),date:d,v});$('gRIn').value='';gasSave()};
+ $('gRIn').onkeydown=e=>{if(e.key==='Enter')$('gRAdd').click()};
+ $('gRList').onclick=e=>{const id=e.target.dataset.grdel;if(id&&confirm('Zählerstand löschen?')){const g=gasDb();g.reads=g.reads.filter(r=>r.id!=id);gasSave()}};
+ $('gAbList').onclick=e=>{const g=gasDb(),t=iso(new Date());if(e.target.dataset.gadel){if(confirm('Abschlag löschen?')){g.abs=g.abs.filter(a=>a.id!=e.target.dataset.gadel);gasSave()}return}
+  const pid=e.target.dataset.gap;if(pid){e.preventDefault();const a=g.abs.find(x=>x.id==pid);const auto=a.date<=t,nv=!gPaid(a,t);if(nv===auto)delete a.paid;else a.paid=nv;gasSave()}};
+ $('gAbList').onchange=e=>{const g=gasDb(),id=e.target.dataset.gae||e.target.dataset.gad,a=g.abs.find(x=>x.id==id);if(!a)return;if(e.target.dataset.gae)a.eur=+e.target.value||0;else if(e.target.value)a.date=e.target.value;gasSave()};
+ $('gAbSet').onclick=()=>{const f=$('gAbFrom').value,v=+$('gAbNeu').value,g=gasDb(),t=iso(new Date());if(!f)return alert('Es gibt keine offenen Abschläge.');if(!v)return alert('Bitte neuen Betrag eingeben');
+  const L=g.abs.filter(a=>a.date>=f&&!gPaid(a,t));if(!confirm(L.length+' Abschläge ab '+gD(f).toLocaleDateString('de-DE',{month:'long',year:'numeric'})+' auf '+eur(v)+' setzen?'))return;L.forEach(a=>a.eur=v);$('gAbNeu').value='';gasSave()};
+ $('gAbAdd').onclick=()=>{const d=$('gAbAddD').value,v=+$('gAbAddE').value;if(!d||!v)return alert('Bitte Datum und Betrag eingeben');gasDb().abs.push({id:'a'+Date.now(),date:d,eur:v});$('gAbAddE').value='';gasSave()};
+ $('gtSave').onclick=()=>{const g=gasDb(),T=g.tarif,P=g.per;T.name=$('gtName').value;T.zn=$('gtZn').value;T.ap=+$('gtAp').value||T.ap;T.gp=+$('gtGp').value||0;T.f=+$('gtF').value||T.f;T.lz=$('gtLz').value;
+  if($('gtStart').value)P.start=$('gtStart').value;if($('gtStand').value!=='')P.stand=+$('gtStand').value;if($('gtEnde').value)P.ende=$('gtEnde').value;$('gTarifM').hidden=true;gasSave()};
+ $('gnSave').onclick=()=>{const g=gasDb(),P=g.per,e=$('gnEnde').value,st=+$('gnStand').value;if(!e||!st)return alert('Bitte Stichtag und Zählerstand eingeben');
+  const kwh=+$('gnKwh').value||Math.round((st-P.stand)*g.tarif.f),rl=[{date:P.start,v:+P.stand},...g.reads.filter(r=>r.date>P.start&&r.date<e).sort((a,b)=>a.date<b.date?-1:1),{date:e,v:st}];
+  g.hist.push({lbl:gD(P.start).getFullYear()+'/'+String(gD(e).getFullYear()).slice(2),von:P.start,bis:e,kwh,m3:Math.round(st-P.stand),kost:+$('gnKost').value||null,saldo:$('gnSaldo').value===''?null:+$('gnSaldo').value,iv:rl.slice(1).map((r,i)=>[rl[i].date,r.date,Math.round((r.v-rl[i].v)*10)/10])});
+  g.tarif.ap=+$('gnAp').value||g.tarif.ap;g.tarif.gp=+$('gnGp').value||g.tarif.gp;g.tarif.f=+$('gnF').value||g.tarif.f;
+  const ne=gD(e);ne.setFullYear(ne.getFullYear()+1);g.per={start:e,stand:st,ende:iso(ne)};g.reads=g.reads.filter(r=>r.date>=e);
+  const ab=+$('gnAb').value,d0=$('gnAbD').value,n=+$('gnAbN').value||11;if(ab&&d0){g.abs=g.abs.filter(a=>a.date<e);for(let i=0;i<n;i++){const d=gD(d0);d.setMonth(d.getMonth()+i);g.abs.push({id:'a'+Date.now()+i,date:iso(d),eur:ab})}}
+  $('gNeuM').hidden=true;gasSave()};
+ renderGas()}
 /* ===== Garten ===== */
 let GWX=null;
 const GST={vor:'🏠 Vorkultur',draussen:'☀️ Draußen',ernte:'🌶️ In Ernte',ende:'✔️ Abgeschlossen'};
@@ -4870,7 +5046,7 @@ function fsUi(){const st=$('fsSt'),b=$('fsBtn');
   else{st.className='fst warn';st.innerHTML='💾 <b>Nur im Browser gespeichert</b>';b.textContent='Datendatei einrichten';b.hidden=false}}
 function fsQueue(){if(!fsOk)return;clearTimeout(fsT);fsT=setTimeout(fsWrite,400)}
 async function fsWrite(){if(!fsOk)return;try{const w=await fsH.createWritable();await w.write(JSON.stringify(db,null,1));await w.close();fsLast=new Date()}catch(e){fsOk=false;console.warn(e)}fsUi()}
-function fsRefresh(){try{renderCar()}catch(e){}render();renderCal();renderUp();renderHome();renderGarden();if(window.initSav){try{renderSav()}catch(e){}}if(window.initKas){try{renderKas()}catch(e){}}}
+function fsRefresh(){try{renderCar()}catch(e){}try{renderGas()}catch(e){}render();renderCal();renderUp();renderHome();renderGarden();if(window.initSav){try{renderSav()}catch(e){}}if(window.initKas){try{renderKas()}catch(e){}}}
 async function fsSync(){let f=null;try{const t=await (await fsH.getFile()).text();if(t.trim())f=JSON.parse(t)}catch(e){f=null}
   if(f&&f.hb&&(f.savedAt||0)>(db.savedAt||0)){if(confirm('In der Datendatei sind neuere Daten ('+new Date(f.savedAt).toLocaleString('de-DE')+') als im Browser.\n\nOK = Daten aus der Datei laden\nAbbrechen = Browser-Daten behalten und Datei überschreiben')){db=f;try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){}fsRefresh();fsUi();return}}
   await fsWrite()}
@@ -5197,7 +5373,7 @@ function init(){
   $('cPrev').onclick=()=>{cM.setMonth(cM.getMonth()-1);renderCal()};$('cNext').onclick=()=>{cM.setMonth(cM.getMonth()+1);renderCal()};
   $('cToday').onclick=()=>{cM=new Date();cM.setDate(1);renderCal()};
   $('eAdd').onclick=()=>{if(!$('eDate').value||!$('eText').value)return alert('Bitte Datum und Text eingeben');db.cal=db.cal||[];db.cal.push({id:Date.now()+'',date:$('eDate').value,text:$('eText').value});$('eText').value='';save();renderCal();renderUp()};
-  initSav();initKas();render();renderCal();initShow();loadWx();setInterval(loadWx,10*60000);try{wkLaden()}catch(e){}renderHomeSky();renderSky();initQuick();renderUp();initGarden();initCar();initFuel();setTimeout(renderBrief,0);setInterval(renderBrief,5*60000);fsInit();loadAurora();setInterval(loadAurora,15*60000);try{renderPlanets();renderAmpel();initSkyMap()}catch(e){console.warn(e)}try{initLaunches()}catch(e){console.warn(e)}try{initGcal()}catch(e){console.warn(e)}try{initNotes()}catch(e){console.warn(e)}try{initIdeas()}catch(e){console.warn(e)}setInterval(()=>{try{renderPlanets();renderAmpel()}catch(e){}},30*60000);
+  initSav();initKas();render();renderCal();initShow();loadWx();setInterval(loadWx,10*60000);try{wkLaden()}catch(e){}renderHomeSky();renderSky();initQuick();renderUp();initGarden();initCar();try{initGas()}catch(e){console.warn(e)}initFuel();setTimeout(renderBrief,0);setInterval(renderBrief,5*60000);fsInit();loadAurora();setInterval(loadAurora,15*60000);try{renderPlanets();renderAmpel();initSkyMap()}catch(e){console.warn(e)}try{initLaunches()}catch(e){console.warn(e)}try{initGcal()}catch(e){console.warn(e)}try{initNotes()}catch(e){console.warn(e)}try{initIdeas()}catch(e){console.warn(e)}setInterval(()=>{try{renderPlanets();renderAmpel()}catch(e){}},30*60000);
 }
 /* ===== Facebook-Bereich: Skripte (früher fb.html) ===== */
 function fbInit(){
