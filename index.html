@@ -3614,12 +3614,12 @@ body.dark #spiel .sgTag{background:#1f3a22;color:#a8e0a0}body.dark #spiel .sgTag
 #spiel li:has(>table){list-style:none;margin-left:-20px}
 #spiel .sgKpi b{display:block;font-size:24px}#spiel .sgKpi span{font-size:12px;opacity:.75}
 </style>
-<div class="sgHero"><div><h2>🎮 Spielentwicklung</h2><div style="font-size:20px;font-weight:700">⚒️ Odenforge · 🏰 Valewright</div><div style="opacity:.85">Kingmans Spieleschmiede · Stand: <b id="sgStand">Alpha 0.0.0.4.52 · 29.11.2026</b></div></div>
+<div class="sgHero"><div><h2>🎮 Spielentwicklung</h2><div style="font-size:20px;font-weight:700">⚒️ Odenforge · 🏰 Valewright</div><div style="opacity:.85">Kingmans Spieleschmiede · Stand: <b id="sgStand">Alpha 0.0.0.4.53 · 29.11.2026</b></div></div>
 <div><a class="sgBtn" href="https://sakomobil-beep.github.io/valewright/" target="_blank" rel="noopener">▶ Valewright (Godot)</a><a class="sgBtn alt" href="https://odenforge.itch.io/" target="_blank" rel="noopener">🕹️ itch.io</a><a class="sgBtn alt" href="https://valewright.de" target="_blank" rel="noopener">🌐 valewright.de</a></div></div>
 <div class="card" style="margin-top:14px">
-  <div class="wfh"><h3 style="margin-top:0">🏰 Valewright – Baue. Wirtschafte. Herrsche.</h3><small style="opacity:.65">Stand: 29.11.2026, 17:55 Uhr · Alpha 0.0.0.4.52</small></div>
+  <div class="wfh"><h3 style="margin-top:0">🏰 Valewright – Baue. Wirtschafte. Herrsche.</h3><small style="opacity:.65">Stand: 29.11.2026, 18:35 Uhr · Alpha 0.0.0.4.53</small></div>
   <p style="margin:4px 0 0;opacity:.85">Gemütliches Aufbauspiel im Odenwald nach Vorbild Die Siedler 3: freies Laufen ohne Straßen, Warenketten wie bei Anno, Fachwerkdörfer, Siedler mit Namen, Gebiete und KI-Gegner. Godot 4.7.2, Deutsch/Englisch, Windows-Setup. Alles, was das Spiel kann – immer der aktuelle Stand; Neues ist mit „neu TT.MM.“ markiert. Ganz unten das komplette Änderungsprotokoll.</p>
-  <div class="sgKpi"><div><b>52</b><span>Gebäude</span></div><div><b>43</b><span>Waren</span></div><div><b>5</b><span>Hausstufen</span></div><div><b>6</b><span>Freischalt-Stufen</span></div><div><b>26</b><span>Tutorial-Schritte</span></div><div><b>4</b><span>Kampagnen-Kapitel</span></div><div><b>161</b><span>Protokoll-Einträge</span></div></div>
+  <div class="sgKpi"><div><b>52</b><span>Gebäude</span></div><div><b>43</b><span>Waren</span></div><div><b>5</b><span>Hausstufen</span></div><div><b>6</b><span>Freischalt-Stufen</span></div><div><b>26</b><span>Tutorial-Schritte</span></div><div><b>4</b><span>Kampagnen-Kapitel</span></div><div><b>162</b><span>Protokoll-Einträge</span></div></div>
 </div>
 <div class="wfgrid">
 <div class="card">
@@ -3713,6 +3713,7 @@ body.dark #spiel .sgTag{background:#1f3a22;color:#a8e0a0}body.dark #spiel .sgTag
 </ul></details>
 <details><summary>Pausen</summary><ul>
 <li>Untätige Arbeiter setzen sich auf einen Schemel vor ihrem Haus: <b>Zeitung lesen</b> (Doppelseite mit Zeilen innen und Titelseite außen, umblättern, aufschauen), <b>Pfeife rauchen</b>, <b>dösen</b> (Zzz)</li>
+<li>Jeder Arbeiter hat seinen <b>eigenen Schemel</b> – bei zwei Arbeitern sitzen beide nebeneinander <span class="tg">neu 29.11.</span></li>
 <li>Zeitung richtig herum: Knick zum Leser, außen Titelseite mit Kopf und Bild, Hände an den Rändern <span class="tg">neu 29.11.</span></li>
 <li>Siedler haben Kniegelenke und sitzen richtig auf dem Schemel <span class="tg">neu 29.11.</span></li>
 </ul></details>
@@ -3968,7 +3969,8 @@ b.addEventListener('click',()=>{b.style.display='none'});document.addEventListen
 <li><a href="https://docs.godotengine.org/de/stable/" target="_blank" rel="noopener">Godot-Dokumentation</a> · <a href="https://godotengine.org/download/" target="_blank" rel="noopener">Godot herunterladen</a></li>
 <li>Vorbilder: Die Siedler 2/3, Anno 117, Manor Lords, Pioneers of Pagonia</li></ul></div>
 </div></div>
-<div class="card" style="margin-top:14px"><h3 style="margin-top:0">📜 Änderungsprotokoll <small style="opacity:.6">(161 Einträge, neueste oben)</small></h3><ul style="line-height:1.6">
+<div class="card" style="margin-top:14px"><h3 style="margin-top:0">📜 Änderungsprotokoll <small style="opacity:.6">(162 Einträge, neueste oben)</small></h3><ul style="line-height:1.6">
+<li><b>29.11.2026, 18:35 Uhr · Alpha 0.0.0.4.53</b> – Betriebe mit zwei Arbeitern (z. B. Sägewerk): jeder Arbeiter hat seinen eigenen Schemel nebeneinander links der Tür (settlers._seat_of, b.stools). Vorher saßen beide genau übereinander auf einem Schemel – daher sah man gleichzeitig Zeitung und „z z“.</li>
 <li><b>29.11.2026, 17:55 Uhr · Alpha 0.0.0.4.52</b> – Zeitung wird richtig herum gehalten: Knick zum Leser, außen eine Titelseite mit Kopf und Bild, Hände an den Rändern (vorher sah es von vorn aus, als zeige der Siedler uns die Innenseiten). Gras: jedes Gebäude bekommt eine Bodenmaske aus seinem Modell (25-cm-Raster, grass.gd ground_mask) – kein Gras mehr durch Böden, Plätze, Podeste und Hof-Zubehör. Alle 55 Lexikon-Bilder neu gerendert und geprüft (Bauplatz eben, Gras wie im Spiel).</li>
 <li><b>29.11.2026, 15:20 Uhr · Alpha 0.0.0.4.51</b> – Marktplatz und Denkmal: auf dem runden Platz mit Steinweg wächst kein Gras mehr (Kreisfläche aus dem Modell, grass.gd PLAZA_R); Büsche und Farne verschwinden unter jedem Bauplatz (terrain.clear_undergrowth). Lexikon-Bilder von Marktplatz und Denkmal neu gerendert, Renderer ebnet den Bauplatz wie im Spiel.</li>
 <li><b>29.11.2026, 15:05 Uhr</b> – Spielentwicklung: Lexikon mit Bildern direkt aus dem Spiel. 🏠 Gebäude-Lexikon (55 Modellbilder mit Hof-Zubehör, Kosten, Ein-/Ausgängen, Durchgang, Freischalt-Stufe und Arbeiterfigur, nach Baumenü-Kategorien), 🏘️ Hausstufen im Bild, 📦 alle 37 Waren mit Hersteller und Verbraucher, 👤 37 Berufsfiguren, 🔗 Warenketten als Bilderkette; Bilder zum Vergrößern antippen. Renderer tools/render_lexikon.gd (rendert in der echten Spielwelt), Seitenbau sim/gen_lexikon.py.</li>
