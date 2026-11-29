@@ -2364,7 +2364,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>30.11.2026, 00:05 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>30.11.2026, 00:20 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -3627,7 +3627,7 @@ body.dark #spiel .sgTag{background:#1f3a22;color:#a8e0a0}body.dark #spiel .sgTag
 <div class="card" style="margin-top:14px">
   <div class="wfh"><h3 style="margin-top:0">🏰 Valewright – Baue. Wirtschafte. Herrsche.</h3><small style="opacity:.65">Stand: 29.11.2026, 23:33 Uhr · Alpha 0.0.0.4.61</small></div>
   <p style="margin:4px 0 0;opacity:.85">Gemütliches Aufbauspiel im Odenwald nach Vorbild Die Siedler 3: freies Laufen ohne Straßen, Warenketten wie bei Anno, Fachwerkdörfer, Siedler mit Namen, Gebiete und KI-Gegner. Godot 4.7.2, Deutsch/Englisch, Windows-Setup. Alles, was das Spiel kann – immer der aktuelle Stand; Neues ist mit „neu TT.MM.“ markiert. Ganz unten das komplette Änderungsprotokoll.</p>
-  <div class="sgKpi"><div><b>52</b><span>Gebäude</span></div><div><b>43</b><span>Waren</span></div><div><b>5</b><span>Hausstufen</span></div><div><b>6</b><span>Freischalt-Stufen</span></div><div><b>26</b><span>Tutorial-Schritte</span></div><div><b>4</b><span>Kampagnen-Kapitel</span></div><div><b>173</b><span>Protokoll-Einträge</span></div></div>
+  <div class="sgKpi"><div><b>52</b><span>Gebäude</span></div><div><b>43</b><span>Waren</span></div><div><b>5</b><span>Hausstufen</span></div><div><b>6</b><span>Freischalt-Stufen</span></div><div><b>26</b><span>Tutorial-Schritte</span></div><div><b>4</b><span>Kampagnen-Kapitel</span></div><div><b>174</b><span>Protokoll-Einträge</span></div></div>
 </div>
 <div class="card" id="sgBauplaene" style="margin-top:14px">
 <div class="wfh"><h3 style="margin-top:0">📐 Baupläne – jedes Gebäude Schritt für Schritt <span class="tg">neu 30.11.</span></h3><small style="opacity:.65">Stand: 30.11.2026, 00:10 Uhr · vereinfacht</small></div>
@@ -3642,6 +3642,7 @@ body.dark #spiel .sgTag{background:#1f3a22;color:#a8e0a0}body.dark #spiel .sgTag
 <li>Die übrigen Geräte stehen als <b>Deko</b> am Haus (damit der Betrieb echt aussieht), werden aber nicht benutzt.</li>
 <li>Bringplatz leer → Arbeiter wartet. Abholplatz voll → Pause.</li>
 <li>Bring- und Abholplatz liegen frei, getrennt, ohne Kollision mit Haus oder Zubehör.</li>
+<li><b>Keine Kollision mit Modellen (Kingman, 30.11.):</b> Arbeiter, Träger und Tiere laufen nie durch Häuser, Geräte, Zäune oder Deko – Wege führen außen herum bzw. durch Tür und Tor. Geräte und Deko stehen frei, nichts steckt im Haus oder ineinander. Jedes Modell bekommt eine Sperrfläche (wie die Hitbox bei Anno), und jeder neue Ablauf wird im Test auf Durchlaufen geprüft.</li>
 <li>Vorbilder: echte Handwerke von früher + Pioneers of Pagonia (Ein-/Ausgangsstapel je Gebäude), Anno (niemand läuft durch Häuser, leicht versetzte Arbeitstakte), Siedler 3 (jeder Schritt sichtbar).</li>
 <li>Geräte kommen aus dem Geräte-Baukasten (detailliert, sehr gute Qualität), Gruppe für Gruppe mit Vorschaubild.</li>
 </ul>
@@ -4048,7 +4049,8 @@ b.addEventListener('click',()=>{b.style.display='none'});document.addEventListen
 <li><a href="https://docs.godotengine.org/de/stable/" target="_blank" rel="noopener">Godot-Dokumentation</a> · <a href="https://godotengine.org/download/" target="_blank" rel="noopener">Godot herunterladen</a></li>
 <li>Vorbilder: Die Siedler 2/3, Anno 117, Manor Lords, Pioneers of Pagonia</li></ul></div>
 </div></div>
-<div class="card" style="margin-top:14px"><h3 style="margin-top:0">📜 Änderungsprotokoll <small style="opacity:.6">(173 Einträge, neueste oben)</small></h3><ul style="line-height:1.6">
+<div class="card" style="margin-top:14px"><h3 style="margin-top:0">📜 Änderungsprotokoll <small style="opacity:.6">(174 Einträge, neueste oben)</small></h3><ul style="line-height:1.6">
+<li><b>30.11.2026, 00:20 Uhr</b> – Baupläne: neue Regel „Keine Kollision mit Modellen“ – niemand läuft durch Häuser, Geräte, Zäune oder Deko, Geräte stehen frei, Sperrfläche je Modell, jeder Ablauf wird auf Durchlaufen getestet. <span class="tg">neu 30.11.</span></li>
 <li><b>30.11.2026, 00:10 Uhr</b> – <b>Baupläne vereinfacht</b> (Kingmans Wunsch): jeder Betrieb nach einem Muster – Ware vom Bringplatz holen → an höchstens zwei Hauptgeräten arbeiten → Produkt auf den Abholplatz. Übrige Geräte stehen als Deko am Haus. Alle Betriebe als Tabelle (Holen · Hauptgerät 1 · Hauptgerät 2 · Ablegen · Deko). Dazu Vorschau Geräte-Baukasten Gruppe 1 „Schmiede-Satz“ (Esse mit Blasebalg, Amboss, Löschtrog, Schleifstein, Werkzeugwand, Rennofen, Schmelztiegel, Prägestock) – noch nicht im Spiel. <span class="tg">neu 30.11.</span></li>
 <li><b>29.11.2026, 23:55 Uhr</b> – Neuer Bereich <b>📐 Baupläne</b>: Auf Kingmans Wunsch bekommt jedes Gebäude zuerst einen Bauplan (echtes Vorbild aus der Recherche, Aussehen, Arbeitsschritte, Bringplatz, Abholplatz), den Kingman abnickt, bevor gebaut wird. Neue Grundregel für alle Betriebe: Träger legt die benötigte Ware sichtbar auf den <b>Bringplatz</b> → Arbeiter nimmt sie, geht an seinen Arbeitsplatz und verarbeitet sie → fertiges Produkt auf den <b>Abholplatz</b>. Dazu Vorbilder aus Pioneers of Pagonia, Anno 1800 und Siedler 3. Status je Gebäude (✅ / 🟡 / 🔴) und vorgeschlagene Reihenfolge (zuerst Bringplatz für alle, dann Waffenschmied, Eisenschmelze, Köhlerei, Brauerei …). <span class="tg">neu 29.11.</span></li>
 <li><b>29.11.2026, 23:33 Uhr · Alpha 0.0.0.4.61</b> – Kingmans Fehlermeldungen behoben: <b>Schwebende Teile an den Bergen</b> – Büsche, Farne, Felsen, Geröll, Latschen und Alpenblumen wurden nach der exakten Höhe gesetzt, der gezeichnete Boden liegt am steilen Hang aber bis ~1 m daneben; jetzt sitzt alles genau auf der gezeichneten Fläche (auch Bäume, Erzvorkommen und neu gepflanzte Bäume), und beim Einebnen eines Bauplatzes wandert die Deko drumherum mit. <b>Tierhöfe</b>: In Kuhstall, Schäferei und Schweinezucht geht der Arbeiter außen um den Stall herum und durch das offene Gattertor hinein und wieder hinaus – nicht mehr durchs Gebäude oder über den Zaun. <b>Schäferei</b> braucht jetzt wie der Kuhstall Getreide und Wasser für die Tiere; neben dem Futtertrog steht eine Tränke (auch beim Kuhstall). <span class="tg">neu 29.11.</span></li>
