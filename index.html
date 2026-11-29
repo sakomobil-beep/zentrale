@@ -2364,7 +2364,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>29.11.2026, 23:35 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>29.11.2026, 23:55 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -3627,7 +3627,216 @@ body.dark #spiel .sgTag{background:#1f3a22;color:#a8e0a0}body.dark #spiel .sgTag
 <div class="card" style="margin-top:14px">
   <div class="wfh"><h3 style="margin-top:0">🏰 Valewright – Baue. Wirtschafte. Herrsche.</h3><small style="opacity:.65">Stand: 29.11.2026, 23:33 Uhr · Alpha 0.0.0.4.61</small></div>
   <p style="margin:4px 0 0;opacity:.85">Gemütliches Aufbauspiel im Odenwald nach Vorbild Die Siedler 3: freies Laufen ohne Straßen, Warenketten wie bei Anno, Fachwerkdörfer, Siedler mit Namen, Gebiete und KI-Gegner. Godot 4.7.2, Deutsch/Englisch, Windows-Setup. Alles, was das Spiel kann – immer der aktuelle Stand; Neues ist mit „neu TT.MM.“ markiert. Ganz unten das komplette Änderungsprotokoll.</p>
-  <div class="sgKpi"><div><b>52</b><span>Gebäude</span></div><div><b>43</b><span>Waren</span></div><div><b>5</b><span>Hausstufen</span></div><div><b>6</b><span>Freischalt-Stufen</span></div><div><b>26</b><span>Tutorial-Schritte</span></div><div><b>4</b><span>Kampagnen-Kapitel</span></div><div><b>171</b><span>Protokoll-Einträge</span></div></div>
+  <div class="sgKpi"><div><b>52</b><span>Gebäude</span></div><div><b>43</b><span>Waren</span></div><div><b>5</b><span>Hausstufen</span></div><div><b>6</b><span>Freischalt-Stufen</span></div><div><b>26</b><span>Tutorial-Schritte</span></div><div><b>4</b><span>Kampagnen-Kapitel</span></div><div><b>172</b><span>Protokoll-Einträge</span></div></div>
+</div>
+<div class="card" id="sgBauplaene" style="margin-top:14px">
+<div class="wfh"><h3 style="margin-top:0">📐 Baupläne – jedes Gebäude Schritt für Schritt <span class="tg">neu 29.11.</span></h3><small style="opacity:.65">Stand: 29.11.2026, 23:55 Uhr</small></div>
+<p style="margin:4px 0">Stand: 29.11.2026, 23:55 Uhr · Grundlage: Recherche, wie die Betriebe früher wirklich gearbeitet haben.</p>
+<p style="margin:4px 0"><b>Ablauf:</b> Kingman nickt jeden Bauplan einzeln ab („ok“ oder Änderungen) – erst danach wird gebaut.</p>
+<h4 style="margin:14px 0 4px">Grundregeln für jeden Betrieb (Kingmans Ablauf)</h4>
+<ol>
+<li><b>Bringplatz:</b> Der Träger bringt die Ware, die der Betrieb braucht, und legt sie sichtbar auf den Bringplatz (Stapel, Kiste, Sack oder Korb neben der Tür). Was dort liegt, ist genau der Vorrat des Betriebs.</li>
+<li><b>Arbeiter holt:</b> Der Arbeiter nimmt das Stück vom Bringplatz, trägt es sichtbar zu seinem Arbeitsplatz …</li>
+<li><b>… und verarbeitet es dort</b> Schritt für Schritt an den passenden Werkzeugen (Beispiel Goldschmied: Golderz holen → an die Esse → schmelzen → gießen → Ring formen → polieren).</li>
+<li><b>Abholplatz:</b> Das fertige Produkt trägt er sichtbar zum Abholplatz; erst dort zählt es.</li>
+<li>Bringplatz und Abholplatz liegen frei, getrennt voneinander und kollidieren nicht mit Haus oder Hof-Zubehör.</li>
+<li>Jede Animation passt zum Arbeitsschritt; Pflanzen und Felder locker und natürlich.</li>
+<li>Vor dem Bauen: Vorbild nachschlagen (echte Arbeitsweise + ähnliche Spiele), Bauplan zeigen, abnicken lassen.</li>
+<li>Ist der Bringplatz leer, wartet der Arbeiter; ist der Abholplatz voll, pausiert er.</li>
+</ol>
+<h4 style="margin:14px 0 4px">Was ähnliche Spiele so machen (übernommen)</h4>
+<ul>
+<li><b>Pioneers of Pagonia</b> (Volker Wertich, Siedler-Erfinder): Jedes Betriebsgebäude hat eigene Eingangs- und Ausgangsstapel; fehlt Eingangsware oder ist der Ausgangsstapel voll, stockt die Produktion. Jeder Herstellungsschritt ist ausführlich animiert und nachvollziehbar. → entspricht genau Bringplatz + Abholplatz.</li>
+<li><b>Anno 1800:</b> Jedes Modell hat eine Hitbox, damit niemand durch Häuser läuft; dazu ein Zufallsfaktor, damit nicht alle Arbeiter in gleichen Betrieben gleichzeitig dieselbe Bewegung machen. → übernehmen: Laufwege um Gebäude, leicht versetzte Arbeitstakte.</li>
+<li><b>Die Siedler 3:</b> Man schaut z. B. dem Bäcker beim Backen zu; Träger bringen sichtbar Bretter und Steine. → jeder Schritt sichtbar.</li>
+<li>Genaue Abläufe einzelner Gebäude aus diesen Spielen ließen sich im Netz nicht Schritt für Schritt nachlesen (nur Videos); die Baupläne unten stützen sich deshalb auf die echten historischen Arbeitsweisen.</li>
+</ul>
+<p style="margin:4px 0"><b>Heute:</b> Träger-Waren verschwinden im Gebäude (nur Zahl im Vorrat), es gibt noch keinen sichtbaren Bringplatz – das wird als Erstes für alle Betriebe eingebaut.</p>
+<p style="margin:4px 0">Status: ✅ frisch überarbeitet (nur Bringplatz nachrüsten) · 🟡 Ablauf vorhanden, aber unvollständig · 🔴 kein eigener Ablauf</p>
+<h4 style="margin:14px 0 4px">Vorgeschlagene Reihenfolge</h4>
+<ol>
+<li>Bringplatz für alle Betriebe (Grundregel 1–2)</li>
+<li>Waffenschmied 🔴 · 2. Eisenschmelze · 3. Köhlerei · 4. Brauerei · 5. Kelterei · 6. Bogenbauer · 7. Seilerei · 8. Weberei · 9. Wagner · 10. Werkzeugschmied · 11. Münzprägerei · 12. Goldschmied · 13. Metzger · 14. Bäckerei · 15. Käserei · 16. Konditorei · 17. Räucherei · 18. Schneiderei · 19. Waffenschnitzer · 20. Bergwerke · 21. Steinbruch + Steinmetz · 22. Fischer · 23. Holzfäller, Förster, Bauernhof, Rutengänger · danach Nicht-Betriebe (Aussehen)</li>
+</ol>
+<h4 style="margin:14px 0 4px">Rohstoffe</h4>
+<details><summary>Holzfäller 🟡</summary>
+<ul>
+<li><b>Vorbild:</b> Holzfäller mit Axt, Hütte mit Hackklotz und Stammlager.</li>
+<li><b>Ablauf:</b> zum Baum → Fallkerbe hacken → fällen (Baum kippt) → entasten → Stamm schultern → Abholplatz (Stammstapel).</li>
+<li><b>Bringplatz:</b> keiner. <b>Abholplatz:</b> Stämme quer gestapelt.</li>
+</ul>
+</details>
+<details><summary>Förster 🟡</summary>
+<ul>
+<li><b>Vorbild:</b> Förster mit Pflanzgarten (Beet mit jungen Bäumchen) am Haus.</li>
+<li><b>Ablauf:</b> Setzling im Pflanzgarten ausheben → zur Fläche tragen → Loch graben → pflanzen → angießen.</li>
+<li><b>Bringplatz/Abholplatz:</b> keiner (Bäume wachsen nach).</li>
+</ul>
+</details>
+<details><summary>Steinbruch (Steinmine) 🔴</summary>
+<ul>
+<li><b>Vorbild:</b> Felswand mit Reihe von Keillöchern, Hebebaum, Rollen.</li>
+<li><b>Ablauf:</b> Keile in die Keillöcher treiben → Block löst sich → mit Hebel und Rollen zum Werkplatz → grob zu Quadern spalten → Abholplatz.</li>
+<li><b>Bringplatz:</b> Essenskorb (Brot, Fisch oder Schinken). <b>Abholplatz:</b> Rohquader.</li>
+</ul>
+</details>
+<details><summary>Steinmetz 🟡</summary>
+<ul>
+<li><b>Vorbild:</b> Steinmetz-Werkplatz mit Werkbank (Bock), Fäustel, Spitzeisen, Scharriereisen.</li>
+<li><b>Ablauf:</b> Fels in der Nähe: Keile setzen, Stein abspalten → zum Werkbock → mit Spitzeisen grob abspitzen → mit Scharriereisen Flächen glätten → Quader zum Abholplatz.</li>
+<li><b>Abholplatz:</b> behauene Sandstein-Quader.</li>
+</ul>
+</details>
+<details><summary>Bergwerke: Eisenmine, Kohlemine, Goldmine 🔴</summary>
+<ul>
+<li><b>Vorbild:</b> Stollen-Mundloch mit Holzausbau, Hunt (Förderwagen) auf Bohlen, Haspel, Halde; Hauer mit Schlägel und Eisen.</li>
+<li><b>Ablauf:</b> Bergmann holt Essen am Bringplatz → geht in den Stollen (verschwindet) → Hunt rollt voll heraus → Erz auf die Halde kippen → Erz klauben (Gold: in der Rinne waschen, Nuggets auslesen) → Korb zum Abholplatz.</li>
+<li><b>Bringplatz:</b> Essenskorb. <b>Abholplatz:</b> Erz-/Kohlekorb.</li>
+</ul>
+</details>
+<details><summary>Fischer 🟡</summary>
+<ul>
+<li><b>Vorbild:</b> Steg am Ufer, Kahn, Netz und Reusen, Trockengestell für Netze.</li>
+<li><b>Ablauf:</b> Netz vom Gestell → am Steg auswerfen → warten → einholen → Fische in den Korb → Netz zum Trocknen aufhängen → Korb zum Abholplatz.</li>
+</ul>
+</details>
+<details><summary>Bauernhof 🟡</summary>
+<ul>
+<li><b>Vorbild:</b> Getreidefelder, Pflug, Sense, Garben, Scheune.</li>
+<li><b>Ablauf:</b> pflügen → säen → wachsen → mit der Sense mähen → Garben binden → Garbe zum Abholplatz.</li>
+</ul>
+</details>
+<details><summary>Rutengänger 🟡</summary>
+<ul>
+<li><b>Ablauf:</b> geht mit Wünschelrute über den Berg → Rute schlägt aus → steckt Fähnchen (Vorkommen).</li>
+</ul>
+</details>
+<details><summary>Brunnen ✅ (eigenes Modell mit Welle und Eimer)</summary>
+</details>
+<details><summary>Lehmgrube ✅ · Hopfenbauer ✅ · Flachsbauer ✅ · Winzer ✅ · Imkerei ✅</summary>
+</details>
+<details><summary>Schweinezucht ✅ · Kuhstall ✅ · Schäferei ✅ – Bringplatz für Getreide + Wasser nachrüsten</summary>
+</details>
+<h4 style="margin:14px 0 4px">Verarbeitung</h4>
+<details><summary>Waffenschmied 🔴 (hat noch gar keinen Ablauf)</summary>
+<ul>
+<li><b>Vorbild:</b> Schmiede mit Esse und Blasebalg, Amboss, Löschtrog, Schleifstein, Werkbank.</li>
+<li><b>Schwert:</b> Eisenbarren + Kohle vom Bringplatz → Esse anfachen → Barren glühen → am Amboss ausschmieden → im Löschtrog härten → am Schleifstein schleifen → Griff wickeln → Schwert zum Abholplatz.</li>
+<li><b>Schild:</b> Bretter vom Bringplatz → zur runden Scheibe fügen → Eisenrand und Buckel aufnieten → bemalen → Schild zum Abholplatz.</li>
+<li>Abwechselnd Schwert und Schild.</li>
+</ul>
+</details>
+<details><summary>Eisenschmelze 🟡 (Barren bisher nicht sichtbar)</summary>
+<ul>
+<li><b>Vorbild:</b> Rennofen aus Lehm mit Blasebalg; Schlacke rinnt beim „Rennen“ aus dem Ofen, die Eisenluppe wird danach herausgebrochen und ausgeschmiedet.</li>
+<li><b>Ablauf:</b> Holzkohle einfüllen und vorheizen → Erz und Kohle schichtweise oben einfüllen → Blasebalg treten → Schlacke abstechen (glühende Rinne) → Ofenbrust aufbrechen → Luppe mit der Zange herausziehen → am Amboss zum Barren schmieden → Barren zum Abholplatz.</li>
+<li><b>Bringplatz:</b> Erzkorb + Kohlekorb.</li>
+</ul>
+</details>
+<details><summary>Köhlerei 🟡 (Kohle bisher nicht sichtbar)</summary>
+<ul>
+<li><b>Vorbild:</b> runder Meilerplatz; Quandel (Schacht) in der Mitte, Holz drumherum aufgerichtet, mit Reisig („Rauhdach“) und Erde abgedeckt, über eine Leiter von oben angezündet; der Köhler regelt die Luft über Löcher und klopft die Decke fest.</li>
+<li><b>Ablauf:</b> Stämme vom Bringplatz → um den Quandel aufschichten → Reisig + Erde drauf → über die Leiter anzünden → Meiler raucht, Köhler klopft und sticht Luftlöcher → abdecken öffnen → Holzkohle herausrechen → in Körben zum Abholplatz.</li>
+</ul>
+</details>
+<details><summary>Brauerei 🟡 (Fass bisher nicht sichtbar)</summary>
+<ul>
+<li><b>Vorbild:</b> Brauhaus mit Maischbottich, Läuterbottich, Sudkessel über Feuer, Kühlschiff, Gärbottich, Fässer. Malz wird geschrotet und mit heißem Wasser gemaischt, die Würze geläutert und mit Hopfen gekocht, gekühlt und mit Hefe vergoren.</li>
+<li><b>Ablauf:</b> Getreide, Hopfen, Wasser vom Bringplatz → Malz schroten → im Bottich maischen (rühren) → Würze abläutern → mit Hopfen im Kupferkessel kochen → im Kühlschiff abkühlen → Gärbottich → in Fass füllen → Fass rollen zum Abholplatz.</li>
+</ul>
+</details>
+<details><summary>Kelterei 🟡 (Fass bisher nicht sichtbar)</summary>
+<ul>
+<li><b>Vorbild:</b> Baumkelter: Trauben werden zerstampft, in grobe Säcke oder einen Presskorb aufs „Biet“ gelegt; über die Spindel drückt der Kelterbaum als Hebel darauf, der Most läuft in einen Zuber.</li>
+<li><b>Ablauf:</b> Traubenkorb vom Bringplatz → im Bottich mit dem Mostkolben stampfen → Maische in den Presskorb → Spindel drehen, Kelterbaum senkt sich → Most läuft in den Zuber → ins Fass füllen → Fass zum Abholplatz.</li>
+</ul>
+</details>
+<details><summary>Seilerei 🟡 (Seilerbahn fehlt)</summary>
+<ul>
+<li><b>Vorbild:</b> Seilerbahn (lange Bahn) mit Seilerrad; Fasern werden gehechelt, rückwärtsgehend zu Garn gesponnen, Garne zu Litzen und Litzen zum Seil geschlagen.</li>
+<li><b>Ablauf:</b> Flachs vom Bringplatz → an der Hechelbank hecheln → Faserbündel um den Bauch → rückwärts die Seilerbahn entlang spinnen (Lehrling dreht das Rad) → drei Garne zur Sehne zusammendrehen → aufwickeln → Sehne zum Abholplatz.</li>
+</ul>
+</details>
+<details><summary>Weberei 🟡</summary>
+<ul>
+<li><b>Vorbild:</b> Wolle wird gewaschen, getrocknet, kardiert und am Spinnrad zu Garn gesponnen; dann am Trittwebstuhl gewebt.</li>
+<li><b>Ablauf:</b> Wolle vom Bringplatz → im Zuber waschen → auf der Leine trocknen → kardieren → am Spinnrad spinnen → Garn am Webstuhl weben → Stoffballen zum Abholplatz.</li>
+</ul>
+</details>
+<details><summary>Schneiderei 🟡</summary>
+<ul>
+<li><b>Ablauf:</b> Stoffballen vom Bringplatz → am Tisch ausbreiten → mit Kreide anzeichnen → mit Schere zuschneiden → nähen → an der Puppe anprobieren → gefaltete Kleidung zum Abholplatz.</li>
+</ul>
+</details>
+<details><summary>Wagner 🟡</summary>
+<ul>
+<li><b>Vorbild:</b> Stellmacherei: Nabe drehen und Zapfenlöcher stemmen, Speichen einschlagen, Felgen aufsetzen; der Eisenreifen wird glühend aufgezogen, festgehämmert und sofort mit Wasser gekühlt, damit er schrumpft.</li>
+<li><b>Ablauf:</b> Bretter + Eisenbarren vom Bringplatz → Nabe an der Drehbank → Speichen schnitzen und einschlagen → Felgen aufsetzen → Reifen im Feuerring glühen → aufziehen, hämmern, mit Wasser löschen (Dampf) → Kasten bauen, Räder anstecken → Karren zum Abholplatz schieben.</li>
+</ul>
+</details>
+<details><summary>Werkzeugschmied 🟡 (Werkzeug nicht in der Hand)</summary>
+<ul>
+<li><b>Ablauf:</b> Eisenbarren vom Bringplatz → glühen → schmieden (Hammer, Axt, Säge abwechselnd) → härten → Holzstiel einsetzen → Werkzeug zum Abholplatz.</li>
+</ul>
+</details>
+<details><summary>Münzprägerei 🟡</summary>
+<ul>
+<li><b>Vorbild:</b> Hammerprägung: Ein Münzrohling („Schrötling“) liegt zwischen Unter- und Oberstempel, ein Arbeiter hält, einer schlägt mit dem Hammer.</li>
+<li><b>Ablauf:</b> Golderz + Kohle vom Bringplatz → im Tiegel schmelzen → zu dünnem Streifen gießen → Streifen dünn hämmern → Schrötlinge ausschneiden → auf den Unterstempel, Oberstempel drauf, Hammerschlag → Münzen zählen → Münze zum Abholplatz.</li>
+</ul>
+</details>
+<details><summary>Goldschmied 🟡</summary>
+<ul>
+<li><b>Ablauf (Kingmans Beispiel):</b> Golderz + Kohle vom Bringplatz → an die Esse → im Tiegel schmelzen → in die Ringform gießen → am Ringriegel rund klopfen → feilen → polieren → Goldring zum Abholplatz.</li>
+</ul>
+</details>
+<details><summary>Metzger 🟡 (Räuchern fehlt)</summary>
+<ul>
+<li><b>Vorbild:</b> Schinken wird trocken gepökelt (Salz + Gewürze), ruht in der Lake, „brennt durch“ und wird dann kalt geräuchert.</li>
+<li><b>Ablauf:</b> Schwein vom Bringplatz → am Schlachttisch zerlegen → Keule mit Salz einreiben → ins Pökelfass → in der Rauchkammer aufhängen (Rauch) → Schinken zum Abholplatz.</li>
+</ul>
+</details>
+<details><summary>Räucherei 🟡</summary>
+<ul>
+<li><b>Ablauf:</b> Fische + Bretter vom Bringplatz → Fische ausnehmen → auf Spieße → Bretter als Räucherholz anzünden → Fische in den Räucherofen → goldbraun herausnehmen → Abholplatz.</li>
+</ul>
+</details>
+<details><summary>Bäckerei 🟡 (Anheizen fehlt)</summary>
+<ul>
+<li><b>Vorbild:</b> Backhaus mit gewölbtem Holzbackofen: anheizen, Glut und Asche ausräumen, Ofen auswischen, dann die Laibe mit dem Schieber auf den heißen Stein schieben.</li>
+<li><b>Ablauf:</b> Holz in den Ofen → Feuer → Glut mit dem Schieber ausräumen, nass auswischen → Mehl + Wasser vom Bringplatz → im Backtrog kneten → Laibe formen (Gärkörbe) → mit dem Schieber einschießen → backen → Brote zum Abholplatz.</li>
+</ul>
+</details>
+<details><summary>Konditorei 🟡</summary>
+<ul>
+<li><b>Ablauf:</b> Mehl, Milch, Honig vom Bringplatz → Teig rühren → kneten → backen → verzieren → Kuchen zum Abholplatz.</li>
+</ul>
+</details>
+<details><summary>Käserei 🟡</summary>
+<ul>
+<li><b>Vorbild:</b> Milch im Kupferkessel über dem Feuer erwärmen, Lab dazu, Gallerte mit der Käseharfe zu Bruch schneiden, Bruch mit dem Tuch herausheben, in Formen pressen, ins Salzbad, Laibe reifen auf Brettern.</li>
+<li><b>Ablauf:</b> Milch vom Bringplatz → Kessel → Lab → Käseharfe → Bruch ins Tuch → in die Form pressen → Salzbad → aufs Reifebrett → Laib zum Abholplatz.</li>
+</ul>
+</details>
+<details><summary>Waffenschnitzer 🟡</summary>
+<ul>
+<li><b>Ablauf:</b> Bretter vom Bringplatz → Eschenkantel spalten → an der Schnitzbank mit dem Ziehmesser rund ziehen → schleifen → Eisenkappen aufsetzen → Kampfstock zum Abholplatz.</li>
+</ul>
+</details>
+<details><summary>Bogenbauer 🟡 (Bogen/Pfeile nicht sichtbar)</summary>
+<ul>
+<li><b>Vorbild:</b> Bogenrohling aus Eibe wird mit dem Ziehmesser geformt und dann „getillert“: auf dem Tillerstock gespannt, steife Stellen markiert und Holz abgetragen, bis er sich gleichmäßig biegt; dann Sehne aufziehen.</li>
+<li><b>Ablauf:</b> Bretter, Sehne, Eisen vom Bringplatz → Rohling mit dem Ziehmesser formen → am Tillerbrett biegen und nacharbeiten → Sehne aufziehen → Bogen zum Abholplatz. Pfeile: Schäfte schnitzen → Spitze aufsetzen → befiedern → Köcher zum Abholplatz.</li>
+</ul>
+</details>
+<details><summary>Mühle ✅ · Sägewerk ✅ · Ziegelmacher ✅ · Wirtshaus ✅ – Bringplatz nachrüsten</summary>
+</details>
+<h4 style="margin:14px 0 4px">Ohne Produktion (nur Aussehen prüfen)</h4>
+<ul>
+<li><b>Wohnhaus:</b> Bringplatz für die Waren der Bewohner vor der Tür.</li>
+<li><b>Kaserne:</b> Waffen-Bringplatz (Schwerter, Schilde, Bögen, Pfeile) sichtbar am Waffengestell.</li>
+<li><b>Lagerhaus, Marktplatz, Denkmal, Burg, Wachstube ✅, Wachturm, Wehrturm, Brücke, Handwerkskammer, Umschlagplatz:</b> Vorbilder prüfen, Aussehen abnicken lassen.</li>
+</ul>
 </div>
 <div class="wfgrid">
 <div class="card">
@@ -3986,7 +4195,8 @@ b.addEventListener('click',()=>{b.style.display='none'});document.addEventListen
 <li><a href="https://docs.godotengine.org/de/stable/" target="_blank" rel="noopener">Godot-Dokumentation</a> · <a href="https://godotengine.org/download/" target="_blank" rel="noopener">Godot herunterladen</a></li>
 <li>Vorbilder: Die Siedler 2/3, Anno 117, Manor Lords, Pioneers of Pagonia</li></ul></div>
 </div></div>
-<div class="card" style="margin-top:14px"><h3 style="margin-top:0">📜 Änderungsprotokoll <small style="opacity:.6">(171 Einträge, neueste oben)</small></h3><ul style="line-height:1.6">
+<div class="card" style="margin-top:14px"><h3 style="margin-top:0">📜 Änderungsprotokoll <small style="opacity:.6">(172 Einträge, neueste oben)</small></h3><ul style="line-height:1.6">
+<li><b>29.11.2026, 23:55 Uhr</b> – Neuer Bereich <b>📐 Baupläne</b>: Auf Kingmans Wunsch bekommt jedes Gebäude zuerst einen Bauplan (echtes Vorbild aus der Recherche, Aussehen, Arbeitsschritte, Bringplatz, Abholplatz), den Kingman abnickt, bevor gebaut wird. Neue Grundregel für alle Betriebe: Träger legt die benötigte Ware sichtbar auf den <b>Bringplatz</b> → Arbeiter nimmt sie, geht an seinen Arbeitsplatz und verarbeitet sie → fertiges Produkt auf den <b>Abholplatz</b>. Dazu Vorbilder aus Pioneers of Pagonia, Anno 1800 und Siedler 3. Status je Gebäude (✅ / 🟡 / 🔴) und vorgeschlagene Reihenfolge (zuerst Bringplatz für alle, dann Waffenschmied, Eisenschmelze, Köhlerei, Brauerei …). <span class="tg">neu 29.11.</span></li>
 <li><b>29.11.2026, 23:33 Uhr · Alpha 0.0.0.4.61</b> – Kingmans Fehlermeldungen behoben: <b>Schwebende Teile an den Bergen</b> – Büsche, Farne, Felsen, Geröll, Latschen und Alpenblumen wurden nach der exakten Höhe gesetzt, der gezeichnete Boden liegt am steilen Hang aber bis ~1 m daneben; jetzt sitzt alles genau auf der gezeichneten Fläche (auch Bäume, Erzvorkommen und neu gepflanzte Bäume), und beim Einebnen eines Bauplatzes wandert die Deko drumherum mit. <b>Tierhöfe</b>: In Kuhstall, Schäferei und Schweinezucht geht der Arbeiter außen um den Stall herum und durch das offene Gattertor hinein und wieder hinaus – nicht mehr durchs Gebäude oder über den Zaun. <b>Schäferei</b> braucht jetzt wie der Kuhstall Getreide und Wasser für die Tiere; neben dem Futtertrog steht eine Tränke (auch beim Kuhstall). <span class="tg">neu 29.11.</span></li>
 <li><b>29.11.2026, 22:55 Uhr · Alpha 0.0.0.4.60</b> – <b>Waren Gruppe 4 – alle Waren fertig</b>: die letzten 11 Waren mit neuen, detaillierten Modellen im Spiel und im Waren-Lexikon: Eisenerz (Gesteinsbrocken mit Rost und Erzglanz) · Kohle im flachen Weidenkorb · Golderz (heller Quarz mit Goldader und Nuggets) · Sehne auf dem Wickelbrett · Langschwert mit Parierstange und Lederwicklung · bemalter Rundschild mit Eisenrand und Buckel · Langbogen aus Eibe mit Sehne · Lederköcher mit Pfeilen · Handkarren mit Speichenrädern · Kampfstock mit Eisenbeschlägen · Werkzeugkiste mit Hammer, Zange, Säge und Axt. Damit haben alle 39 genutzten Waren neue Modelle. <span class="tg">neu 29.11.</span></li>
 <li><b>29.11.2026, 22:50 Uhr · Alpha 0.0.0.4.59</b> – <b>Waren Gruppe 3</b>: 11 weitere Waren mit neuen, detaillierten Modellen im Spiel (Menüs, Tragen, Abholplatz) und im Waren-Lexikon: Bierfass mit Eisenreifen, Zapfhahn und schäumendem Krug · Honigglas mit rotem Stoffdeckel, Kordel und Honiglöffel · feuchter Lehmklumpen mit Fingerdrücken auf dem Brett · zwei geräucherte Forellen an der Stange · Milcheimer mit Schöpfer · Käselaib mit Anschnitt und Keil · Sahnetorte mit Kirschen · Weinflasche mit Wachssiegel und Becher · Mauerziegel mit Biberschwanz-Dachziegeln · Leinenrolle mit blauen Streifen · gefaltete Tunika mit Gürtel und Lederschuhen. Noch 11 Waren mit altem Modell (Erze, Kohle, Waffen, Werkzeug, Karren, Sehne). <span class="tg">neu 29.11.</span></li>
