@@ -149,3 +149,4 @@
 - 29.11.2026 00:50 – Alpha 0.0.0.4.43: Gras bis an Gebäude, Menü-/Text-Check.
 - 29.11.2026 01:10 – Alpha 0.0.0.4.44: Werkstatt-Icons mit Zubehör neu (tools/icon_new.gd rendert alle Workshops).
 - 29.11.2026 09:50 – Alpha 0.0.0.4.45: Gras weltfest gestreut (kein Umspringen).
+- 29.11.2026 10:30 – Alpha 0.0.0.4.46: Valewright-Wappen (valewright_icon.svg) + neues Setup (setup_art/, NEUERUNGEN.txt).
