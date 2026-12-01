@@ -2451,7 +2451,9 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
       <tr><td>19:00 <small>Mo–Sa</small></td><td>Abendvideo aus dem Studio + Abend-Story bauen und posten</td><td>Abend Weckruf · 19:02</td></tr>
       <tr><td>20:00 <small>So</small></td><td>Wochenausblick mit Max aus dem Studio + Abend-Story (Wetter für Montag)</td><td>Sonntag Wochenausblick Weckruf · 20:02</td></tr>
       <tr><td>sofort <small>rund um die Uhr</small></td><td><b>DWD-Warnungen (seit 18.11.2026 eigener Ablauf „DWD-Warnung (schnell)“):</b> Der Cloudflare-Worker „dwd-wecker“ prüft den DWD <b>jede Minute</b> und weckt den Ablauf sofort bei einer neuen Warnung (Ziel: 2–4 Min. bis Facebook/Instagram), solange eine Warnung gilt zusätzlich alle 10 Min.; außerdem <b>jede Stunde zur Minute 7</b> ein kurzer Lebenszeichen-Lauf, damit „zuletzt geprüft“ nie älter als 1 Std. ist <span class="tg">neu 30.11.</span>. Stufe 2: orange Warn-Story + Beitrag (FB + IG). Stufe 3/4: <b>zuerst die Unwetter-Story</b>, danach das Unwetter-Special mit Max. Erledigt erst, wenn wirklich gepostet – bis dahin neuer Versuch, solange die Warnung gilt (bis 30 Min. vor Ende). Reserve ohne Cloudflare: GitHub alle 15 Min (:07/:22/:37/:52). Eigene Warteschlange „dwd-warnung“, nur dieser Ablauf postet Warnungen; dazu der DWD-Warn-Push aufs Handy.</td><td>– (Cloudflare-Worker, jede Minute)</td></tr>
-      <tr><td>stündlich rund um die Uhr <small>(Minute 7)</small></td><td>🧊 Glätte-Karte der 12 Gemeinden berechnen (Website + Vorschau) im Ablauf „DWD-Warnung (schnell)“ – <b>gepostet wird nur von Hand</b> (Max › 🧊 Glätte-Karte) <span class="tg">neu 01.12.</span></td><td>Cloudflare-Wecker</td></tr>
+      <tr><td>stündlich rund um die Uhr <small>(Minute 7)</small></td><td>🧊 Glätte-Karte der 12 Gemeinden berechnen (Website + Vorschau) im Ablauf „DWD-Warnung (schnell)“ – <b>gepostet wird nur von Hand</b> (Max › 🧊 Glätte-Karte); in den Postzeit-Schutzfenstern ausgelassen <span class="tg">neu 01.12.</span></td><td>Cloudflare-Wecker</td></tr>
+      <tr><td>abends 18–22 Uhr <small>(Minute 7, 1×/Tag)</small></td><td>🔔 Push „Heute lohnt sich ein Selbst-Post“, wenn die Glätte-Karte Gelb/Rot zeigt oder Frost morgen früh sicher ist – Antippen öffnet die passende WC-Seite <span class="tg">neu 01.12.</span></td><td>Cloudflare-Wecker</td></tr>
+      <tr><td>nach Knopfdruck im Schutzfenster</td><td>⏰ „Später starten“: der gewünschte Ablauf startet automatisch 1 Min. nach Ende des Schutzfensters (Ablauf spaeter.yml) <span class="tg">neu 01.12.</span></td><td>–</td></tr>
       <tr><td>1. des Monats 21:00</td><td>Monatsrückblick mit Max aus dem Studio (gebaut ab 15:30, Reserve 16:15 und 18:30; gepostet ab 21 Uhr) <span class="tg">neu 01.12.</span></td><td>stündlicher Lauf „DWD-Warnung (schnell)“ · 21:07 am 1.</td></tr>
       <tr><td>30.12. 18:00</td><td>Jahresrückblick-Video (gebaut 17:15)</td><td>läuft mit dem Abend Weckruf</td></tr>
             <tr><td>nach jedem Video-Post</td><td>Video bzw. Bild/Story + Beitragstext in Google Drive ablegen („Wetterstation – Videos“ bzw. „Wetterstation – Bilder“ / Art / Datum Uhrzeit)</td><td>–</td></tr>
@@ -2747,6 +2749,9 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <tr><td>bei Bedarf</td><td>Frost-/Nebel-Hinweis und Sondermeldungen – per Knopf „🖼️ Als Bildbeitrag posten“ / „📱 Als Story posten“ <span class="tg">neu 01.12.</span>; Themenvideos „Max erklärt“ selbst teilen</td><td>✋ von Hand</td></tr>
 </table>
 <ul>
+<li><b>Postzeit-Schutz</b> <span class="tg">neu 01.12.</span>: Von 10 Min. vor bis 15 Min. nach jeder Postzeit (Mo–Fr 7, Sa/So 8, 12, Mo–Fr 15, Mo–Sa 19, So 20 Uhr, am 1. 21:07, am 30.12. 18 Uhr) fragt jeder Knopf im WC, der einen Ablauf startet, nach: „⏳ Automatisch danach starten“ (Seite darf zu), „Jetzt trotzdem“ oder „Abbrechen“. Der stündliche Glätte-Lauf speichert in diesen Fenstern nichts. Grund: Speichern während einer Postzeit kann das Veröffentlichen der Website abbrechen (Mittagskarte 01.12.)</li>
+<li><b>Rückmeldung an den Selbst-Post-Knöpfen</b> <span class="tg">neu 01.12.</span>: Unter Glätte-Karte, Frost-Hinweis und Sondermeldung steht, was passiert – wird gestartet · startet automatisch um … · läuft … · ✅ gepostet um … auf Facebook, Instagram, Threads · ❌ nicht gepostet mit Grund. Heute schon Gepostetes ist ausgegraut; Story nur auf einer Plattform → Hinweis, nochmal drücken postet den Rest</li>
+<li><b>Abend-Push „Heute lohnt sich ein Selbst-Post“</b> <span class="tg">neu 01.12.</span>: zwischen 18 und 22 Uhr höchstens einmal, wenn die Glätte-Karte Gelb/Rot zeigt oder Frost morgen früh sicher ist; Antippen öffnet direkt Max › Glätte-Karte bzw. Zum Selbst-Posten</li>
 <li><b>DWD-Warnungen schnell</b> <span class="tg">neu 18.11.</span>: Cloudflare-Worker „dwd-wecker“ prüft den DWD jede Minute und weckt bei neuer Warnung sofort den Ablauf „DWD-Warnung (schnell)“ (Ziel: 2–4 Min. bis Facebook/Instagram); Reserve über GitHub alle 15 Min. Eine Warnung gilt erst nach dem Posten als erledigt – bis dahin neuer Versuch, solange sie gilt (bis 30 Min. vor Ende). Jede Warnart nur einmal, nur Neues oder eine Hochstufung wird gepostet</li>
 <li>Gepostet wird direkt über die Meta-App „Wetter Bad König Autopost“; Instagram mit festem Hashtag-Block; Make.com gestoppt als Reserve</li>
 <li><b>Threads</b> <span class="tg">neu 19.11.</span>: alle automatischen Feed-Beiträge (Morgenvideo, Mittagskarte, Wetterwissen, Abendvideo, Wochenausblick, Monats-/Jahresrückblick, Unwetter-Specials) gehen zusätzlich auf Threads, Warn-Stories (DWD-Stufe 2) sowie Morgen- und Abend-Story dort als Bildbeitrag (Threads kennt keine Stories); Text ohne Hashtags, max. 500 Zeichen, mit Link. Aktiv seit 19.11.2026 (Meta-App „Wetter Bad König Threads“ im Business-Portfolio ibadkn33, Profil wetterstation_badkoenig als Threads-Tester); Schlüssel wird montags nachts verlängert (Push bei Problemen); Ablauf „Threads-Schlüssel prüfen (ohne Posten)“ zum Testen</li>
@@ -2832,6 +2837,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>WC: Postzeit-Schutz, Rückmeldung an den Knöpfen, Abend-Push</b> (01.12.2026, 22:05 Uhr): Auf Kingmans Wunsch („zuerst 2, dann 1 und 3“). 2) Postzeit-Schutz: Jeder WC-Knopf, der einen Ablauf der Wetterstation startet, fragt von 10 Min. vor bis 15 Min. nach einer Postzeit nach – automatisch danach starten (neuer Ablauf spaeter.yml wartet und startet dann; die Seite darf geschlossen werden), jetzt trotzdem oder abbrechen. Gleiche Regel auf dem Server (sperrzeit.py): der stündliche Glätte-Lauf speichert in den Fenstern nichts. 1) Rückmeldung: Glätte-Karte, Frost-Hinweis und Sondermeldungen zeigen unter dem Knopf den Stand (gestartet · geplant · läuft · ✅ gepostet um … auf … · ❌ Grund); Gepostetes wird ausgegraut. Dafür schreiben die Post-Abläufe fb/hand-ergebnis.json; dabei behoben, dass Story-Merker bei Glätte-/Hand-Storys nicht gespeichert wurden. 3) Abend-Push 18–22 Uhr (1×/Tag), wenn Glätte-Karte Gelb/Rot oder Frost sicher – mit Direktlink ins WC (?seite=glk bzw. thv). <span class="tg">neu 01.12.</span></li>
 <li><b>Frost-Hinweis und Sondermeldungen per Knopf posten</b> (01.12.2026, 21:50 Uhr): Auf Kingmans Wunsch (für 1 Frost-/Nebel-Hinweis und 2 Sondermeldungen; Themenvideos nicht nötig, die stehen auf der Website) haben beide Karten jetzt die Knöpfe „🖼️ Als Bildbeitrag posten“ (Facebook, Instagram, Threads – mit dem Text aus dem Textfeld, also auch angepasst) und „📱 Als Story posten“ (Facebook- und Instagram-Story, Hochformat). Technik: neuer Ablauf „Von Hand posten“ (hand-post.yml) mit hand_post.py: Frost wird beim Posten nochmal mit derselben Regel geprüft (alle Modelle + angepasste Vorhersage ≤ 0 °C für morgen früh) – ist er nicht sicher, wird nichts gepostet und du bekommst eine Push-Nachricht; Frost-Bild wird serverseitig neu gezeichnet (fb/frost.jpg, fb/frost-story.jpg), Sondermeldungs-Story aus dem Bild im Hochformat (fb/sonder-story.jpg). fb_senden.py hand postet; jede Art höchstens 1× am Tag. <span class="tg">neu 01.12.</span></li>
 <li><b>Glätte-Karte: rund um die Uhr + Bildbeitrag oder Story</b> (01.12.2026, 21:40 Uhr): Auf Kingmans Wunsch wird die Karte jetzt rund um die Uhr stündlich berechnet (vorher 7–22 Uhr). Unter Max › „🧊 Glätte-Karte“ gibt es zwei Knöpfe: „🖼️ Als Bildbeitrag posten“ (Facebook, Instagram, Threads mit Text) und „📱 Als Story posten“ (Facebook- und Instagram-Story im Hochformat 1080×1920, neues Bild fb/glaette-story.jpg). Beide rechnen vorher frisch; jede Art höchstens 1× am Tag; Push-Nachricht danach. Vorschau beider Bilder auf der Seite. Tagesplan zeigt eine gepostete Story als eigene Zeile. <span class="tg">neu 01.12.</span></li>
 <li><b>Glätte-Karte nur noch von Hand posten</b> (01.12.2026, 21:35 Uhr): Kingman: „Wir lassen das mit dem Posten – wenn was kommt, mache ich das über das WC selbst.“ Kein Autopost mehr. Neuer Reiter Max › „🧊 Glätte-Karte“ mit aktuellem Stand (Nacht, Anzahl grün/gelb/rot, Berechnungszeit, heute gepostet?), Bild, Beitragstext und Knopf „🧊 Jetzt neu berechnen und posten“ (startet glaette-karte.yml: frisch berechnen, dann Facebook, Instagram, Threads + Push; höchstens 1× am Tag, nur wenn die Karte höchstens 30 Min. alt ist). Berechnung bleibt stündlich 7–22 Uhr im DWD-Lauf. Tagesplan zeigt die Karte nur noch, wenn sie gepostet wurde. Die Sperre fb/halt.json von heute ist entfernt. <span class="tg">neu 01.12.</span></li>
@@ -4841,7 +4847,7 @@ var kzApp=(function(){try{if(new URLSearchParams(location.search).get('app')==='
 if(kzApp){document.documentElement.classList.add('kzApp');var kzAppSt=document.createElement('style');kzAppSt.textContent='html.kzApp nav .nZ,html.kzApp #wBack,html.kzApp .hnG button[data-p="home"]{display:none!important}';document.head.appendChild(kzAppSt)}
 function show(p){if(kzApp&&['home','hb','cal','sky','garden','car','gas','spiel','notes0'].indexOf(p)>=0)p='cc';if(p=='son')p='uws';var fbv=(p=='vid'||p=='sto'||p=='bild'||p=='son'||p=='spv'||p=='thv'||p=='uws')?p:null;document.body.classList.toggle('fbUws',fbv=='uws');document.body.classList.toggle('fbSpv',fbv=='spv');document.body.classList.toggle('fbThv',fbv=='thv');document.body.classList.toggle('fbSon',fbv=='son');document.body.classList.toggle('fbVid',fbv=='vid');document.body.classList.toggle('fbSto',fbv=='sto');document.body.classList.toggle('fbBild',fbv=='bild');if(fbv=='son'||fbv=='uws')setTimeout(musterLoad,300);if(fbv){var h=$('fbH1');if(h)h.textContent={'vid':'🎬 Videos','sto':'📸 Stories','bild':'🖼️ Bildposts','son':'⚡ Sondermeldungen','spv':'🎆 Special-Videos','thv':'🎓 Themenvideos','uws':'⚠️ Warnungen & Sondermeldungen'}[fbv];var _p=p;p='tp';show._fb=_p}else show._fb=null;if(p=='web'){setTimeout(loadWeb,0)}if(p=='tp'){setTimeout(fbOpen,0);setTimeout(()=>{if(!window._tmI){window._tmI=1;tmInit()}else tmLoad()},0)}if(p=='sich'){setTimeout(()=>{if(!window._archI){window._archI=1;archInit()}else archLoad()},0)}if(p=='tk'){if(!window._tkI){window._tkI=1;tkInit()}else tkLoad()}document.querySelectorAll('main').forEach(m=>m.hidden=m.id!=p);if(p=='cc')ccLoad();if(p=='fehler')feLoad();if(p=='ww')wwLoad();if(p=='app')apLoad();if(p=='spiel'&&window.spielLaden)spielLaden();if(p=='glk'&&window.glkLaden)glkLaden();if(p=='vs'){vsLoad();vs2Load();vs3Load()}if(p=='th'&&window.thLaden)thLaden();const CCS=['web','tp','tk','wf','mx','lk','notes','ideen','fehler','sich','ww','th','vs','app'];if(show._fb)p=show._fb;document.body.classList.toggle('wMode',p=='cc'||CCS.includes(p)||p=='vid'||p=='sto'||p=='bild'||p=='son'||p=='spv'||p=='thv'||p=='uws');document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.p==p));try{sessionStorage.setItem('kz-page',p)}catch(e){}scrollTo(0,0)}
 /* Zuletzt geöffnete Seite nach dem Neuladen wieder öffnen (sessionStorage kz-page; gilt, solange App/Tab offen ist) */
-function kzSeiteZurueck(){try{const q=new URLSearchParams(location.search).get('seite');if(q==='cc'){history.replaceState(null,'',location.pathname);show('cc');return}   /* App-Verknüpfung „Wetterstation verwalten“ (19.11.2026) */
+function kzSeiteZurueck(){try{const q=new URLSearchParams(location.search).get('seite');if(['cc','glk','thv','sto','uws'].indexOf(q)>=0){history.replaceState(null,'',location.pathname+(kzApp?'?app=1':''));show(q);return}   /* 01.12.2026: auch direkt zu Glätte-Karte / Selbst-Posten (Link aus der Push-Nachricht) */   /* App-Verknüpfung „Wetterstation verwalten“ (19.11.2026) */
   const s=sessionStorage.getItem('kz-page');if(!s||s=='home')return;const FB=['vid','sto','bild','spv','thv','uws'],m=document.getElementById(s);if(FB.includes(s)||(m&&m.tagName=='MAIN'))show(s)}catch(e){console.warn(e)}}
 function tpLoad(){const _j=u=>fetch(u+'?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({}));Promise.all([_j('https://wetter-badkoenig.de/fb/gepostet.json'),_j('https://wetter-badkoenig.de/fb/sonder.json')]).then(([G,SJ])=>{
   const now=new Date(),fmt=d=>d.toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'}),WT=['So','Mo','Di','Mi','Do','Fr','Sa'],rows=[],TAGE=[];let next=null;
@@ -5353,6 +5359,7 @@ function fbInit(){
       var bt = c.querySelectorAll('button');
       c.querySelector('.hpPost').onclick = function () { handPost('frost', 'post', ta.value, '', this, c.querySelector('.hpSt')); };
       c.querySelector('.hpStory').onclick = function () { handPost('frost', 'story', '', '', this, c.querySelector('.hpSt')); };
+      if (window.hpWatch) { hpWatch(c.querySelector('.hpPost'), 'frost', 'post', 'hand-post.yml'); hpWatch(c.querySelector('.hpStory'), 'frost', 'story', 'hand-post.yml'); }   // Rückmeldung (01.12.2026)
       bt = c.querySelectorAll('.teilen, .teilen ~ button');
       bt[1].onclick = function () { kopieren(ta).then(function () { toast('Text kopiert ✓'); }); };
       bt[0].onclick = function () {
@@ -5391,6 +5398,7 @@ function fbInit(){
       var ta = c.querySelector('textarea'); ta.value = m.text;
       c.querySelector('.hpPost').onclick = function () { handPost('sonder', 'post', ta.value, m.typ, this, c.querySelector('.hpSt')); };
       c.querySelector('.hpStory').onclick = function () { handPost('sonder', 'story', '', m.typ, this, c.querySelector('.hpSt')); };
+      if (window.hpWatch) { hpWatch(c.querySelector('.hpPost'), 'sonder-' + m.typ, 'post', 'hand-post.yml'); hpWatch(c.querySelector('.hpStory'), 'sonder-' + m.typ, 'story', 'hand-post.yml'); }   // Rückmeldung (01.12.2026)
       fetch(src, { cache: 'no-store' }).then(function (r) { return r.blob(); }).then(function (x) { b = x; }).catch(function () {});
       var bt = c.querySelectorAll('.teilen, .teilen ~ button');
       bt[1].onclick = function () { kopieren(ta).then(function () { toast('Text kopiert ✓'); }); };
@@ -6905,13 +6913,15 @@ async function spielLaden(){
 </script>
 <script>
 /* Frost-Hinweis / Sondermeldung direkt posten (01.12.2026): startet hand-post.yml */
-window.handPost=async function(typ,art,text,sonderTyp,knopf,status){var tok=window.kzFbTok&&window.kzFbTok();if(!tok){status.textContent='🔑 Noch kein GitHub-Schlüssel hinterlegt.';return}
+window.handPost=async function(typ,art,text,sonderTyp,knopf,status){var tok=window.kzFbTok&&window.kzFbTok(),key=typ=='frost'?'frost':'sonder-'+(sonderTyp||''),L=window.hpZeile?window.hpZeile(knopf):status;
+ function zeig(t,c){L.textContent=t;L.style.display='';L.style.color=c||''}
+ if(!tok){zeig('🔑 Noch kein GitHub-Schlüssel hinterlegt.');return}
  var was=(typ=='frost'?'Frost-Hinweis':'Sondermeldung')+(art=='story'?' als Story (Facebook + Instagram)':' als Bildbeitrag (Facebook, Instagram, Threads)');
  if(!confirm(was+' jetzt posten?'+(typ=='frost'?'\n\nDer Frost wird vorher nochmal geprüft – ist er nicht sicher, wird nichts gepostet.':'')))return;
- knopf.disabled=true;status.textContent='⏳ Wird gestartet …';
+ knopf.disabled=true;zeig('⏳ Wird gestartet …','#2563eb');
  try{var r=await fetch('https://api.github.com/repos/sakomobil-beep/wetterstation/actions/workflows/hand-post.yml/dispatches',{method:'POST',headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json'},body:JSON.stringify({ref:'main',inputs:{typ:typ,art:art,sonder_typ:sonderTyp||'',text:art=='story'?'':(text||'')}})});
-  status.textContent=r.status==204?'⏳ Gestartet – '+was+' ist in ca. 2–4 Min. online. Du bekommst eine Push-Nachricht.':'❌ Start nicht möglich ('+r.status+')';if(r.status!=204)knopf.disabled=false}
- catch(e){status.textContent='❌ GitHub nicht erreichbar.';knopf.disabled=false}};
+  if(r.status==204){if(window.hpKlick)window.hpKlick(key,art)}else{zeig('❌ Start nicht möglich ('+r.status+')','#dc2626');knopf.disabled=false}}
+ catch(e){zeig(/Abgebrochen/.test(e.message)?'Abgebrochen – nichts gestartet.':'❌ GitHub nicht erreichbar.',/Abgebrochen/.test(e.message)?'':'#dc2626');knopf.disabled=false}};
 /* Glätte-Karte von Hand posten (01.12.2026) – Bildbeitrag oder Story */
 window.glkLaden=function(){var W='https://wetter-badkoenig.de/',v='?v='+Date.now(),$$=function(i){return document.getElementById(i)};
  Promise.all([fetch(W+'data/glaette-karte.json'+v,{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){return null}),
@@ -6925,15 +6935,118 @@ window.glkLaden=function(){var W='https://wetter-badkoenig.de/',v='?v='+Date.now
    +' · Bildbeitrag: '+(bp?'<b style="color:#16a34a">✓ heute um '+(G.glaette_zeit||'').slice(11,16)+' Uhr</b>':'heute noch nicht')+' · Story: '+(sp?'<b style="color:#16a34a">✓ heute um '+((G.glaettestory_zeit||G.fb_glaettestory_zeit||'').slice(11,16))+' Uhr</b>':'heute noch nicht')+'</div>';
   $$('glkBild').src=W+'fb/glaette.jpg'+v;$$('glkStoryBild').src=W+'fb/glaette-story.jpg'+v;$$('glkText').value=P&&P.text?P.text:'';
   $$('glkPost').disabled=bp;$$('glkStory').disabled=G.glaettestory===heute&&G.fb_glaettestory===heute;
+  if(window.hpWatch){hpWatch($$('glkPost'),'glaette','post','glaette-karte.yml');hpWatch($$('glkStory'),'glaette','story','glaette-karte.yml')}   /* Rückmeldung (01.12.2026) */
  });
  if($$('glkPost')._an)return;$$('glkPost')._an=1;
- function los(art){return async function(){var tok=window.kzFbTok&&window.kzFbTok(),S=$$('glkPostSt'),B=$$(art=='story'?'glkStory':'glkPost');if(!tok){S.textContent='🔑 Noch kein GitHub-Schlüssel hinterlegt.';return}
+ function los(art){return async function(){var tok=window.kzFbTok&&window.kzFbTok(),B=$$(art=='story'?'glkStory':'glkPost'),S=window.hpZeile?window.hpZeile(B):$$('glkPostSt');S.style.display='';if(!tok){S.textContent='🔑 Noch kein GitHub-Schlüssel hinterlegt.';return}
   if(!confirm(art=='story'?'Glätte-Karte jetzt neu berechnen und als Story auf Facebook und Instagram posten?':'Glätte-Karte jetzt neu berechnen und als Bildbeitrag auf Facebook, Instagram und Threads posten?'))return;B.disabled=true;S.textContent='⏳ Wird gestartet …';
   try{var r=await fetch('https://api.github.com/repos/sakomobil-beep/wetterstation/actions/workflows/glaette-karte.yml/dispatches',{method:'POST',headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json'},body:JSON.stringify({ref:'main',inputs:{art:art}})});
-   S.textContent=r.status==204?'⏳ Gestartet ('+(art=='story'?'Story':'Bildbeitrag')+') – die Karte wird frisch berechnet und in ca. 3–5 Min. gepostet. Du bekommst eine Push-Nachricht.':'❌ Start nicht möglich ('+r.status+')';if(r.status!=204)B.disabled=false;setTimeout(window.glkLaden,300000)}
-  catch(e){S.textContent='❌ GitHub nicht erreichbar.';B.disabled=false}}}
+   S.textContent=r.status==204?'':'❌ Start nicht möglich ('+r.status+')';if(r.status==204){if(window.hpKlick)window.hpKlick('glaette',art)}else B.disabled=false;setTimeout(window.glkLaden,300000)}
+  catch(e){S.textContent=/Abgebrochen/.test(e.message)?'Abgebrochen – nichts gestartet.':'❌ GitHub nicht erreichbar.';B.disabled=false}}}
  $$('glkPost').onclick=los('post');$$('glkStory').onclick=los('story');
 };
+</script>
+<script>
+/* ===== 01.12.2026 (Kingman): Postzeit-Schutz für alle Knöpfe, die einen Ablauf der Wetterstation starten =====
+   Von 10 Min. vor bis 15 Min. nach jeder Postzeit fragt das WC nach: automatisch danach starten (Ablauf „spaeter.yml“),
+   jetzt trotzdem oder abbrechen. Grund: Speichern ins Repo während einer Postzeit kann das Veröffentlichen der Website
+   abbrechen – so fiel am 01.12.2026 die Mittagskarte aus. */
+(function(){
+ var REPO='https://api.github.com/repos/sakomobil-beep/wetterstation/actions/workflows/';
+ var NAMEN={'hand-post.yml':'Selbst-Post','glaette-karte.yml':'Glätte-Karte','video-neu.yml':'Video neu erstellen','facebook-post.yml':'Posten/Nachholen','threads-nachreichen.yml':'Threads nachreichen','jahresrueckblick.yml':'Jahresrückblick','titelbild.yml':'Live-Bild','saison.yml':'Saison-Einstellungen','termine.yml':'Termine','ticker.yml':'Newsticker','app-push-test.yml':'App-Test-Push'};
+ function hm(d){return d.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})}
+ function postzeiten(d){var wd=d.getDay(),dd=d.getDate(),mo=d.getMonth()+1,L=[];
+  function a(h,m,n){var t=new Date(d);t.setHours(h,m,0,0);L.push({t:t,n:n})}
+  a(wd==0||wd==6?8:7,0,'Morgenvideo');a(12,0,'Mittags-Story');
+  if(wd>=1&&wd<=5)a(15,0,'Wetterwissen');
+  if(wd!=0)a(19,0,'Abendvideo');else a(20,0,'Wochenausblick');
+  if(dd==1)a(21,7,'Monatsrückblick');
+  if(mo==12&&dd==30)a(18,0,'Jahresrückblick');
+  return L}
+ window.pzFenster=function(now){now=now||new Date();var L=postzeiten(now);
+  for(var i=0;i<L.length;i++){var v=new Date(L[i].t-6e5),b=new Date(+L[i].t+9e5);if(now>=v&&now<b)return {n:L[i].n,t:L[i].t,ende:b}}return null};
+ function lsGet(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}
+ function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+ window.pzGeplant=function(){var n=Date.now();return lsGet('pzGeplant',[]).filter(function(x){return x.um>n-6e5})};
+ function frage(f,ablauf){return new Promise(function(ok){
+  var o=document.createElement('div');o.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:99999;display:flex;align-items:center;justify-content:center;padding:16px';
+  o.innerHTML='<div style="background:var(--card,#fff);color:var(--txt,#111);border-radius:16px;max-width:440px;width:100%;padding:20px 22px;box-shadow:0 10px 40px rgba(0,0,0,.3)">'
+   +'<div style="font-size:19px;font-weight:800;margin-bottom:8px">⏰ Gerade ist Postzeit</div>'
+   +'<div style="line-height:1.45">Um <b>'+hm(f.t)+' Uhr</b> kommt <b>'+f.n+'</b>. Wenn jetzt „'+(NAMEN[ablauf]||ablauf)+'“ läuft und etwas speichert, kann das den Post stören (so fiel am 01.12. die Mittagskarte aus).<br><span style="opacity:.75;font-size:14px">Schutzfenster bis '+hm(f.ende)+' Uhr.</span></div>'
+   +'<div style="display:flex;flex-direction:column;gap:8px;margin-top:16px">'
+   +'<button data-w="spaeter" style="background:#2563eb;color:#fff;border:0;border-radius:10px;padding:11px;font:inherit;font-weight:700;cursor:pointer">⏳ Automatisch um '+hm(new Date(+f.ende+6e4))+' Uhr starten</button>'
+   +'<button data-w="jetzt" style="background:none;border:1px solid #d97706;color:#d97706;border-radius:10px;padding:10px;font:inherit;cursor:pointer">Jetzt trotzdem starten</button>'
+   +'<button data-w="nein" style="background:none;border:1px solid var(--line,#ccc);color:inherit;border-radius:10px;padding:10px;font:inherit;cursor:pointer">Abbrechen</button></div></div>';
+  o.querySelectorAll('button').forEach(function(b){b.onclick=function(){o.remove();ok(b.dataset.w)}});
+  document.body.appendChild(o)})}
+ function hinweis(t){var d=document.createElement('div');d.style.cssText='position:fixed;left:50%;top:16px;transform:translateX(-50%);background:#1e3a8a;color:#fff;padding:12px 18px;border-radius:12px;z-index:99999;max-width:92vw;box-shadow:0 6px 24px rgba(0,0,0,.3);font-size:15px';d.textContent=t;document.body.appendChild(d);setTimeout(function(){d.remove()},12000)}
+ var _f=window.fetch.bind(window);
+ window.fetch=async function(u,o){
+  var url=typeof u=='string'?u:(u&&u.url)||'',m=url.match(/^https:\/\/api\.github\.com\/repos\/sakomobil-beep\/wetterstation\/actions\/workflows\/([a-z0-9-]+\.yml)\/dispatches$/);
+  if(!m||!o||String(o.method||'').toUpperCase()!='POST'||m[1]=='spaeter.yml')return _f(u,o);
+  var f=window.pzFenster();if(!f)return _f(u,o);
+  var w=await frage(f,m[1]);
+  if(w=='jetzt')return _f(u,o);
+  if(w!='spaeter')throw new Error('Abgebrochen – wegen der Postzeit nicht gestartet.');
+  var body={};try{body=JSON.parse(o.body||'{}')}catch(e){}
+  var um=Math.floor(f.ende/1000)+60,ein=body.inputs||{};
+  var r=await _f(REPO+'spaeter.yml/dispatches',{method:'POST',headers:o.headers,body:JSON.stringify({ref:'main',inputs:{ablauf:m[1],eingaben:JSON.stringify(ein),um:String(um)}})});
+  if(r.status==204){var g=window.pzGeplant();g.push({ablauf:m[1],ein:ein,um:um*1000});lsSet('pzGeplant',g);
+   hinweis('⏰ „'+(NAMEN[m[1]]||m[1])+'“ startet automatisch um '+hm(new Date(um*1000))+' Uhr – nach der Postzeit. Die Seite darf geschlossen werden.');
+   setTimeout(function(){window.hpTick&&window.hpTick()},500)}
+  return r};
+})();
+
+/* ===== 01.12.2026 (Kingman): Rückmeldung an den Selbst-Post-Knöpfen (Glätte-Karte, Frost-Hinweis, Sondermeldung) =====
+   Unter jedem Knopf steht, was passiert: wird gestartet · startet automatisch um … · läuft … · ✅ gepostet um … auf … · ❌ nicht gepostet: Grund.
+   Was heute schon raus ist, wird ausgegraut. Quelle: fb/gepostet.json, fb/hand-ergebnis.json und die Läufe auf GitHub. */
+(function(){
+ var API='https://api.github.com/repos/sakomobil-beep/wetterstation/',W=[],S={M:{},E:null,runs:{}},timer=null,laeuft=false;
+ function tok(){try{return window.kzFbTok&&window.kzFbTok()||''}catch(e){return ''}}
+ function hd(raw){var h={Accept:raw?'application/vnd.github.raw+json':'application/vnd.github+json'},t=tok();if(t)h.Authorization='Bearer '+t;return h}
+ function heute(){return new Date().toLocaleDateString('sv-SE')}
+ function hm(z){return z?new Date(z).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'}):''}
+ function lsGet(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}
+ function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+ window.hpKlick=function(key,art){var k=lsGet('hpKlick',{});k[key+'|'+art]=Date.now();lsSet('hpKlick',k);aktiv();window.hpTick()};
+ function zeile(knopf){var b=knopf.closest('.btns')||knopf.parentNode,box=b.nextElementSibling;
+  if(!box||!box.classList.contains('hpRm')){box=document.createElement('div');box.className='hpRm';box.style.cssText='display:flex;flex-direction:column;gap:4px;margin:6px 0 2px;font-size:14px';b.parentNode.insertBefore(box,b.nextSibling)}
+  if(!knopf._hpZ){knopf._hpZ=document.createElement('div');box.appendChild(knopf._hpZ)}return knopf._hpZ}
+ window.hpZeile=zeile;
+ window.hpWatch=function(knopf,key,art,ablauf){if(!knopf)return;W=W.filter(function(x){return document.body.contains(x.k)&&x.k!==knopf});W.push({k:knopf,key:key,art:art,ab:ablauf});zeile(knopf);zeichne();if(!laeuft)window.hpTick()};
+ function passt(x,g){var e=g.ein||{};if(g.ablauf!=x.ab)return false;if(x.ab=='glaette-karte.yml')return (e.art||'post')==x.art;return (e.art||'post')==x.art&&(e.typ=='frost'?'frost':'sonder-'+(e.sonder_typ||''))==x.key}
+ function zustand(x){var M=S.M||{},h=heute(),now=Date.now(),sk=x.art=='story'?x.key+'story':x.key,
+   fbS=M['fb_'+sk]==h,igS=M[sk]==h,gepostet=x.art=='story'?(fbS||igS):M[x.key]==h,
+   zeit=x.art=='story'?(M[sk+'_zeit']||M['fb_'+sk+'_zeit']):M[x.key+'_zeit'],
+   E=S.E&&S.E.typ==x.key&&S.E.art==x.art?S.E:null,kl=(lsGet('hpKlick',{}))[x.key+'|'+x.art]||0,
+   g=(window.pzGeplant?window.pzGeplant():[]).filter(function(g){return passt(x,g)&&g.um>now-12e4})[0],
+   R=(S.runs[x.ab]||[]).filter(function(r){return kl&&Date.parse(r.created_at)>=kl-12e4}),lauf=R.filter(function(r){return r.status!='completed'})[0],fertig=R.filter(function(r){return r.status=='completed'})[0];
+  if(g&&!(S.runs[x.ab]||[]).some(function(r){return Date.parse(r.created_at)>=g.um-6e4}))
+   return {t:'⏰ Startet automatisch um '+hm(g.um)+' Uhr (nach der Postzeit)',c:'#2563eb',aus:true,aktiv:true};
+  if(gepostet){var wo=E&&E.ok&&E.wo&&E.wo.length&&Date.parse(E.zeit)>=Date.parse(zeit)-6e4?' auf '+E.wo.join(', '):'';
+   if(x.art=='story'&&!(fbS&&igS))return {t:'⚠️ Story heute um '+hm(zeit)+' nur auf '+(fbS?'Facebook':'Instagram')+' – nochmal drücken postet sie auch auf '+(fbS?'Instagram':'Facebook'),c:'#d97706',aus:false};
+   return {t:'✅ Heute um '+hm(zeit)+' Uhr gepostet'+wo,c:'#16a34a',aus:true}}
+  if(lauf)return {t:'⏳ Läuft … ('+(lauf.status=='queued'?'wartet auf GitHub':'seit '+Math.max(1,Math.round((now-Date.parse(lauf.created_at))/6e4))+' Min.')+') – Ergebnis erscheint hier',c:'#2563eb',aus:true,aktiv:true};
+  if(kl&&E&&Date.parse(E.zeit)>=kl-6e4&&!E.ok)return {t:'❌ Nicht gepostet: '+E.grund,c:'#dc2626',aus:false};
+  if(kl&&fertig){if(fertig.conclusion!='success')return {t:'❌ Ablauf ist fehlgeschlagen – siehe Technik › Fehler. Du kannst es nochmal versuchen.',c:'#dc2626',aus:false};
+   if(now-Date.parse(fertig.updated_at)<18e4)return {t:'⏳ Fertig – Ergebnis wird geladen …',c:'#2563eb',aus:true,aktiv:true};
+   return {t:'❌ Nicht gepostet – kein Ergebnis (Push-Nachricht prüfen).',c:'#dc2626',aus:false}}
+  if(kl&&now-kl<3e5)return {t:'⏳ Wird gestartet …',c:'#2563eb',aus:true,aktiv:true};
+  return {t:'',aus:false}}
+ function zeichne(){var akt=false;W=W.filter(function(x){return document.body.contains(x.k)});
+  W.forEach(function(x){var z=zustand(x),l=zeile(x.k);l.textContent=z.t;l.style.color=z.c||'';l.style.fontWeight=z.t?'600':'';l.style.display=z.t?'':'none';x.k.disabled=!!z.aus;x.k.style.opacity=z.aus?'.45':'';x.k.style.cursor=z.aus?'not-allowed':'';if(z.aktiv)akt=true});return akt}
+ function aktiv(){if(timer)clearTimeout(timer);timer=setTimeout(window.hpTick,15000)}
+ window.hpTick=async function(){if(timer){clearTimeout(timer);timer=null}W=W.filter(function(x){return document.body.contains(x.k)});if(!W.length||laeuft)return;laeuft=true;
+  try{var abl={};W.forEach(function(x){abl[x.ab]=1});var t=tok(),v='?ref=main&v='+Date.now();
+   var P=[t?fetch(API+'contents/fb/gepostet.json'+v,{headers:hd(1),cache:'no-store'}).then(function(r){return r.ok?r.json():null}):fetch('https://wetter-badkoenig.de/fb/gepostet.json?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}),
+          t?fetch(API+'contents/fb/hand-ergebnis.json'+v,{headers:hd(1),cache:'no-store'}).then(function(r){return r.ok?r.json():null}):fetch('https://wetter-badkoenig.de/fb/hand-ergebnis.json?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null})];
+   Object.keys(abl).forEach(function(a){P.push(fetch(API+'actions/workflows/'+a+'/runs?per_page=5&event=workflow_dispatch',{headers:hd(),cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){S.runs[a]=j&&j.workflow_runs||S.runs[a]||[]}))});
+   var r=await Promise.all(P.map(function(p){return p.catch(function(){return null})}));if(r[0])S.M=r[0];S.E=r[1]}catch(e){}
+  laeuft=false;var akt=zeichne();
+  var kl=lsGet('hpKlick',{}),frisch=Object.keys(kl).some(function(k){return Date.now()-kl[k]<45*6e4}),plan=(window.pzGeplant?window.pzGeplant():[]).length>0;
+  if(akt||frisch||plan)timer=setTimeout(window.hpTick,akt?15000:60000)};
+ document.addEventListener('visibilitychange',function(){if(!document.hidden&&W.length)window.hpTick()});
+})();
 </script>
 </body>
 </html>
