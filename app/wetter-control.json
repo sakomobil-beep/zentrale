@@ -1,11 +1,11 @@
 {
- "version": "1.0.4",
- "code": 5,
+ "version": "1.0.5",
+ "code": 6,
  "datum": "2026-12-01",
  "apk": "https://sakomobil-beep.github.io/zentrale/app/wetterstation-verwalten.apk",
- "sha256": "56dd9bf149f2e043b14a5a85fe5e574a1ca79bf2a61e2148409b0f2ff1040617",
- "kurz": "Updates direkt in der App",
+ "sha256": "6ace2fade6ddc521be48eec01e5657dda9e23af18c0eddcb3a71fac7dedbf641",
+ "kurz": "Meldungen richten sich automatisch ein",
  "neu": [
-  "Updates kommen ab jetzt direkt in der App: Benachrichtigung + „Jetzt aktualisieren“ im Reiter Meldungen"
+  "Der Empfang der Meldungen richtet sich nach dem Anmelden automatisch ein – kein ntfy-Thema mehr eintippen"
  ]
 }
