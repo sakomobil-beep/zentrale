@@ -6095,10 +6095,12 @@ body.rf #cc .ccMehr>summary{display:none}
      var R=[];
      T.L.forEach(function(x){var t=new Date(tag+'T'+String(x.h).padStart(2,'0')+':00:00'),vb=now>t,fb=x.fk.every(function(k){return fbOk(k,T)}),
        thS=(tag+'T'+String(x.h).padStart(2,'0')+':00')>=TH0,th=x.tk.every(function(k){return thZ(k).slice(0,10)===tag}),z=G[x.fk[0]+'_zeit'],zt=z&&fmt(new Date(z))===tag?new Date(z).toLocaleTimeString('de-DE',{timeZone:'Europe/Berlin',hour:'2-digit',minute:'2-digit'}):'';
+       var aus=x.fk.some(function(k){return (AUSGELASSEN[tag]||[]).indexOf(k)>=0});if(aus)th=true;   /* bewusst ausgelassen (01.12.2026) */
        if(o==0){nG++;if(fb)nOk++;if(vb&&(!fb||(thS&&!th)))nFehl++;(window.rfHeute=window.rfHeute||[]).push({h:x.h,n:x.n,fb:fb,th:th,thS:thS,vb:vb,z:x.z})}
        if(!vb&&!next)next={x:x,t:t,o:o};
        var ds=fb?'✓ gepostet'+(zt?' um '+zt+' Uhr':'')+' · '+x.f:vb?'noch nicht gepostet · '+x.f:'geplant · 🤖 Autopost · '+x.f;
-       R.push({h:x.h*60,html:zeile(x.h+':00',x.n,ds,chips(fb,thS?th:(vb?false:th),vb,thS,x.z),vb?'vb':'',x.z)})});
+       if(aus)ds='⏭️ bewusst ausgelassen – wird nicht nachgeholt';
+       R.push({h:x.h*60,html:zeile(x.h+':00',x.n,ds,aus?'':chips(fb,thS?th:(vb?false:th),vb,thS,x.z),vb?'vb':'',x.z)})});
        (function(){var gt=new Date(tag+'T20:30:00'),vbg=now>gt,thg=thZ('glaette').slice(0,10)===tag;   /* 30.11.2026: Glätte-Karte, nur bei Gelb/Rot – an jedem Tag als möglicher Post */
         if(G.glaette===tag){var hg=(G.glaette_zeit||'').slice(11,16)||'20:30';R.push({h:+hg.slice(0,2)*60+ +hg.slice(3),html:zeile(hg,'🧊 Glätte-Karte der Gemeinden','✓ gepostet um '+hg+' Uhr · Bild · weil Gemeinden gelb/rot waren',chips(true,thg,true,true),'vb','rfZeit')});return}
         var heu=GL.datum===tag,spaet=heu&&(GL.erstellt||'').slice(11,13)>='22';if(spaet&&!G.glaette){R.push({h:20*60+30,html:zeile('20:30','🧊 Glätte-Karte der Gemeinden','kein Post – Karte erst nach 22 Uhr berechnet (Start der Glätte-Karte)','','vb','rfZeit')});return}
