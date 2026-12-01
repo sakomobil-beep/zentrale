@@ -2744,7 +2744,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <tr><td>1. des Monats 21 Uhr</td><td>Monatsrückblick mit Max (erstmals 01.12.2026; seit 01.12.2026 um 21 statt 17 Uhr)</td><td>automatisch</td></tr>
 <tr><td>30.12. 18 Uhr</td><td>Jahresrückblick mit Max</td><td>automatisch</td></tr>
 <tr><td>sofort, rund um die Uhr</td><td>DWD-Warnung Stufe 2: orange Warn-Story + Beitrag · Stufe 3/4: zuerst Unwetter-Story, dann Unwetter-Special mit Max · Stufe 1: nichts</td><td>automatisch</td></tr>
-<tr><td>bei Bedarf</td><td>Frost-/Nebel-Hinweis, Sondermeldungs-Bilder, Themenvideos „Max erklärt“</td><td>selbst teilen</td></tr>
+<tr><td>bei Bedarf</td><td>Frost-/Nebel-Hinweis und Sondermeldungen – per Knopf „🖼️ Als Bildbeitrag posten“ / „📱 Als Story posten“ <span class="tg">neu 01.12.</span>; Themenvideos „Max erklärt“ selbst teilen</td><td>✋ von Hand</td></tr>
 </table>
 <ul>
 <li><b>DWD-Warnungen schnell</b> <span class="tg">neu 18.11.</span>: Cloudflare-Worker „dwd-wecker“ prüft den DWD jede Minute und weckt bei neuer Warnung sofort den Ablauf „DWD-Warnung (schnell)“ (Ziel: 2–4 Min. bis Facebook/Instagram); Reserve über GitHub alle 15 Min. Eine Warnung gilt erst nach dem Posten als erledigt – bis dahin neuer Versuch, solange sie gilt (bis 30 Min. vor Ende). Jede Warnart nur einmal, nur Neues oder eine Hochstufung wird gepostet</li>
@@ -2831,6 +2831,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>Frost-Hinweis und Sondermeldungen per Knopf posten</b> (01.12.2026, 21:50 Uhr): Auf Kingmans Wunsch (für 1 Frost-/Nebel-Hinweis und 2 Sondermeldungen; Themenvideos nicht nötig, die stehen auf der Website) haben beide Karten jetzt die Knöpfe „🖼️ Als Bildbeitrag posten“ (Facebook, Instagram, Threads – mit dem Text aus dem Textfeld, also auch angepasst) und „📱 Als Story posten“ (Facebook- und Instagram-Story, Hochformat). Technik: neuer Ablauf „Von Hand posten“ (hand-post.yml) mit hand_post.py: Frost wird beim Posten nochmal mit derselben Regel geprüft (alle Modelle + angepasste Vorhersage ≤ 0 °C für morgen früh) – ist er nicht sicher, wird nichts gepostet und du bekommst eine Push-Nachricht; Frost-Bild wird serverseitig neu gezeichnet (fb/frost.jpg, fb/frost-story.jpg), Sondermeldungs-Story aus dem Bild im Hochformat (fb/sonder-story.jpg). fb_senden.py hand postet; jede Art höchstens 1× am Tag. <span class="tg">neu 01.12.</span></li>
 <li><b>Glätte-Karte: rund um die Uhr + Bildbeitrag oder Story</b> (01.12.2026, 21:40 Uhr): Auf Kingmans Wunsch wird die Karte jetzt rund um die Uhr stündlich berechnet (vorher 7–22 Uhr). Unter Max › „🧊 Glätte-Karte“ gibt es zwei Knöpfe: „🖼️ Als Bildbeitrag posten“ (Facebook, Instagram, Threads mit Text) und „📱 Als Story posten“ (Facebook- und Instagram-Story im Hochformat 1080×1920, neues Bild fb/glaette-story.jpg). Beide rechnen vorher frisch; jede Art höchstens 1× am Tag; Push-Nachricht danach. Vorschau beider Bilder auf der Seite. Tagesplan zeigt eine gepostete Story als eigene Zeile. <span class="tg">neu 01.12.</span></li>
 <li><b>Glätte-Karte nur noch von Hand posten</b> (01.12.2026, 21:35 Uhr): Kingman: „Wir lassen das mit dem Posten – wenn was kommt, mache ich das über das WC selbst.“ Kein Autopost mehr. Neuer Reiter Max › „🧊 Glätte-Karte“ mit aktuellem Stand (Nacht, Anzahl grün/gelb/rot, Berechnungszeit, heute gepostet?), Bild, Beitragstext und Knopf „🧊 Jetzt neu berechnen und posten“ (startet glaette-karte.yml: frisch berechnen, dann Facebook, Instagram, Threads + Push; höchstens 1× am Tag, nur wenn die Karte höchstens 30 Min. alt ist). Berechnung bleibt stündlich 7–22 Uhr im DWD-Lauf. Tagesplan zeigt die Karte nur noch, wenn sie gepostet wurde. Die Sperre fb/halt.json von heute ist entfernt. <span class="tg">neu 01.12.</span></li>
 <li><b>Glätte-Karte am zuverlässigen Wecker</b> (01.12.2026, 21:25 Uhr): GitHubs eigener Zeitplan für „Glätte-Karte + Hitliste“ startete fast nie (seit Einführung nur 1× von selbst). Auf Kingmans Wahl (Variante A) läuft die Karte jetzt als letzter Schritt im Ablauf „DWD-Warnung (schnell)“, den der Cloudflare-Wecker jede Stunde zur Minute 7 startet: stündlich 7–22 Uhr neue Daten für die Website, Post ab 21 Uhr (≈ 21:07, Ersatz 22:07) nur bei Gelb/Rot, 1× am Tag. Der eigene Ablauf glaette-karte.yml bleibt nur zum Starten von Hand. Heute (01.12.) bleibt der Post angehalten (fb/halt.json bis 0 Uhr) – Start morgen. Probelauf 21:23 Uhr: Daten geholt, Karte berechnet, Post korrekt angehalten. Tagesplan, Abläufe &amp; Weckrufe, Facebook-Übersicht, Hintergrund-Abläufe und Info-Karte auf 21:07 Uhr umgestellt. <span class="tg">neu 01.12.</span></li>
@@ -3539,7 +3540,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 
     <section class="spalte" id="fbs_hand">
       <h2 class="sp">✋ Zum Selbst-Teilen <span class="apb man">✋ MANUELL POSTEN</span></h2>
-      <div class="card fbinfo"><b>Wird nicht automatisch gepostet.</b> Hier liegt, was du bei Bedarf selbst teilst: der Frost-/Nebel-Hinweis (erscheint nur, wenn er dran ist). Special-Videos, Unwetter-Specials und „Max erklärt“ haben eigene Menüpunkte.</div>
+      <div class="card fbinfo"><b>Wird nicht automatisch gepostet.</b> Hier liegt, was du bei Bedarf selbst teilst: der Frost-/Nebel-Hinweis (erscheint nur, wenn er dran ist) – seit 01.12.2026 direkt per Knopf als Bildbeitrag oder Story. Special-Videos, Unwetter-Specials und „Max erklärt“ haben eigene Menüpunkte.</div>
       <div id="fb_frostBox"></div>
       <div class="card fbinfo" id="fb_uwsInfo"><b>🤖 Automatisch ab DWD-Stufe 3/4 (seit 15.11.2026).</b> Rund um die Uhr wird jede Minute geprüft (Cloudflare-Worker „dwd-wecker“, seit 18.11.2026; Reserve alle 15 Min.). Bei Stufe 3/4 geht zuerst die Unwetter-Story raus, das Video mit Max folgt; nicht Gepostetes wird nachgeholt, solange die Warnung gilt (bis 30 Min. vor Ende). Bei Stufe 2 (markantes Wetter) gehen eine orange Warn-Story und ein Beitrag raus, bei Stufe 1 nichts. Bei einer neuen Unwetterwarnung (Stufe 3) oder extremen Unwetterwarnung (Stufe 4) baut Max sofort ein reines Warnvideo mit Zeitraum, DWD-Beschreibung und den Verhaltenstipps des DWD; dazu kommt eine Unwetter-Story. Beides geht automatisch auf Facebook und Instagram. Probe ohne Posten: „Video neu erstellen“ → special-test.</div>
       <div class="card fbinfo" id="fb_uwsTh"><b>So gehen Warnungen raus</b>
@@ -5342,12 +5343,16 @@ function fbInit(){
         '<div class="werte"><span>🌡️ Tiefstwert ' + tt + '</span>' + (frost ? '<span>🧊 Frost</span>' : reif ? '<span>🧊 Reif möglich</span>' : '') +
         (nebel ? '<span>🌫️ Sicht ab ' + (sicht >= 1000 ? Math.round(sicht / 1000) + ' km' : Math.round(sicht / 10) * 10 + ' m') + '</span>' : '') + (glatt ? '<span>⚠️ Glätte</span>' : '') + '</div>' +
         '<img alt="Frost-Hinweis"><textarea aria-label="Text des Frost-Hinweises" rows="12"></textarea>' +
+        '<div class="btns"><button class="prim hpPost">🖼️ Als Bildbeitrag posten</button><button class="prim hpStory" style="background:#7c3aed">📱 Als Story posten</button></div>' +
         '<div class="btns"><button class="prim teilen">📤 Hinweis teilen</button><button class="sec">📋 Text kopieren</button>' +
         '<a class="btn sec" download="frost-hinweis.jpg">💾 Bild speichern</a></div>' +
-        '<p class="hint">Wird nicht automatisch gepostet – du entscheidest selbst. Text vorher gern anpassen.</p>';
+        '<p class="hint hpSt">Wird nicht automatisch gepostet – du entscheidest selbst. Text vorher gern anpassen. „Als Bildbeitrag posten“ postet direkt auf Facebook, Instagram und Threads (mit deinem Text), „Als Story posten“ als Facebook- und Instagram-Story.</p>';
       c.querySelector('img').src = src; c.querySelector('a').href = src;
       var ta = c.querySelector('textarea'); ta.value = text;
       var bt = c.querySelectorAll('button');
+      c.querySelector('.hpPost').onclick = function () { handPost('frost', 'post', ta.value, '', this, c.querySelector('.hpSt')); };
+      c.querySelector('.hpStory').onclick = function () { handPost('frost', 'story', '', '', this, c.querySelector('.hpSt')); };
+      bt = c.querySelectorAll('.teilen, .teilen ~ button');
       bt[1].onclick = function () { kopieren(ta).then(function () { toast('Text kopiert ✓'); }); };
       bt[0].onclick = function () {
         kopieren(ta).finally(function () {
@@ -5377,13 +5382,16 @@ function fbInit(){
       c.innerHTML = '<div class="vhead">' + m.emoji + ' Sondermeldung: ' + m.titel +
         '<span class="badge ' + (m.amtlich ? 'amt">amtliche DWD-Warnung' : 'mod">laut Vorhersage') + '</span></div>' +
         '<div class="datum">' + datumTxt(j.erstellt).t + '</div><img alt="Sondermeldung ' + m.titel + '"><textarea aria-label="Text der Sondermeldung"></textarea>' +
+        '<div class="btns"><button class="prim hpPost">🖼️ Als Bildbeitrag posten</button><button class="prim hpStory" style="background:#7c3aed">📱 Als Story posten</button></div>' +
         '<div class="btns"><button class="prim teilen">📤 Sondermeldung teilen</button><button class="sec">📋 Text kopieren</button>' +
         '<a class="btn sec" download="sondermeldung-' + m.typ + '.jpg">💾 Bild speichern</a></div>' +
-        '<p class="hint">Stand ' + stand + ' Uhr · wird stündlich neu geprüft.</p>';
+        '<p class="hint hpSt">Stand ' + stand + ' Uhr · wird stündlich neu geprüft.</p>';
       c.querySelector('img').src = src; c.querySelector('a').href = src;
       var ta = c.querySelector('textarea'); ta.value = m.text;
+      c.querySelector('.hpPost').onclick = function () { handPost('sonder', 'post', ta.value, m.typ, this, c.querySelector('.hpSt')); };
+      c.querySelector('.hpStory').onclick = function () { handPost('sonder', 'story', '', m.typ, this, c.querySelector('.hpSt')); };
       fetch(src, { cache: 'no-store' }).then(function (r) { return r.blob(); }).then(function (x) { b = x; }).catch(function () {});
-      var bt = c.querySelectorAll('button');
+      var bt = c.querySelectorAll('.teilen, .teilen ~ button');
       bt[1].onclick = function () { kopieren(ta).then(function () { toast('Text kopiert ✓'); }); };
       bt[0].onclick = function () {
         kopieren(ta).finally(function () {
@@ -6895,6 +6903,14 @@ async function spielLaden(){
 }
 </script>
 <script>
+/* Frost-Hinweis / Sondermeldung direkt posten (01.12.2026): startet hand-post.yml */
+window.handPost=async function(typ,art,text,sonderTyp,knopf,status){var tok=window.kzFbTok&&window.kzFbTok();if(!tok){status.textContent='🔑 Noch kein GitHub-Schlüssel hinterlegt.';return}
+ var was=(typ=='frost'?'Frost-Hinweis':'Sondermeldung')+(art=='story'?' als Story (Facebook + Instagram)':' als Bildbeitrag (Facebook, Instagram, Threads)');
+ if(!confirm(was+' jetzt posten?'+(typ=='frost'?'\n\nDer Frost wird vorher nochmal geprüft – ist er nicht sicher, wird nichts gepostet.':'')))return;
+ knopf.disabled=true;status.textContent='⏳ Wird gestartet …';
+ try{var r=await fetch('https://api.github.com/repos/sakomobil-beep/wetterstation/actions/workflows/hand-post.yml/dispatches',{method:'POST',headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json'},body:JSON.stringify({ref:'main',inputs:{typ:typ,art:art,sonder_typ:sonderTyp||'',text:art=='story'?'':(text||'')}})});
+  status.textContent=r.status==204?'⏳ Gestartet – '+was+' ist in ca. 2–4 Min. online. Du bekommst eine Push-Nachricht.':'❌ Start nicht möglich ('+r.status+')';if(r.status!=204)knopf.disabled=false}
+ catch(e){status.textContent='❌ GitHub nicht erreichbar.';knopf.disabled=false}};
 /* Glätte-Karte von Hand posten (01.12.2026) – Bildbeitrag oder Story */
 window.glkLaden=function(){var W='https://wetter-badkoenig.de/',v='?v='+Date.now(),$$=function(i){return document.getElementById(i)};
  Promise.all([fetch(W+'data/glaette-karte.json'+v,{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){return null}),
