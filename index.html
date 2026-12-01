@@ -2340,11 +2340,11 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nZ" data-p="garden" hidden>🌶️ Garten</button>
   <button class="nZ" data-p="car">🚗 Dacia</button>
   <button class="nZ" data-p="gas">🔥 Gas</button>
-  <button class="nZ" data-p="cc" style="margin-top:10px;border-top:1px solid rgba(255,255,255,.15);padding-top:12px">🌦️ Wetterstation verwalten</button>
+  <button class="nZ" data-p="cc" style="margin-top:10px;border-top:1px solid rgba(255,255,255,.15);padding-top:12px">🌦️ Wetter Control</button>
   <button class="nZ" onclick="window.open('https://sakomobil-beep.github.io/lern-apps/','_blank','noopener')">🎓 Lern-Apps ↗</button>
   <button class="nZ" data-p="spiel">🎮 Spielentwicklung</button>
   <button class="nW" id="wBack" onclick="show('home')" style="color:#93c5fd;font-size:14px">‹ Zurück zu Kingmans Zentrale</button>
-  <h1 class="nW" style="margin-top:8px">🌦️ Wetterstation</h1>
+  <h1 class="nW" style="margin-top:8px">🌦️ Wetter Control</h1>
   <button class="nW" data-p="cc">🏠 Übersicht</button>
   <div class="nW nWg">Posten &amp; Inhalte</div>
   <button class="nW" data-p="vid">🎬 Videos (Morgen, Abend, Woche)</button>
@@ -2420,7 +2420,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   </div>
 </main>
 <main id="cc" hidden>
-<h2 style="margin:0 0 4px">🌦️ Wetterstation Control Center</h2><p style="margin:0 0 16px;color:var(--mut)">Alles rund um wetter-badkoenig.de, Max und Facebook/Instagram an einem Ort. <a href="https://wetter-badkoenig.de" target="_blank" rel="noopener">Website öffnen ›</a></p>
+<h2 style="margin:0 0 4px">🌦️ Wetter Control</h2><p style="margin:0 0 16px;color:var(--mut)">Alles rund um wetter-badkoenig.de, Max und Facebook/Instagram an einem Ort. <a href="https://wetter-badkoenig.de" target="_blank" rel="noopener">Website öffnen ›</a></p>
 <div class="ccS2"><div class="ccSt"><small>📡 Station</small><b id="cc2Stat">…</b></div><button class="ccSt" onclick="show('vid')" style="text-align:left;border:0;cursor:pointer;font:inherit;color:inherit"><small>⏭️ Als Nächstes</small><b id="cc2Next">…</b></button><div class="ccSt"><small>⚠️ DWD</small><b id="cc2Dwd">…</b></div><button class="ccSt" onclick="show('fehler')" style="text-align:left;border:0;cursor:pointer;font:inherit;color:inherit"><small>⚙️ Abläufe</small><b id="cc2Abl">…</b></button></div>
 <div class="ccQ"><button onclick="show('vid')">▶️ Letztes Video</button><button onclick="show('vid')">🔄 Video neu erstellen</button><a href="https://wetter-badkoenig.de" target="_blank" rel="noopener">↗️ Zur Website</a></div>
 <details class="ccMehr"><summary>Weitere Infos (Temperatur, letztes Video, Website-Stand, Wetterwissen-Vorrat)</summary>
@@ -2781,7 +2781,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 </div>
 
 <div class="card">
-<h3 style="margin-top:0">🎛️ Zentrale – Wetterstation verwalten</h3><ul>
+<h3 style="margin-top:0">🎛️ Zentrale – Wetter Control</h3><ul>
 <li><b>📲 App „Wetter Control“</b> (bis 01.12.2026 „Wetterstation verwalten“; Android, 1.0.2, mit Widgets Tagesplan, Status, Kompakt): eigene App nur für den Wetter-Teil der Zentrale (App-Modus ?app=1, Login „Wetterstation verwalten“), APK unter app/; in der Zentrale unter „Apps“ als zweiter Reiter „Wetterstation verwalten“ <span class="tg">neu 01.12.</span></li>
 <li><b>🔥 Gas</b> (eigener Bereich unter Dacia + Kachel auf der Startseite): Zählerstand eintragen, Verbrauch seit der letzten Abrechnung (m³/kWh), Kosten bisher, bezahlte Abschläge, Prognose Guthaben/Nachzahlung (Hochrechnung mit dem Vorjahresverlauf aus der ENTEGA-Rechnung), Abschläge einzeln oder „ab Monat alle“ ändern, Empfehlung für ±0, Tarif ändern, neue Jahresabrechnung eintragen, Verbrauchsdiagramm und Jahresvergleich <span class="tg">neu 29.11.</span></li>
 <li>Zentrale am Handy: neue Ansicht mit fester Leiste unten, Kopfzeile und „☰ Mehr“-Kacheln (?handy=alt = alte Ansicht); Kalender: Google-Termine direkt in der Zentrale anlegen, ändern, löschen (Tag antippen; ?kal=alt = aus) <span class="tg">neu 29.11.</span></li>
@@ -2837,6 +2837,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>WC heißt jetzt „Wetter Control“</b> (01.12.2026, 22:25 Uhr): Auf Kingmans Wunsch („ja“) heißt auch der Menüpunkt in der Zentrale (vorher „🌦️ Wetterstation verwalten“) und die Überschrift der Seitenleiste im WC (vorher „🌦️ Wetterstation“) jetzt „🌦️ Wetter Control“ – gleich wie die App. Funktion unverändert. <span class="tg">neu 01.12.</span></li>
 <li><b>App heißt jetzt „Wetter Control“</b> (01.12.2026, 22:20 Uhr): Auf Kingmans Wunsch neuer Name der App (vorher „Wetterstation verwalten“), Version 1.0.2 – App-Name, Widget-Liste, Login-Überschrift in der App und Reiter unter „Apps“. Paket und APK-Datei bleiben gleich, damit die App einfach drüber installiert wird. <span class="tg">neu 01.12.</span></li>
 <li><b>App „Wetterstation verwalten“ 1.0.1 mit drei Widgets</b> (01.12.2026, 22:15 Uhr): Kingman: „die Empfehlung“. A Tagesplan (4×3): Posts mit ✓ und Uhrzeit, rot = fehlt (15 Min. nach Postzeit), „in … Min.“, ab 21 Uhr (wenn heute alles raus ist, sonst ab 23 Uhr) der Plan für morgen, blaue Zeile „✋ Glätte-Karte/Frost-Hinweis lohnt sich“ (gleiche Regel wie der Abend-Push). B Status (4×1): Ampeln Station, Live-Daten, DWD-Prüfung, Posts; bei Problem roter Rahmen + was fehlt. C Kompakt (2×2): als Nächstes, drei Ampeln, Selbst-Post-Hinweis. Daten: gepostet.json, glaette.json, selbstpost-push.json, live.json, Stations-Worker, letzter DWD-Lauf (GitHub ohne Schlüssel); Aktualisierung ca. alle 15 Min. Antippen öffnet Tagesplan bzw. Übersicht/Selbst-Post-Seite (wartet aufs Entsperren). APK unter Apps › Wetterstation verwalten. <span class="tg">neu 01.12.</span></li>
 <li><b>WC: Postzeit-Schutz, Rückmeldung an den Knöpfen, Abend-Push</b> (01.12.2026, 22:05 Uhr): Auf Kingmans Wunsch („zuerst 2, dann 1 und 3“). 2) Postzeit-Schutz: Jeder WC-Knopf, der einen Ablauf der Wetterstation startet, fragt von 10 Min. vor bis 15 Min. nach einer Postzeit nach – automatisch danach starten (neuer Ablauf spaeter.yml wartet und startet dann; die Seite darf geschlossen werden), jetzt trotzdem oder abbrechen. Gleiche Regel auf dem Server (sperrzeit.py): der stündliche Glätte-Lauf speichert in den Fenstern nichts. 1) Rückmeldung: Glätte-Karte, Frost-Hinweis und Sondermeldungen zeigen unter dem Knopf den Stand (gestartet · geplant · läuft · ✅ gepostet um … auf … · ❌ Grund); Gepostetes wird ausgegraut. Dafür schreiben die Post-Abläufe fb/hand-ergebnis.json; dabei behoben, dass Story-Merker bei Glätte-/Hand-Storys nicht gespeichert wurden. 3) Abend-Push 18–22 Uhr (1×/Tag), wenn Glätte-Karte Gelb/Rot oder Frost sicher – mit Direktlink ins WC (?seite=glk bzw. thv). <span class="tg">neu 01.12.</span></li>
