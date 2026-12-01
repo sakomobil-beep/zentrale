@@ -2831,7 +2831,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
-<li><b>Hinweis „Mittagskarte fehlt“ entfernt</b> (01.12.2026, 18:46 Uhr): Kingman holt die Mittagskarte vom 01.12. bewusst nicht nach. Im Control Center gibt es dafür jetzt eine Liste „bewusst ausgelassen“ (AUSGELASSEN im Tagesplan-Code) – solche Posts zählen nicht mehr als „fehlt“ und lösen keinen Hinweis aus. <span class="tg">neu 01.12.</span></li>
+<li><b>Hinweis „Mittagskarte fehlt“ entfernt</b> (01.12.2026, 18:49 Uhr): Die Mittagskarte vom 01.12. kam wegen eines technischen Problems nicht und wird nicht nachgeholt – der Hinweis sollte verschwinden. Im Control Center gibt es dafür eine Liste „nicht nachholen“ (AUSGELASSEN im Tagesplan-Code): solche Posts lösen keinen Hinweis mehr aus, im Tagesplan steht „nicht gepostet (technisches Problem) – wird nicht nachgeholt“. <span class="tg">neu 01.12.</span></li>
 <li><b>Monatsrückblick fest um 21 Uhr</b> (01.12.2026, 18:30 Uhr): Auf Kingmans Wunsch kommt der Monatsrückblick mit Max ab jetzt immer am 1. jedes Monats um 21 Uhr (vorher 17 Uhr). Gepostet wird er vom stündlichen Ablauf „DWD-Warnung (schnell)“ (läuft zuverlässig jede Stunde zur Minute 7 → gegen 21:07 Uhr; fb_senden.py monat erst ab 21 Uhr). Gebaut wird weiter am Nachmittag (15:30, Reserve 16:15 und neu 18:30 Uhr). Der Abendlauf um 19 Uhr postet ihn nicht mehr. Tagesplan, Abläufe &amp; Weckrufe, Facebook-Übersicht und „Was kann Max“ auf 21 Uhr umgestellt. Die einmalige Sperre fb/halt.json von 18:16 Uhr ist wieder entfernt – heute läuft der Post schon über den neuen festen Ablauf. <span class="tg">neu 01.12.</span></li>
 <li><b>Posten: mehr Geduld + Sperrzeiten für Claude</b> (01.12.2026, 18:21 Uhr): Genaue Ursache der fehlenden Mittagskarte: Claudes Upload um 12:04 Uhr (Glätte-Karte live) und die automatischen Folge-Einträge haben das Veröffentlichen der Website dreimal abgebrochen – das Mittagsbild war 34 Sekunden zu spät online (Warten endete 12:09:58, online 12:10:32). Auf Kingmans OK: 1) fb_senden.py wartet jetzt bis zu 8 statt 4 Minuten, bis Bild/Video online ist (Post-Lauf-Zeitlimit 25 → 35 Min.). 2) Claude lädt von 10 Min. vor bis 15 Min. nach jeder Postzeit (7/8, 12, 15, 17, 19, 20, 20:30 Uhr) nichts hoch. <span class="tg">neu 01.12.</span></li>
 <li><b>Monatsrückblick November: neu gebaut, Post erst um 21 Uhr</b> (01.12.2026, 18:16 Uhr): Ursache für den fehlenden Post: GitHub hat den Bau (geplant 15:30 Uhr) erst um 17:25 Uhr gestartet – der Post-Lauf um 17 Uhr fand noch kein Video. Auf Kingmans Wunsch neu gebaut; gepostet wird erst um 21 Uhr. Dafür neue Sperre fb/halt.json (fb_senden.py monat postet erst ab der dort genannten Uhrzeit), sonst hätte der 19-Uhr-Lauf ihn mitgenommen. Um 21 Uhr wird der Post-Lauf gestartet, danach wird die Sperre wieder entfernt. Mittagskarte heute: nicht gepostet, weil das Bild um 12:10 Uhr auf der Website noch nicht aktuell war (GitHub Pages hing hinterher) und der zweite Versuch um 15 Uhr an einer Störung von Open-Meteo (Fehler 503) scheiterte. Kein Nachposten (Kingman). <span class="tg">neu 01.12.</span></li>
@@ -6081,7 +6081,7 @@ body.rf #cc .ccMehr>summary{display:none}
     if(wd!=0)a(19,'🎙️ Abendvideo mit Max + 🌙 Abend-Story',['abend','abendstory'],['abendvideo','abendstory'],'Video + Story','vid');
     if(wd==0)a(20,'📅 Wochenausblick mit Max + 🌙 Abend-Story',['woche','abendstory'],['woche','abendstory'],'Video + Story','vid');
     L.sort(function(x,y){return x.h-y.h});return {tag:tag,wd:wd,dd:dd,mm:mm,L:L}}
-   /* Bewusst ausgelassene Posts (Kingman entscheidet, nicht nachholen) – zählen nicht als „fehlt“ (01.12.2026) */
+   /* Posts, die nicht nachgeholt werden (Kingman entscheidet) – zählen nicht als „fehlt“, kein Hinweis (01.12.2026) */
    var AUSGELASSEN={'2026-12-01':['mittag']};
    function fbOk(k,T){if((AUSGELASSEN[T.tag]||[]).indexOf(k)>=0)return true;if(k=='monat')return G.monat===new Date(Date.UTC(+T.tag.slice(0,4),+T.mm-2,1)).toISOString().slice(0,7);return G[k]===T.tag}
    function thZ(k){return G['th_'+k+'_zeit']||''}
@@ -6099,7 +6099,7 @@ body.rf #cc .ccMehr>summary{display:none}
        if(o==0){nG++;if(fb)nOk++;if(vb&&(!fb||(thS&&!th)))nFehl++;(window.rfHeute=window.rfHeute||[]).push({h:x.h,n:x.n,fb:fb,th:th,thS:thS,vb:vb,z:x.z})}
        if(!vb&&!next)next={x:x,t:t,o:o};
        var ds=fb?'✓ gepostet'+(zt?' um '+zt+' Uhr':'')+' · '+x.f:vb?'noch nicht gepostet · '+x.f:'geplant · 🤖 Autopost · '+x.f;
-       if(aus)ds='⏭️ bewusst ausgelassen – wird nicht nachgeholt';
+       if(aus)ds='nicht gepostet (technisches Problem) – wird nicht nachgeholt';
        R.push({h:x.h*60,html:zeile(x.h+':00',x.n,ds,aus?'':chips(fb,thS?th:(vb?false:th),vb,thS,x.z),vb?'vb':'',x.z)})});
        (function(){var gt=new Date(tag+'T20:30:00'),vbg=now>gt,thg=thZ('glaette').slice(0,10)===tag;   /* 30.11.2026: Glätte-Karte, nur bei Gelb/Rot – an jedem Tag als möglicher Post */
         if(G.glaette===tag){var hg=(G.glaette_zeit||'').slice(11,16)||'20:30';R.push({h:+hg.slice(0,2)*60+ +hg.slice(3),html:zeile(hg,'🧊 Glätte-Karte der Gemeinden','✓ gepostet um '+hg+' Uhr · Bild · weil Gemeinden gelb/rot waren',chips(true,thg,true,true),'vb','rfZeit')});return}
