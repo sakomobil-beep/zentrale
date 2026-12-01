@@ -2342,7 +2342,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nZ" data-p="gas">🔥 Gas</button>
 <button class="nZ" data-p="zapp">📲 App</button>
   <button class="nZ" data-p="cc" style="margin-top:10px;border-top:1px solid rgba(255,255,255,.15);padding-top:12px">🌦️ Wetter Control</button>
-  <button class="nZ" onclick="window.open('https://sakomobil-beep.github.io/lern-apps/','_blank','noopener')">🎓 Lern-Apps ↗</button>
+  <button class="nZ" id="nzLern" onclick="window.open('https://sakomobil-beep.github.io/lern-apps/','_blank','noopener')">🎓 Lern-Apps ↗</button>
   <button class="nZ" data-p="spiel">🎮 Spielentwicklung</button>
   <button class="nW" id="wBack" onclick="show('home')" style="color:#93c5fd;font-size:14px">‹ Zurück zu Kingmans Zentrale</button>
   <h1 class="nW" style="margin-top:8px">🌦️ Wetter Control</h1>
@@ -2839,6 +2839,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>App „Kingmans Zentrale“: ohne Wetter Control und Lern-Apps</b> (01.12.2026, 23:20 Uhr): Auf Kingmans Wunsch sind in der Zentrale-App die Menüpunkte „🌦️ Wetter Control“ und „🎓 Lern-Apps ↗“ ausgeblendet (auch im „Mehr“-Fenster); in der unteren Leiste steht dort „🌙 Himmel“ statt „🌦️ Wetter“. Im Browser bleibt alles wie bisher. Ging ohne neue App-Version (Änderung nur in der Zentrale). <span class="tg">neu 01.12.</span></li>
 <li><b>Eigene App „Kingmans Zentrale“ 1.0.0</b> (01.12.2026, 23:15 Uhr): Auf Kingmans Wunsch die ganze Zentrale als Android-App (Paket de.wetterbadkoenig.zentrale, Kronen-Symbol, ohne Adresszeile, gleiche Signatur wie Odenwetter/Wetter Control). Abstand zur Samsung-Navigationsleiste, Zurück-Taste zur Startseite, Links nach außen im Browser, Updates direkt in der App (app/zentrale-app.json, Hinweis beim Öffnen + Benachrichtigung). Neue Seite „📲 App“ im Zentrale-Menü direkt unter „🔥 Gas“ mit Download, Anleitung, Funktionen, Unterschied zu Wetter Control und Versionen; in der App zeigt sie die installierte Version und „Jetzt nach Updates schauen“. Meldungen laufen weiter nur über Wetter Control. <span class="tg">neu 01.12.</span></li>
 <li><b>Wetter Control 1.0.7: eine Leiste, Version oben, DWD-Ampel 75 Min.</b> (01.12.2026, 23:05 Uhr): Nach Vorschau freigegeben („mach das mit und kannst du so bauen“). In der App gibt es keine eigene Leiste mehr: In der unteren WC-Leiste steht in der App „🔔 Meldungen“ mit roter Zahl der ungelesenen (⬆ bei Update) statt „App“ (Apps bleibt unter „Mehr“); Antippen öffnet die Meldungen, dort „‹ Zurück“. Der „‹“-Knopf oben fällt in der App weg. Unter „Guten Abend, Kingman“ steht in der App „· 📱 Wetter Control &lt;Version&gt;“ (installierte Version, von der App gemeldet). Status- und Navigationsleiste in der App-Farbe. Ampel „DWD-Warnprüfung“ (Startseite und Widget) wird erst nach 75 statt 45 Min. gelb – ohne Warnung prüft der Lauf stündlich zur Minute 7, vorher war sie jede Stunde kurz grundlos gelb. Im Browser bleibt die Leiste wie bisher. <span class="tg">neu 01.12.</span></li>
 <li><b>Wetter Control 1.0.6: Leiste unten frei</b> (01.12.2026, 22:52 Uhr): Kingman: „die untere Seite der App wird durch das Navigationsmenü meines Samsungs blockiert“. Ursache: Ab Android 15 zeichnen Apps bis unter Status- und Navigationsleiste. Jetzt hält die App oben und unten den nötigen Abstand (auch bei eingeblendeter Tastatur); Leisten in App-Farbe. Kommt als erstes Update direkt in der App. <span class="tg">neu 01.12.</span></li>
@@ -3853,7 +3854,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <main id="zapp" hidden>
 <!-- App „Kingmans Zentrale“ (01.12.2026) – die ganze Zentrale als eigene Android-App; Link im Menü unter „Gas“ -->
 <div style="display:flex;gap:16px;align-items:center;margin-bottom:6px"><img src="app/kingmans-zentrale-symbol.png" alt="" width="64" height="64" style="border-radius:16px"><div><h1 style="margin:0">📲 App „Kingmans Zentrale“</h1>
-<p style="color:var(--mut);margin:2px 0 0">Deine ganze Zentrale als eigene App auf dem Handy – Haushaltsbuch, Kalender, Himmel, Dacia, Gas und Wetter Control.</p></div></div>
+<p style="color:var(--mut);margin:2px 0 0">Deine Zentrale als eigene App auf dem Handy – Haushaltsbuch, Kalender, Himmel, Dacia und Gas. Wetter Control und Lern-Apps sind in dieser App ausgeblendet.</p></div></div>
 <div class="card" id="zaJetzt" style="display:none;border:1px solid #2563eb"></div>
 <div class="card"><h3 style="margin-top:0">📦 Stand</h3>
   <div class="tiles" style="grid-template-columns:repeat(4,1fr)"><div class="tile"><div class="l">Version</div><div class="v">1.0.0</div></div><div class="tile"><div class="l">vom</div><div class="v">01.12.2026</div></div><div class="tile"><div class="l">Größe</div><div class="v">41 KB</div></div><div class="tile"><div class="l">Updates</div><div class="v">in der App</div></div></div>
@@ -3864,8 +3865,8 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <li>Falls Android fragt: dem Browser „Aus dieser Quelle zulassen“ erlauben, dann „Installieren“.</li>
   <li>App „Kingmans Zentrale“ (Krone) öffnen und mit deinem Passwort anmelden – „angemeldet bleiben“ merkt es sich.</li></ol></div>
 <div class="card"><h3 style="margin-top:0">✨ Was die App kann</h3><ul style="margin:0;padding-left:20px;line-height:1.7">
-  <li>Die komplette Zentrale wie im Browser – ohne Adresszeile, mit eigenem Symbol auf dem Startbildschirm.</li>
-  <li>Untere Leiste der Handy-Ansicht (Start, Geld, Kalender, Wetter, Mehr) – nichts wird von der Samsung-Navigationsleiste verdeckt.</li>
+  <li>Die Zentrale wie im Browser – ohne Adresszeile, mit eigenem Symbol auf dem Startbildschirm. Ohne die Links zu Wetter Control und Lern-Apps (Wetter Control hat seine eigene App); unten in der Leiste „Himmel“ statt „Wetter“.</li>
+  <li>Untere Leiste der Handy-Ansicht (Start, Geld, Kalender, Himmel, Mehr) – nichts wird von der Samsung-Navigationsleiste verdeckt.</li>
   <li>Zurück-Taste: von jeder Seite zur Startseite der Zentrale, von dort schließt die App.</li>
   <li>Links nach außen (z. B. Lern-Apps, Websites) öffnen im normalen Browser; Videos im Vollbild.</li>
   <li><b>Updates direkt in der App:</b> prüft beim Öffnen und etwa alle 6 Stunden; gibt es eine neue Version, kommt „⬆️ Update verfügbar“ – „Jetzt aktualisieren“, Android fragt einmal „Aktualisieren?“.</li></ul></div>
@@ -6776,6 +6777,10 @@ body.hn button.b,body.hn button.g,body.hn a.g{min-height:42px}
 }
 </style>
 <script>
+/* App „Kingmans Zentrale“ (01.12.2026): Links zu Wetter Control und Lern-Apps ausblenden */
+if(window.ZApp){var zSt=document.createElement('style');zSt.textContent='nav button.nZ[data-p="cc"],#nzLern{display:none!important}';document.head.appendChild(zSt);var zVerst=function(){document.querySelectorAll('nav button.nZ[data-p="cc"],#nzLern').forEach(function(b){b.hidden=true})};zVerst();document.addEventListener('DOMContentLoaded',zVerst)}
+</script>
+<script>
 (function(){
  try{var q=new URLSearchParams(location.search).get('handy');if(q==='neu')localStorage.removeItem('kz_handy');if(q==='alt')localStorage.setItem('kz_handy','alt');if(localStorage.getItem('kz_handy')==='alt')return}catch(e){}
  var mq=matchMedia('(max-width:760px)');
@@ -6784,6 +6789,8 @@ body.hn button.b,body.hn button.g,body.hn a.g{min-height:42px}
  function navGrp(g){return document.querySelector('nav button.rfB[data-g="'+g+'"]')}
  function geh(x){if(x.g){var b=navGrp(x.g);if(b)b.click()}else if(window.show){show(x.p)}else{var b=navBtn(x.p);if(b)b.click()}zu();setTimeout(baue,80)}
  var Z=[{p:'home',i:'🏠',n:'Start'},{p:'hb',i:'💶',n:'Geld'},{p:'cal',i:'📅',n:'Kalender'},{p:'cc',i:'🌦️',n:'Wetter'}];
+ /* App „Kingmans Zentrale“ (01.12.2026, Kingman): ohne Wetter Control und Lern-Apps – unten „Himmel“ statt „Wetter“ */
+ if(window.ZApp)Z[3]={p:'sky',i:'🌙',n:'Himmel'};
  var W=[{g:'start',i:'🟢',n:'Start'},{g:'plan',i:'🗓️',n:'Plan'},{g:'max',i:'🎬',n:'Max'},{g:'app',i:'📱',n:'App'}];
  /* App „Wetter Control“ (01.12.2026, 1.0.7): „🔔 Meldungen“ statt „App“ (App bleibt unter „Mehr“), Zahl der ungelesenen vom App-Teil */
  var wcApp=!!window.WCApp;if(wcApp)W[3]={m:1,i:'🔔',n:'Meldungen'};
