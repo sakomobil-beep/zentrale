@@ -2831,6 +2831,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>„Apps“ mit zweitem Reiter „Wetterstation verwalten“</b> (01.12.2026, 19:17 Uhr): Auf Kingmans Wunsch (Vorschau freigegeben) heißt der Bereich in der Seitenleiste jetzt „Apps“ und hat oben zwei Reiter: „📱 App Odenwetter“ und neu „🛠️ App Wetterstation verwalten“ mit Stand (Version, Datum, Größe), „APK laden“ und „Download-Link kopieren“, Installationsschritten, Funktionsliste, den beiden Widget-Vorschauen und Versionsliste. Bilder unter zentrale/app/. <span class="tg">neu 01.12.</span></li>
 <li><b>Hinweis „Mittagskarte fehlt“ entfernt</b> (01.12.2026, 18:49 Uhr): Die Mittagskarte vom 01.12. kam wegen eines technischen Problems nicht und wird nicht nachgeholt – der Hinweis sollte verschwinden. Im Control Center gibt es dafür eine Liste „nicht nachholen“ (AUSGELASSEN im Tagesplan-Code): solche Posts lösen keinen Hinweis mehr aus, im Tagesplan steht „nicht gepostet (technisches Problem) – wird nicht nachgeholt“. <span class="tg">neu 01.12.</span></li>
 <li><b>Monatsrückblick fest um 21 Uhr</b> (01.12.2026, 18:30 Uhr): Auf Kingmans Wunsch kommt der Monatsrückblick mit Max ab jetzt immer am 1. jedes Monats um 21 Uhr (vorher 17 Uhr). Gepostet wird er vom stündlichen Ablauf „DWD-Warnung (schnell)“ (läuft zuverlässig jede Stunde zur Minute 7 → gegen 21:07 Uhr; fb_senden.py monat erst ab 21 Uhr). Gebaut wird weiter am Nachmittag (15:30, Reserve 16:15 und neu 18:30 Uhr). Der Abendlauf um 19 Uhr postet ihn nicht mehr. Tagesplan, Abläufe &amp; Weckrufe, Facebook-Übersicht und „Was kann Max“ auf 21 Uhr umgestellt. Die einmalige Sperre fb/halt.json von 18:16 Uhr ist wieder entfernt – heute läuft der Post schon über den neuen festen Ablauf. <span class="tg">neu 01.12.</span></li>
 <li><b>Posten: mehr Geduld + Sperrzeiten für Claude</b> (01.12.2026, 18:21 Uhr): Genaue Ursache der fehlenden Mittagskarte: Claudes Upload um 12:04 Uhr (Glätte-Karte live) und die automatischen Folge-Einträge haben das Veröffentlichen der Website dreimal abgebrochen – das Mittagsbild war 34 Sekunden zu spät online (Warten endete 12:09:58, online 12:10:32). Auf Kingmans OK: 1) fb_senden.py wartet jetzt bis zu 8 statt 4 Minuten, bis Bild/Video online ist (Post-Lauf-Zeitlimit 25 → 35 Min.). 2) Claude lädt von 10 Min. vor bis 15 Min. nach jeder Postzeit (7/8, 12, 15, 17, 19, 20, 20:30 Uhr) nichts hoch. <span class="tg">neu 01.12.</span></li>
@@ -3314,6 +3315,30 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   </div></div>
 <div class="card"><h3 style="margin-top:0">📨 Letzte Benachrichtigungen</h3><div id="apPush">wird geladen …</div></div>
 <div class="card"><h3 style="margin-top:0">🆕 Was ist neu</h3><div id="apNeu"></div></div>
+</main>
+<!-- Zweite App „Wetterstation verwalten“ (01.12.2026) – nur für Kingman, Control Center als eigene App -->
+<main id="appv" hidden>
+<div style="display:flex;gap:16px;align-items:center;margin-bottom:6px"><img src="app/wetterstation-verwalten-symbol.png" alt="" width="64" height="64" style="border-radius:16px"><div><h1 style="margin:0">🛠️ App „Wetterstation verwalten“</h1>
+<p style="color:var(--mut);margin:2px 0 0">Nur für dich – das Control Center als eigene App auf dem Handy, ohne Haushaltsbuch &amp; Co.</p></div></div>
+<div class="card"><h3 style="margin-top:0">📦 Stand</h3>
+  <div class="tiles" style="grid-template-columns:repeat(4,1fr)"><div class="tile"><div class="l">Version</div><div class="v">1.0.0</div></div><div class="tile"><div class="l">vom</div><div class="v">01.12.2026</div></div><div class="tile"><div class="l">Größe</div><div class="v">61 KB</div></div><div class="tile"><div class="l">Widgets</div><div class="v">Vorschau</div></div></div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="b" onclick="location.href='app/wetterstation-verwalten.apk'">💾 APK laden</button><button class="g" onclick="navigator.clipboard&&navigator.clipboard.writeText('https://sakomobil-beep.github.io/zentrale/app/wetterstation-verwalten.apk');this.textContent='✓ Link kopiert'">📋 Download-Link kopieren</button></div>
+  <p style="font-size:13px;color:var(--mut);margin:8px 0 0">Paket de.wetterbadkoenig.verwalten · Android 7 oder neuer · gleiche Signatur wie Odenwetter</p></div>
+<div class="card"><h3 style="margin-top:0">📲 Installieren</h3><ol style="margin:0;padding-left:20px;line-height:1.7">
+  <li>Auf dem Handy „💾 APK laden“ antippen (oder den Link in Chrome öffnen).</li>
+  <li>Die Datei öffnen, „Aus dieser Quelle erlauben“ bestätigen, dann „Installieren“.</li>
+  <li>Beim ersten Start einmal GitHub-Schlüssel (github_pat_…) und Passwort der Zentrale eingeben – „Angemeldet bleiben“ ist schon angehakt.</li></ol></div>
+<div class="card"><h3 style="margin-top:0">✨ Was sie kann</h3><ul style="margin:0;padding-left:20px;line-height:1.7">
+  <li>Startet direkt in „Wetterstation verwalten“ – ohne Adresszeile.</li>
+  <li>Nur der Wetter-Teil: Haushaltsbuch, Kalender, Himmel, Dacia, Gas und Spiel sind ausgeblendet.</li>
+  <li>Zurück-Taste führt zur Übersicht, von dort schließt sie die App.</li>
+  <li>Links zur Website öffnen im normalen Browser, Videos laufen im Vollbild.</li>
+  <li>Ohne Internet: Hinweis „Keine Verbindung“ mit „Nochmal versuchen“.</li></ul></div>
+<div class="card"><h3 style="margin-top:0">🧩 Widgets <small style="font-weight:400;opacity:.65">– Vorschau, Einbau nach deiner Freigabe</small></h3>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px">
+  <figure style="margin:0"><img src="app/vorschau-widget-tagesplan.png" alt="Widget Tagesplan heute" style="width:100%;border-radius:14px"><figcaption style="font-size:13px;color:var(--mut);margin-top:4px">📅 Tagesplan heute: alle Posts mit ✓ gepostet, ! fehlt oder geplant</figcaption></figure>
+  <figure style="margin:0"><img src="app/vorschau-widget-status.png" alt="Widget Status" style="width:100%;border-radius:14px"><figcaption style="font-size:13px;color:var(--mut);margin-top:4px">🩺 Status: Station, Live-Daten, DWD zuletzt geprüft, Fehler der Abläufe (24 h)</figcaption></figure></div></div>
+<div class="card"><h3 style="margin-top:0">🆕 Versionen</h3><ul style="margin:0;padding-left:20px;line-height:1.7"><li><b>1.0.0</b> (01.12.2026): erste Version – Control Center als App, App-Modus der Zentrale (?app=1).</li></ul></div>
 </main>
 <main id="web" hidden>
   <h1>📈 Website-Statistik</h1>
@@ -5948,7 +5973,7 @@ body.rf #cc .ccMehr>summary{display:none}
    {k:'plan',ic:'📅',n:'Tagesplan',s:'Was wird gepostet?',t:[['rfPlan','🗓️ Plan'],['th','🧵 Threads nachreichen'],['rfInfo','ℹ️ Was geht wohin?']]},
    {k:'max',ic:'🎬',n:'Max',s:'Videos, Storys, Unwetter',t:[['vid','🎬 Videos'],['sto','📸 Storys & Bilder'],['uws','⚠️ Unwetter'],['ww','💡 Wetterwissen'],['vs','🎤 Vorstellung'],['thv','✋ Zum Selbst-Posten']]},
    {k:'web',ic:'🌐',n:'Website',s:'Besucher, Lernkurve',t:[['web','📈 Besucher'],['rfStat','📡 Stationen'],['lk','🧠 Lernkurve'],['tk','📰 Newsticker'],['rfSoc','📱 Social Media']]},
-   {k:'app',ic:'📱',n:'App',s:'Odenwetter, Benachrichtigungen',t:[['app','📱 App „Odenwetter“']]},
+   {k:'app',ic:'📱',n:'Apps',s:'Odenwetter, Wetterstation verwalten',t:[['app','📱 App „Odenwetter“'],['appv','🛠️ App „Wetterstation verwalten“']]},
    {k:'design',ic:'🎨',n:'Design-Zentrum',s:'Vorschauen, Logo, Ideen',t:[['rfDesign','🎨 Übersicht'],['rfDLogo','🏷️ Logo'],['rfDFb','📘 Facebook'],['rfDSaison','📅 Saisons'],['rfDLive','🖥️ Live-Vorschau Website']]},
    {k:'tech',ic:'🛠️',n:'Technik',s:'Fehler, Zeitplan, Ideen',t:[['fehler','🚨 Fehler'],['rfGes','🩺 Wochenbericht'],['rfZeit','⏰ Zeitplan & Zugänge'],['notes','📝 Notizen & Ideen'],['sich','💾 Sicherung']]},
    {k:'hb',ic:'📖',n:'Handbuch',s:'Was kann was?',t:[['wf','🌦️ Website-Funktionen'],['mx','🎬 Was kann Max'],['rfLog','📜 Änderungen']]}];
