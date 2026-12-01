@@ -1,11 +1,11 @@
 {
- "version": "1.0.5",
- "code": 6,
+ "version": "1.0.6",
+ "code": 7,
  "datum": "2026-12-01",
  "apk": "https://sakomobil-beep.github.io/zentrale/app/wetterstation-verwalten.apk",
- "sha256": "6ace2fade6ddc521be48eec01e5657dda9e23af18c0eddcb3a71fac7dedbf641",
- "kurz": "Meldungen richten sich automatisch ein",
+ "sha256": "59dd5734060d18c2e02fe44d39edc53d9c8f9ddee09de71071a9261499aa1af1",
+ "kurz": "Leiste unten nicht mehr verdeckt",
  "neu": [
-  "Der Empfang der Meldungen richtet sich nach dem Anmelden automatisch ein – kein ntfy-Thema mehr eintippen"
+  "Die Reiter unten werden nicht mehr von der Navigationsleiste des Handys verdeckt (auch oben nichts mehr unter der Statusleiste)"
  ]
 }
