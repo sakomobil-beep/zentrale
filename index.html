@@ -2452,7 +2452,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
       <tr><td>20:00 <small>So</small></td><td>Wochenausblick mit Max aus dem Studio + Abend-Story (Wetter für Montag)</td><td>Sonntag Wochenausblick Weckruf · 20:02</td></tr>
       <tr><td>sofort <small>rund um die Uhr</small></td><td><b>DWD-Warnungen (seit 18.11.2026 eigener Ablauf „DWD-Warnung (schnell)“):</b> Der Cloudflare-Worker „dwd-wecker“ prüft den DWD <b>jede Minute</b> und weckt den Ablauf sofort bei einer neuen Warnung (Ziel: 2–4 Min. bis Facebook/Instagram), solange eine Warnung gilt zusätzlich alle 10 Min.; außerdem <b>jede Stunde zur Minute 7</b> ein kurzer Lebenszeichen-Lauf, damit „zuletzt geprüft“ nie älter als 1 Std. ist <span class="tg">neu 30.11.</span>. Stufe 2: orange Warn-Story + Beitrag (FB + IG). Stufe 3/4: <b>zuerst die Unwetter-Story</b>, danach das Unwetter-Special mit Max. Erledigt erst, wenn wirklich gepostet – bis dahin neuer Versuch, solange die Warnung gilt (bis 30 Min. vor Ende). Reserve ohne Cloudflare: GitHub alle 15 Min (:07/:22/:37/:52). Eigene Warteschlange „dwd-warnung“, nur dieser Ablauf postet Warnungen; dazu der DWD-Warn-Push aufs Handy.</td><td>– (Cloudflare-Worker, jede Minute)</td></tr>
       <tr><td>20:30 <small>nur bei Glätte-Gefahr</small></td><td>🧊 Glätte-Karte der 12 Gemeinden posten (FB + IG + Threads) – nur wenn mindestens eine Gemeinde gelb oder rot ist; berechnet stündlich 7:30–22:30 Uhr (auch für den Website-Reiter) <span class="tg">neu 30.11.</span></td><td>– (GitHub-Zeitplan)</td></tr>
-      <tr><td>1. des Monats 17:00</td><td>Monatsrückblick mit Max aus dem Studio (gebaut ab 15:30, gepostet ab 17 Uhr)</td><td>Monatsrückblick Weckruf · 17:02 am 1.</td></tr>
+      <tr><td>1. des Monats 21:00</td><td>Monatsrückblick mit Max aus dem Studio (gebaut ab 15:30, Reserve 16:15 und 18:30; gepostet ab 21 Uhr) <span class="tg">neu 01.12.</span></td><td>stündlicher Lauf „DWD-Warnung (schnell)“ · 21:07 am 1.</td></tr>
       <tr><td>30.12. 18:00</td><td>Jahresrückblick-Video (gebaut 17:15)</td><td>läuft mit dem Abend Weckruf</td></tr>
             <tr><td>nach jedem Video-Post</td><td>Video bzw. Bild/Story + Beitragstext in Google Drive ablegen („Wetterstation – Videos“ bzw. „Wetterstation – Bilder“ / Art / Datum Uhrzeit)</td><td>–</td></tr>
       <tr><td>nach „Video neu erstellen (ohne Posten)“</td><td>Probe-Video in Google Drive ablegen („Wetterstation – Videos / Probevideos“ / Art / Datum Uhrzeit) – nicht in die Videothek der Website</td><td>–</td></tr>
@@ -2741,7 +2741,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <tr><td>Mo–Sa 19 Uhr</td><td>Abendvideo aus dem Studio + Abend-Story</td><td>automatisch</td></tr>
 <tr><td>So 20 Uhr</td><td>Wochenausblick + Abend-Story (Wetter für Montag)</td><td>automatisch</td></tr>
 <tr><td>20:30 Uhr, nur bei Glätte-Gefahr</td><td>Glätte-Karte der 12 Gemeinden für die Nacht (nur wenn mindestens eine Gemeinde gelb oder rot ist) <span class="tg">neu 30.11.</span></td><td>automatisch</td></tr>
-<tr><td>1. des Monats 17 Uhr</td><td>Monatsrückblick mit Max (erstmals 01.12.2026)</td><td>automatisch</td></tr>
+<tr><td>1. des Monats 21 Uhr</td><td>Monatsrückblick mit Max (erstmals 01.12.2026; seit 01.12.2026 um 21 statt 17 Uhr)</td><td>automatisch</td></tr>
 <tr><td>30.12. 18 Uhr</td><td>Jahresrückblick mit Max</td><td>automatisch</td></tr>
 <tr><td>sofort, rund um die Uhr</td><td>DWD-Warnung Stufe 2: orange Warn-Story + Beitrag · Stufe 3/4: zuerst Unwetter-Story, dann Unwetter-Special mit Max · Stufe 1: nichts</td><td>automatisch</td></tr>
 <tr><td>bei Bedarf</td><td>Frost-/Nebel-Hinweis, Sondermeldungs-Bilder, Themenvideos „Max erklärt“</td><td>selbst teilen</td></tr>
@@ -2831,6 +2831,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>Monatsrückblick fest um 21 Uhr</b> (01.12.2026, 18:30 Uhr): Auf Kingmans Wunsch kommt der Monatsrückblick mit Max ab jetzt immer am 1. jedes Monats um 21 Uhr (vorher 17 Uhr). Gepostet wird er vom stündlichen Ablauf „DWD-Warnung (schnell)“ (läuft zuverlässig jede Stunde zur Minute 7 → gegen 21:07 Uhr; fb_senden.py monat erst ab 21 Uhr). Gebaut wird weiter am Nachmittag (15:30, Reserve 16:15 und neu 18:30 Uhr). Der Abendlauf um 19 Uhr postet ihn nicht mehr. Tagesplan, Abläufe &amp; Weckrufe, Facebook-Übersicht und „Was kann Max“ auf 21 Uhr umgestellt. Die einmalige Sperre fb/halt.json von 18:16 Uhr ist wieder entfernt – heute läuft der Post schon über den neuen festen Ablauf. <span class="tg">neu 01.12.</span></li>
 <li><b>Posten: mehr Geduld + Sperrzeiten für Claude</b> (01.12.2026, 18:21 Uhr): Genaue Ursache der fehlenden Mittagskarte: Claudes Upload um 12:04 Uhr (Glätte-Karte live) und die automatischen Folge-Einträge haben das Veröffentlichen der Website dreimal abgebrochen – das Mittagsbild war 34 Sekunden zu spät online (Warten endete 12:09:58, online 12:10:32). Auf Kingmans OK: 1) fb_senden.py wartet jetzt bis zu 8 statt 4 Minuten, bis Bild/Video online ist (Post-Lauf-Zeitlimit 25 → 35 Min.). 2) Claude lädt von 10 Min. vor bis 15 Min. nach jeder Postzeit (7/8, 12, 15, 17, 19, 20, 20:30 Uhr) nichts hoch. <span class="tg">neu 01.12.</span></li>
 <li><b>Monatsrückblick November: neu gebaut, Post erst um 21 Uhr</b> (01.12.2026, 18:16 Uhr): Ursache für den fehlenden Post: GitHub hat den Bau (geplant 15:30 Uhr) erst um 17:25 Uhr gestartet – der Post-Lauf um 17 Uhr fand noch kein Video. Auf Kingmans Wunsch neu gebaut; gepostet wird erst um 21 Uhr. Dafür neue Sperre fb/halt.json (fb_senden.py monat postet erst ab der dort genannten Uhrzeit), sonst hätte der 19-Uhr-Lauf ihn mitgenommen. Um 21 Uhr wird der Post-Lauf gestartet, danach wird die Sperre wieder entfernt. Mittagskarte heute: nicht gepostet, weil das Bild um 12:10 Uhr auf der Website noch nicht aktuell war (GitHub Pages hing hinterher) und der zweite Versuch um 15 Uhr an einer Störung von Open-Meteo (Fehler 503) scheiterte. Kein Nachposten (Kingman). <span class="tg">neu 01.12.</span></li>
 <li><b>Zweite App „Wetterstation verwalten“ 1.0.0</b> (01.12.2026, 18:10 Uhr): Auf Kingmans Wunsch eine eigene Android-App nur für das Control Center (Kingman: „Nur Wetterstation verwalten“). Eigene WebView-App (Paket de.wetterbadkoenig.verwalten, ohne Adresszeile), startet https://sakomobil-beep.github.io/zentrale/?seite=cc&amp;app=1; mit Passwort der Zentrale (beim ersten Start einmal den GitHub-Schlüssel), „angemeldet bleiben“ vorausgewählt. In der Zentrale neuer App-Modus ?app=1: Zentrale-Bereiche (Haushaltsbuch, Kalender, Himmel, Dacia, Gas, Spiel) und „Zurück zu Kingmans Zentrale“ ausgeblendet, Login-Überschrift „Wetterstation verwalten“. Links nach außen öffnen im Browser, Zurück-Taste führt zur Übersicht. APK: zentrale/app/wetterstation-verwalten.apk. Widgets „Tagesplan heute“ und „Status“ als Vorschau gezeigt, Einbau nach Freigabe. <span class="tg">neu 01.12.</span></li>
@@ -3119,7 +3120,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <tr><td>🌙 Abendvideo</td><td>Mo–Sa 19 Uhr aus dem Studio: „Der Tag in Zahlen“ (animierte Tafel mit den Messwerten von Bad König und dem Tiefstwert der Nacht), morgen, Reliefkarte „Morgen im Kreis“, übermorgen (freitags Wochenende), Nachtkarte bei Frost</td></tr>
 <tr><td>🗓️ Wochenausblick</td><td>So 20 Uhr aus dem Studio: Mo–Mi mit Werten, Do/Fr als Tendenz</td></tr>
 <tr><td>💡 Wetterwissen</td><td>Mo–Fr 15 Uhr, ca. 45 Sek. im Wissenszimmer; nummerierte Folgen (Folge 1 am 15.11.2026)</td></tr>
-<tr><td>📅 Monatsrückblick</td><td>am 1. um 17 Uhr aus dem Studio: Monat in Zahlen, Temperaturkurve, Regen je Tag, Vergleich mit Klimamittel und Vorjahr, besondere Momente, Ausblick</td></tr>
+<tr><td>📅 Monatsrückblick</td><td>am 1. um 21 Uhr aus dem Studio: Monat in Zahlen, Temperaturkurve, Regen je Tag, Vergleich mit Klimamittel und Vorjahr, besondere Momente, Ausblick</td></tr>
 <tr><td>🎆 Jahresrückblick</td><td>30.12. 18 Uhr: Wetterjahr in Zahlen, Rekorde, Höhepunkte, Klimavergleich</td></tr>
 <tr><td>⚠️ Unwetter-Special</td><td>sofort bei DWD-Stufe 3/4, rund um die Uhr: reines Warnvideo (~50 Sek.: Warnung, Zeitraum, DWD-Beschreibung, DWD-Tipps, „Passt auf euch auf“); die Unwetter-Story geht vorab raus <span class="tg">neu 18.11.</span></td></tr>
 <tr><td>🎓 Max erklärt</td><td>lange Themenvideos im Querformat (El Niño, Polarwirbel, Vulkane, Sommer 2026), kein Autopost, auf der Themenseite eingebaut</td></tr>
@@ -3474,7 +3475,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
       <h2 class="sp">📆 Monatsrückblick mit Max (Studio) <span class="apb">🤖 AUTOPOST</span></h2>
       <div class="card fbinfo" id="fbi_9">wird geladen …</div>
       <div class="card" id="fb_monatCard">
-        <div class="vhead"><span class="pf fb">f</span><span class="pf ig">ig</span> 📆 Monatsrückblick mit Max <small style="font-weight:normal;opacity:.75">· 🤖 Autopost am 1. ab 17 Uhr</small></div>
+        <div class="vhead"><span class="pf fb">f</span><span class="pf ig">ig</span> 📆 Monatsrückblick mit Max <small style="font-weight:normal;opacity:.75">· 🤖 Autopost am 1. ab 21 Uhr</small></div>
         <div class="datum" id="fb_moDatum">noch nicht erstellt – kommt am 1. Dezember</div>
         <video id="fb_moVid" controls playsinline preload="metadata" hidden></video>
         <div class="btns"><a class="btn sec" id="fb_moLaden" download="monatsrueckblick-odenwald.mp4" style="grid-column:1 / -1" hidden>💾 Video speichern</a></div>
@@ -4800,7 +4801,7 @@ function tpLoad(){const _j=u=>fetch(u+'?v='+Date.now(),{cache:'no-store'}).then(
   const now=new Date(),fmt=d=>d.toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'}),WT=['So','Mo','Di','Mi','Do','Fr','Sa'],rows=[],TAGE=[];let next=null;
   const plan=tag=>{const wd=new Date(tag+'T12:00:00').getDay(),we=wd==0||wd==6,dd=tag.slice(8,10),mm=tag.slice(5,7),L=[];const add=(h,n,k,f,ziel)=>L.push({h,n,k,f,ziel});
     add(we?8:7,'🎬 Morgenvideo mit Max + 📸 Morgen-Story',['video','story'],'Video + Story','vid');
-    if(dd=='01')add(17,'📆 Monatsrückblick mit Max',['monat'],'Video','spv');
+    if(dd=='01')add(21,'📆 Monatsrückblick mit Max',['monat'],'Video','spv');
     add(12,'🗺️ Mittagskarte + 📸 Mittags-Story',['mittag','mittagstory'],'Bild + Story','bild');
     if(mm=='12'&&dd=='30')add(18,'🎆 Jahresrückblick mit Max',['jahr'],'Video','spv');
     if(tag=='2026-11-15')add(15,'🎉 PREMIERE: Wetterwissen mit Max',['wissen'],'Video','ww');if(wd>=1&&wd<=5)add(15,'💡 Wetterwissen mit Max',['wissen'],'Video','ww');if(wd!=0)add(19,'🎙️ Abendvideo mit Max + 🌙 Abend-Story',['abend','abendstory'],'Video + Story','vid');
@@ -4835,7 +4836,7 @@ function tpLoad(){const _j=u=>fetch(u+'?v='+Date.now(),{cache:'no-store'}).then(
    TH.push('<tr class="kopf"><td>Zeit</td><td>Beitrag</td><td>Art</td><td>Gepostet</td><td>Nächster Post</td></tr>');
    const thPlan=T=>{const we=T.wd==0||T.wd==6,L=[],a=(h,n,k,f,ziel)=>L.push({h,n,k,f,ziel});
      a(we?8:7,'🎬 Morgenvideo mit Max','wetter','Video','vid');a(we?8:7,'🌤️ Morgenbild (Morgen-Story)','story','Bild','vid');
-     if(T.dd=='01')a(17,'📆 Monatsrückblick mit Max','monat','Video','spv');
+     if(T.dd=='01')a(21,'📆 Monatsrückblick mit Max','monat','Video','spv');
      a(12,'🗺️ Mittagskarte','mittag','Bild','bild');
      if(T.mm=='12'&&T.dd=='30')a(18,'🎆 Jahresrückblick mit Max','jahr','Video','spv');
      if(T.wd>=1&&T.wd<=5)a(15,'💡 Wetterwissen mit Max','wissen','Video','ww');
@@ -5013,13 +5014,13 @@ function fbInit(){
         var zj = (jb > jy + '-12-30' || G.jahr === jy + '-12-30') ? jy + 1 : jy, jd = new Date(Date.UTC(zj, 11, 30));
         return ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'][jd.getUTCDay()] + ', 30.12.' + zj + ', 18:00 Uhr';
       }
-      if (k === 'monat') {   // am 1. um 17 Uhr – liegt meist weiter als 8 Tage voraus, daher direkt berechnen
+      if (k === 'monat') {   // am 1. um 21 Uhr – liegt meist weiter als 8 Tage voraus, daher direkt berechnen
         var hb = jetzt.toLocaleDateString('sv-SE', { timeZone: 'Europe/Berlin' }).split('-'), y = +hb[0], mo = +hb[1], tg = +hb[2];
         var std = +jetzt.toLocaleTimeString('de-DE', { hour: '2-digit', hourCycle: 'h23', timeZone: 'Europe/Berlin' }).slice(0, 2);
         var vm = new Date(Date.UTC(y, mo - 2, 1)).toISOString().slice(0, 7);
-        if (tg === 1 && G.monat !== vm) return std < 17 ? 'heute, 17:00 Uhr' : 'heute, sobald fertig';
+        if (tg === 1 && G.monat !== vm) return std < 21 ? 'heute, 21:00 Uhr' : 'heute, sobald fertig';
         var n = new Date(Date.UTC(y, mo, 1)), W = ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'];
-        return W[n.getUTCDay()] + ', 01.' + ('0' + (n.getUTCMonth() + 1)).slice(-2) + '.' + n.getUTCFullYear() + ', 17:00 Uhr';
+        return W[n.getUTCDay()] + ', 01.' + ('0' + (n.getUTCMonth() + 1)).slice(-2) + '.' + n.getUTCFullYear() + ', 21:00 Uhr';
       }
       function bt(d) { var o = {}; new Intl.DateTimeFormat('de-DE', { timeZone: 'Europe/Berlin', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', weekday: 'short', hourCycle: 'h23' }).formatToParts(d).forEach(function (x) { o[x.type] = x.value; }); return o; }
       for (var t = 0; t < 8 * 24 * 60; t += 15) {
@@ -5030,7 +5031,7 @@ function fbInit(){
         else if (k === 'abend') ok = m === 0 && h === 19 && wd !== 'So';
         else if (k === 'woche') ok = m === 0 && h === 20 && wd === 'So';
         else if (k === 'jahr') ok = m === 0 && h === 18 && o.day === '30' && o.month === '12';
-        else if (k === 'monat') ok = m === 0 && h === 17 && o.day === '01';
+        else if (k === 'monat') ok = m === 0 && h === 21 && o.day === '01';
         if (!ok) continue;
         var tag = o.year + '-' + o.month + '-' + o.day;
         if (G[k] === tag || (k === 'mittagstory' && G.mittagstory === tag)) continue;
@@ -6072,7 +6073,7 @@ body.rf #cc .ccMehr>summary{display:none}
    var fmt=function(d){return d.toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'})},WT=['So','Mo','Di','Mi','Do','Fr','Sa'],G={},TH0='2026-11-19T19:00';
    function plan(tag){var wd=new Date(tag+'T12:00:00').getDay(),we=wd==0||wd==6,dd=tag.slice(8,10),mm=tag.slice(5,7),L=[];function a(h,n,fk,tk,f,z){L.push({h:h,n:n,fk:fk,tk:tk,f:f,z:z})}
     a(we?8:7,'🎬 Morgenvideo mit Max + 📸 Morgen-Story',['video','story'],['wetter','story'],'Video + Story','vid');
-    if(dd=='01')a(17,'📆 Monatsrückblick mit Max',['monat'],['monat'],'Video','spv');
+    if(dd=='01')a(21,'📆 Monatsrückblick mit Max',['monat'],['monat'],'Video','spv');
     a(12,'🗺️ Mittagskarte + 📸 Mittags-Story',['mittag','mittagstory'],['mittag'],'Bild + Story','bild');
     if(mm=='12'&&dd=='30')a(18,'🎆 Jahresrückblick mit Max',['jahr'],['jahr'],'Video','spv');
     if(wd>=1&&wd<=5)a(15,'💡 Wetterwissen mit Max',['wissen'],['wissen'],'Video','ww');
