@@ -1,11 +1,14 @@
 {
- "version": "1.0.6",
- "code": 7,
+ "version": "1.0.7",
+ "code": 8,
  "datum": "2026-12-01",
  "apk": "https://sakomobil-beep.github.io/zentrale/app/wetterstation-verwalten.apk",
- "sha256": "59dd5734060d18c2e02fe44d39edc53d9c8f9ddee09de71071a9261499aa1af1",
- "kurz": "Leiste unten nicht mehr verdeckt",
+ "sha256": "b1f0dd9088a405d5d6e62bd66629311c967946d22ba3675458f910e2866ee740",
+ "kurz": "Nur noch eine Leiste unten",
  "neu": [
-  "Die Reiter unten werden nicht mehr von der Navigationsleiste des Handys verdeckt (auch oben nichts mehr unter der Statusleiste)"
+  "Nur noch eine Leiste unten: „🔔 Meldungen“ mit Zahl steckt jetzt in der WC-Leiste (statt „App“ – die findest du unter „Mehr“)",
+  "Version neben Datum und Uhrzeit auf der Startseite",
+  "Leisten in App-Farbe, nichts mehr verdeckt",
+  "DWD-Ampel erst nach 75 Min. gelb"
  ]
 }
