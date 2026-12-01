@@ -1,0 +1,11 @@
+{
+ "version": "1.0.4",
+ "code": 5,
+ "datum": "2026-12-01",
+ "apk": "https://sakomobil-beep.github.io/zentrale/app/wetterstation-verwalten.apk",
+ "sha256": "56dd9bf149f2e043b14a5a85fe5e574a1ca79bf2a61e2148409b0f2ff1040617",
+ "kurz": "Updates direkt in der App",
+ "neu": [
+  "Updates kommen ab jetzt direkt in der App: Benachrichtigung + „Jetzt aktualisieren“ im Reiter Meldungen"
+ ]
+}
