@@ -1,0 +1,11 @@
+{
+ "version": "1.0.0",
+ "code": 1,
+ "datum": "2026-12-01",
+ "apk": "https://sakomobil-beep.github.io/zentrale/app/kingmans-zentrale.apk",
+ "sha256": "e59c20b9e35c8e0887edb01090de8bfbab519b30c5792ba52c6624882d8ce7df",
+ "kurz": "Erste Version",
+ "neu": [
+  "Erste Version der App „Kingmans Zentrale“"
+ ]
+}
