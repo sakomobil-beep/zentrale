@@ -2839,6 +2839,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>Zentrale am Handy: nichts mehr über den Rand gezogen</b> (01.12.2026, 23:35 Uhr): Kingman schickte einen Screenshot aus der Zentrale-App – Wohnklima und Kommende Termine waren breiter als der Bildschirm (lange Termine wie „20:45 FC Bayern München – …“ zogen die Spalte auf). Nach Vorschau freigegeben („ja“): In der Handy-Ansicht sind alle Kästen auf Bildschirmbreite begrenzt, lange Termine brechen um, Diagramme/Bilder schrumpfen mit, die Kopfzeile oben ist deckend (vorher schimmerte der Inhalt durch). Gilt für Browser, Zentrale-App und Wetter Control; keine neue App-Version nötig. <span class="tg">neu 01.12.</span></li>
 <li><b>App „Kingmans Zentrale“: Version neben „Startseite“</b> (01.12.2026, 23:25 Uhr): Auf Kingmans Wunsch steht in der Zentrale-App oben neben „👑 Startseite“ (Handy) bzw. im Menü neben „🏠 Startseite“ die installierte App-Version, z. B. „· App 1.0.0“. Nur in der App, im Browser nicht. <span class="tg">neu 01.12.</span></li>
 <li><b>App „Kingmans Zentrale“: ohne Wetter Control und Lern-Apps</b> (01.12.2026, 23:20 Uhr): Auf Kingmans Wunsch sind in der Zentrale-App die Menüpunkte „🌦️ Wetter Control“ und „🎓 Lern-Apps ↗“ ausgeblendet (auch im „Mehr“-Fenster); in der unteren Leiste steht dort „🌙 Himmel“ statt „🌦️ Wetter“. Im Browser bleibt alles wie bisher. Ging ohne neue App-Version (Änderung nur in der Zentrale). <span class="tg">neu 01.12.</span></li>
 <li><b>Eigene App „Kingmans Zentrale“ 1.0.0</b> (01.12.2026, 23:15 Uhr): Auf Kingmans Wunsch die ganze Zentrale als Android-App (Paket de.wetterbadkoenig.zentrale, Kronen-Symbol, ohne Adresszeile, gleiche Signatur wie Odenwetter/Wetter Control). Abstand zur Samsung-Navigationsleiste, Zurück-Taste zur Startseite, Links nach außen im Browser, Updates direkt in der App (app/zentrale-app.json, Hinweis beim Öffnen + Benachrichtigung). Neue Seite „📲 App“ im Zentrale-Menü direkt unter „🔥 Gas“ mit Download, Anleitung, Funktionen, Unterschied zu Wetter Control und Versionen; in der App zeigt sie die installierte Version und „Jetzt nach Updates schauen“. Meldungen laufen weiter nur über Wetter Control. <span class="tg">neu 01.12.</span></li>
@@ -6772,6 +6773,16 @@ body.dark #hnSheet>div{background:#1e293b;color:#e2e8f0}
 #hnSheet .hnG button span{font-size:20px}
 #hnSheet .hnGriff{width:44px;height:5px;border-radius:9px;background:rgba(127,127,127,.4);margin:0 auto 6px}
 body.hn .card{border-radius:16px!important}
+/* 01.12.2026 (Kingman, Screenshot Zentrale-App): Kästen wurden über den Bildschirmrand hinaus gezogen (lange Termine/Texte) – alles auf Handybreite begrenzen */
+body.hn main{overflow-x:hidden}
+body.hn .midrow{grid-template-columns:minmax(0,1fr)!important}
+body.hn .midrow>*,body.hn main .card,body.hn .ui,body.hn .uw,body.hn .wkb{min-width:0;max-width:100%}
+body.hn .ui .pill{white-space:normal;overflow-wrap:anywhere;max-width:100%}
+body.hn .ud{min-width:78px!important;flex:0 0 auto}
+body.hn .wkb b{font-size:22px}
+body.hn .wkb small,body.hn .wktip,body.hn .uh{overflow-wrap:anywhere}
+body.hn #wkChart svg,body.hn main img,body.hn main canvas{max-width:100%;height:auto}
+#hnTop{background:#0f172a!important}   /* Kopfzeile deckend – vorher schimmerte der Inhalt durch */
 body.hn .tiles{grid-template-columns:1fr 1fr!important}
 body.hn input,body.hn select,body.hn textarea{font-size:16px!important}
 body.hn button.b,body.hn button.g,body.hn a.g{min-height:42px}
