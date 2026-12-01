@@ -2432,10 +2432,10 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <details class="card" id="glkInfo"><summary><h3 style="display:inline;margin:0">🧊 Glätte-Karte – wann, warum, wie</h3> <small style="opacity:.65">– zum Aufklappen tippen</small> <span class="tg">neu 30.11.</span></summary>
 <table class="ue" style="margin-top:8px"><tbody>
 <tr><td><b>Was</b></td><td>Karte des Odenwaldkreises mit allen 12 Gemeinden: 🟢 keine Glätte · 🟡 Reif/Bodenfrost möglich · 🔴 Glätte (überfrierende Nässe, Schnee, Glatteis). Zahl = erwarteter Tiefstwert der Nacht. Dazu die Hitliste des Tages (wärmster, kältester, nassester, windigster Ort).</td></tr>
-<tr><td><b>Wann gepostet</b></td><td><b>Nur von Hand</b> (seit 01.12.2026, 21:30 Uhr): Wenn du findest, dass es sich lohnt, unter Max › „🧊 Glätte-Karte“ auf „Jetzt neu berechnen und posten“ tippen – die Karte wird frisch berechnet und auf Facebook, Instagram und Threads gepostet (höchstens 1× am Tag). Es gibt keinen Autopost mehr. <span class="tg">neu 01.12.</span></td></tr>
-<tr><td><b>Berechnung</b></td><td>Stündlich von 7 bis 22 Uhr im Ablauf „DWD-Warnung (schnell)“ (Cloudflare-Wecker, Minute 7) – für den Website-Reiter und als Vorschau unter „🧊 Glätte-Karte“. GitHubs eigener Zeitplan sprang nicht zuverlässig an.</td></tr>
+<tr><td><b>Wann gepostet</b></td><td><b>Nur von Hand</b> (seit 01.12.2026, 21:30 Uhr): unter Max › „🧊 Glätte-Karte“ „🖼️ Als Bildbeitrag posten“ (Facebook, Instagram, Threads mit Text) oder „📱 Als Story posten“ (Facebook- und Instagram-Story, hochkant) – die Karte wird vorher frisch berechnet; jede Art höchstens 1× am Tag. Es gibt keinen Autopost mehr. <span class="tg">neu 01.12.</span></td></tr>
+<tr><td><b>Berechnung</b></td><td>Rund um die Uhr stündlich im Ablauf „DWD-Warnung (schnell)“ (Cloudflare-Wecker, Minute 7) – für den Website-Reiter und als Vorschau unter „🧊 Glätte-Karte“. GitHubs eigener Zeitplan sprang nicht zuverlässig an.</td></tr>
 <tr><td><b>Wie berechnet</b></td><td>Je Gemeinde aus 4 Wettermodellen (ICON-D2, AROME, ECMWF, ICON-EU), Zeitraum 18 bis 10 Uhr, mit derselben Glätte-Regel wie Max (gemeinsame Einstufung): Stufe ab 30 % der Modelle, Glatteis schon ab 20 %. Die Karte ist feiner als Max' Kreis-Aussage – einzelne Gemeinden können gelb sein, obwohl Max für den Kreis keine Glätte nennt.</td></tr>
-<tr><td><b>Wo zu sehen</b></td><td>Website: Reiter „Glätte-Karte“ (vor Solarwetter), stündlich von 7 bis 22 Uhr (Minute 7) neu berechnet. Im Tagesplan erscheint sie nur, wenn du sie gepostet hast.</td></tr>
+<tr><td><b>Wo zu sehen</b></td><td>Website: Reiter „Glätte-Karte“ (vor Solarwetter), rund um die Uhr stündlich (Minute 7) neu berechnet. Im Tagesplan erscheint sie nur, wenn du sie gepostet hast.</td></tr>
 <tr><td><b>Unterschied zur DWD-Warnung</b></td><td>Gleich: wird nur gepostet, wenn es etwas zu melden gibt. Anders: DWD-Warnungen sind <b>amtlich</b> und kommen <b>sofort, rund um die Uhr</b>, sobald der DWD warnt (Stufe 2 Warn-Story, Stufe 3/4 Unwetter-Special mit Max). Die Glätte-Karte ist <b>unsere eigene Vorhersage</b>, kommt <b>nur einmal am Abend</b>, ohne Video und ohne App-Push. Beides kann am selben Tag kommen (z. B. DWD-Frostwarnung + gelbe Gemeinden).</td></tr>
 <tr><td><b>Technik</b></td><td>Ablauf „Glätte-Karte + Hitliste“ (glaette-karte.yml) → glaette_karte.py → data/glaette-karte.json, data/hitliste.json, fb/glaette.jpg; posten: fb_senden.py glaette; Merker „glaette“ in fb/gepostet.json.</td></tr>
 </tbody></table></details>
@@ -2451,7 +2451,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
       <tr><td>19:00 <small>Mo–Sa</small></td><td>Abendvideo aus dem Studio + Abend-Story bauen und posten</td><td>Abend Weckruf · 19:02</td></tr>
       <tr><td>20:00 <small>So</small></td><td>Wochenausblick mit Max aus dem Studio + Abend-Story (Wetter für Montag)</td><td>Sonntag Wochenausblick Weckruf · 20:02</td></tr>
       <tr><td>sofort <small>rund um die Uhr</small></td><td><b>DWD-Warnungen (seit 18.11.2026 eigener Ablauf „DWD-Warnung (schnell)“):</b> Der Cloudflare-Worker „dwd-wecker“ prüft den DWD <b>jede Minute</b> und weckt den Ablauf sofort bei einer neuen Warnung (Ziel: 2–4 Min. bis Facebook/Instagram), solange eine Warnung gilt zusätzlich alle 10 Min.; außerdem <b>jede Stunde zur Minute 7</b> ein kurzer Lebenszeichen-Lauf, damit „zuletzt geprüft“ nie älter als 1 Std. ist <span class="tg">neu 30.11.</span>. Stufe 2: orange Warn-Story + Beitrag (FB + IG). Stufe 3/4: <b>zuerst die Unwetter-Story</b>, danach das Unwetter-Special mit Max. Erledigt erst, wenn wirklich gepostet – bis dahin neuer Versuch, solange die Warnung gilt (bis 30 Min. vor Ende). Reserve ohne Cloudflare: GitHub alle 15 Min (:07/:22/:37/:52). Eigene Warteschlange „dwd-warnung“, nur dieser Ablauf postet Warnungen; dazu der DWD-Warn-Push aufs Handy.</td><td>– (Cloudflare-Worker, jede Minute)</td></tr>
-      <tr><td>7–22 Uhr stündlich <small>(Minute 7)</small></td><td>🧊 Glätte-Karte der 12 Gemeinden berechnen (Website + Vorschau) im Ablauf „DWD-Warnung (schnell)“ – <b>gepostet wird nur von Hand</b> (Max › 🧊 Glätte-Karte) <span class="tg">neu 01.12.</span></td><td>Cloudflare-Wecker</td></tr>
+      <tr><td>stündlich rund um die Uhr <small>(Minute 7)</small></td><td>🧊 Glätte-Karte der 12 Gemeinden berechnen (Website + Vorschau) im Ablauf „DWD-Warnung (schnell)“ – <b>gepostet wird nur von Hand</b> (Max › 🧊 Glätte-Karte) <span class="tg">neu 01.12.</span></td><td>Cloudflare-Wecker</td></tr>
       <tr><td>1. des Monats 21:00</td><td>Monatsrückblick mit Max aus dem Studio (gebaut ab 15:30, Reserve 16:15 und 18:30; gepostet ab 21 Uhr) <span class="tg">neu 01.12.</span></td><td>stündlicher Lauf „DWD-Warnung (schnell)“ · 21:07 am 1.</td></tr>
       <tr><td>30.12. 18:00</td><td>Jahresrückblick-Video (gebaut 17:15)</td><td>läuft mit dem Abend Weckruf</td></tr>
             <tr><td>nach jedem Video-Post</td><td>Video bzw. Bild/Story + Beitragstext in Google Drive ablegen („Wetterstation – Videos“ bzw. „Wetterstation – Bilder“ / Art / Datum Uhrzeit)</td><td>–</td></tr>
@@ -2740,7 +2740,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <tr><td>Mo–Fr 15 Uhr</td><td>Wetterwissen mit Max</td><td>automatisch</td></tr>
 <tr><td>Mo–Sa 19 Uhr</td><td>Abendvideo aus dem Studio + Abend-Story</td><td>automatisch</td></tr>
 <tr><td>So 20 Uhr</td><td>Wochenausblick + Abend-Story (Wetter für Montag)</td><td>automatisch</td></tr>
-<tr><td>von Hand, bei Bedarf</td><td>🧊 Glätte-Karte der 12 Gemeinden für die Nacht – Knopf unter Max › „🧊 Glätte-Karte“ <span class="tg">neu 01.12.</span></td><td>✋ von Hand</td></tr>
+<tr><td>von Hand, bei Bedarf</td><td>🧊 Glätte-Karte der 12 Gemeinden für die Nacht – als Bildbeitrag oder Story, Knöpfe unter Max › „🧊 Glätte-Karte“ <span class="tg">neu 01.12.</span></td><td>✋ von Hand</td></tr>
 <tr><td>1. des Monats 21 Uhr</td><td>Monatsrückblick mit Max (erstmals 01.12.2026; seit 01.12.2026 um 21 statt 17 Uhr)</td><td>automatisch</td></tr>
 <tr><td>30.12. 18 Uhr</td><td>Jahresrückblick mit Max</td><td>automatisch</td></tr>
 <tr><td>sofort, rund um die Uhr</td><td>DWD-Warnung Stufe 2: orange Warn-Story + Beitrag · Stufe 3/4: zuerst Unwetter-Story, dann Unwetter-Special mit Max · Stufe 1: nichts</td><td>automatisch</td></tr>
@@ -2807,7 +2807,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <div class="card">
 <h3>⚙️ Hintergrund-Abläufe (GitHub)</h3>
 <table><tr><th>Ablauf</th><th>Aufgabe</th></tr>
-<tr><td>Glätte-Karte + Hitliste</td><td>im Ablauf „DWD-Warnung (schnell)“: stündlich 7–22 Uhr (Minute 7) Glätte je Gemeinde für die Nacht + Hitliste des Tages (Website). Gepostet wird nur von Hand (Knopf startet glaette-karte.yml: frisch rechnen + posten) <span class="tg">neu 01.12.</span></td></tr>
+<tr><td>Glätte-Karte + Hitliste</td><td>im Ablauf „DWD-Warnung (schnell)“: stündlich rund um die Uhr (Minute 7) Glätte je Gemeinde für die Nacht + Hitliste des Tages (Website). Gepostet wird nur von Hand (Knopf startet glaette-karte.yml: frisch rechnen + posten) <span class="tg">neu 01.12.</span></td></tr>
 <tr><td>Facebook-Vorhersage + Video</td><td>Beiträge und Videos bauen und posten (Weckrufe von cron-job.org); alle 15 Min. Sondermeldungen und Regen-Push</td></tr>
 <tr><td>DWD-Warnung (schnell)</td><td>einzige Stelle, die Warnungen postet; geweckt vom Cloudflare-Worker „dwd-wecker“, Reserve alle 15 Min.; dazu der DWD-Push <span class="tg">neu 18.11.</span>; seit 30.11.2026 zusätzlich stündlich (Minute 7) geweckt <span class="tg">neu 30.11.</span></td></tr>
 <tr><td>Wetterwissen</td><td>Folge Mo–Fr um 14:30 Uhr bauen (Weckruf 14:02)</td></tr>
@@ -2831,6 +2831,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>Glätte-Karte: rund um die Uhr + Bildbeitrag oder Story</b> (01.12.2026, 21:40 Uhr): Auf Kingmans Wunsch wird die Karte jetzt rund um die Uhr stündlich berechnet (vorher 7–22 Uhr). Unter Max › „🧊 Glätte-Karte“ gibt es zwei Knöpfe: „🖼️ Als Bildbeitrag posten“ (Facebook, Instagram, Threads mit Text) und „📱 Als Story posten“ (Facebook- und Instagram-Story im Hochformat 1080×1920, neues Bild fb/glaette-story.jpg). Beide rechnen vorher frisch; jede Art höchstens 1× am Tag; Push-Nachricht danach. Vorschau beider Bilder auf der Seite. Tagesplan zeigt eine gepostete Story als eigene Zeile. <span class="tg">neu 01.12.</span></li>
 <li><b>Glätte-Karte nur noch von Hand posten</b> (01.12.2026, 21:35 Uhr): Kingman: „Wir lassen das mit dem Posten – wenn was kommt, mache ich das über das WC selbst.“ Kein Autopost mehr. Neuer Reiter Max › „🧊 Glätte-Karte“ mit aktuellem Stand (Nacht, Anzahl grün/gelb/rot, Berechnungszeit, heute gepostet?), Bild, Beitragstext und Knopf „🧊 Jetzt neu berechnen und posten“ (startet glaette-karte.yml: frisch berechnen, dann Facebook, Instagram, Threads + Push; höchstens 1× am Tag, nur wenn die Karte höchstens 30 Min. alt ist). Berechnung bleibt stündlich 7–22 Uhr im DWD-Lauf. Tagesplan zeigt die Karte nur noch, wenn sie gepostet wurde. Die Sperre fb/halt.json von heute ist entfernt. <span class="tg">neu 01.12.</span></li>
 <li><b>Glätte-Karte am zuverlässigen Wecker</b> (01.12.2026, 21:25 Uhr): GitHubs eigener Zeitplan für „Glätte-Karte + Hitliste“ startete fast nie (seit Einführung nur 1× von selbst). Auf Kingmans Wahl (Variante A) läuft die Karte jetzt als letzter Schritt im Ablauf „DWD-Warnung (schnell)“, den der Cloudflare-Wecker jede Stunde zur Minute 7 startet: stündlich 7–22 Uhr neue Daten für die Website, Post ab 21 Uhr (≈ 21:07, Ersatz 22:07) nur bei Gelb/Rot, 1× am Tag. Der eigene Ablauf glaette-karte.yml bleibt nur zum Starten von Hand. Heute (01.12.) bleibt der Post angehalten (fb/halt.json bis 0 Uhr) – Start morgen. Probelauf 21:23 Uhr: Daten geholt, Karte berechnet, Post korrekt angehalten. Tagesplan, Abläufe &amp; Weckrufe, Facebook-Übersicht, Hintergrund-Abläufe und Info-Karte auf 21:07 Uhr umgestellt. <span class="tg">neu 01.12.</span></li>
 <li><b>Monatsrückblick: Datumsangaben richtig ausgesprochen</b> (01.12.2026, 20:36 Uhr): Kingman fand die Datumsangaben komisch. Max sagt jetzt „am siebzehnten November“ / „der siebzehnte November“ (ausgeschrieben und gebeugt statt „17. November“) und bei Rekorden „minus 8,2 Grad“ statt „-8,2 Grad“. Video neu gebaut; gepostet ab 21 Uhr über den festen Ablauf. Glätte-Karte heute auf Kingmans Wunsch gestoppt (Ablauf bei GitHub abgeschaltet, Start morgen) – dabei aufgefallen: der Ablauf lief seit 11:06 Uhr nicht mehr (neuer Zeitplan von GitHub nicht übernommen). <span class="tg">neu 01.12.</span></li>
@@ -3323,15 +3324,15 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <!-- Glätte-Karte von Hand posten (01.12.2026): kein Autopost mehr, Kingman entscheidet -->
 <main id="glk" hidden>
 <h1 style="margin-top:0">🧊 Glätte-Karte</h1>
-<p style="color:var(--mut);margin-top:-6px">Wird stündlich von 7 bis 22 Uhr neu berechnet (Website-Reiter „Glätte-Karte“). Gepostet wird <b>nur, wenn du es hier anstößt</b>.</p>
+<p style="color:var(--mut);margin-top:-6px">Wird rund um die Uhr stündlich neu berechnet (Website-Reiter „Glätte-Karte“). Gepostet wird <b>nur, wenn du es hier anstößt</b> – als Bildbeitrag oder als Story.</p>
 <div class="card"><h3 style="margin-top:0">📍 Aktueller Stand</h3><div id="glkSt">wird geladen …</div>
   <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;align-items:flex-start">
-    <img id="glkBild" alt="Glätte-Karte" style="width:300px;max-width:100%;border-radius:12px;background:#0f172a">
+    <img id="glkBild" alt="Glätte-Karte Bildbeitrag" title="Bildbeitrag" style="width:260px;max-width:100%;border-radius:12px;background:#0f172a"><img id="glkStoryBild" alt="Glätte-Karte Story" title="Story" style="width:150px;max-width:45%;border-radius:12px;background:#0f172a">
     <div style="flex:1;min-width:240px"><label style="font-size:13px;color:var(--mut)">So würde der Beitrag lauten (wird beim Posten frisch berechnet):</label>
       <textarea id="glkText" rows="14" readonly style="width:100%;box-sizing:border-box;margin-top:4px"></textarea></div></div></div>
 <div class="card"><h3 style="margin-top:0">📤 Posten</h3>
-  <button class="b" id="glkPost">🧊 Jetzt neu berechnen und posten</button>
-  <p id="glkPostSt" style="color:var(--mut);font-size:14px;margin:8px 0 0">Rechnet die Karte mit den neuesten Daten, postet sie auf Facebook, Instagram und Threads (ca. 3–5 Min.) und schickt dir eine Push-Nachricht. Höchstens einmal am Tag.</p></div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="b" id="glkPost">🖼️ Als Bildbeitrag posten</button><button class="b" id="glkStory" style="background:#7c3aed">📱 Als Story posten</button></div>
+  <p id="glkPostSt" style="color:var(--mut);font-size:14px;margin:8px 0 0">Beide Knöpfe rechnen die Karte zuerst mit den neuesten Daten. <b>Bildbeitrag</b>: Facebook, Instagram und Threads mit Text. <b>Story</b>: Facebook- und Instagram-Story (hochkant, ohne Text). Dauert ca. 3–5 Min., danach kommt eine Push-Nachricht. Jede Art höchstens einmal am Tag.</p></div>
 </main>
 <!-- Zweite App „Wetterstation verwalten“ (01.12.2026) – nur für Kingman, Control Center als eigene App -->
 <main id="appv" hidden>
@@ -6141,6 +6142,7 @@ body.rf #cc .ccMehr>summary{display:none}
        var ds=fb?'✓ gepostet'+(zt?' um '+zt+' Uhr':'')+' · '+x.f:vb?'noch nicht gepostet · '+x.f:'geplant · 🤖 Autopost · '+x.f;
        if(aus)ds='nicht gepostet (technisches Problem) – wird nicht nachgeholt';
        R.push({h:x.h*60,html:zeile(x.h+':00',x.n,ds,aus?'':chips(fb,thS?th:(vb?false:th),vb,thS,x.z),vb?'vb':'',x.z)})});
+       if(G.glaettestory===tag||G.fb_glaettestory===tag){var hs=(G.glaettestory_zeit||G.fb_glaettestory_zeit||'').slice(11,16);R.push({h:+hs.slice(0,2)*60+ +hs.slice(3),html:zeile(hs,'📱 Glätte-Karte als Story','✓ von Hand gepostet um '+hs+' Uhr · Story',chips(true,null,true,false),'vb','glk')})}
        if(G.glaette===tag){var hg=(G.glaette_zeit||'').slice(11,16);R.push({h:+hg.slice(0,2)*60+ +hg.slice(3),html:zeile(hg,'🧊 Glätte-Karte der Gemeinden','✓ von Hand gepostet um '+hg+' Uhr · Bild',chips(true,thZ('glaette').slice(0,10)===tag,true,true),'vb','glk')})}   /* 01.12.2026: nur von Hand */
      if(o==0){
        if(G.warn2_zeit&&G.warn2_zeit.slice(0,10)===tag){var hz=G.warn2_zeit.slice(11,16),tw=thZ('warn2-story').slice(0,10)===tag||thZ('warn2-post').slice(0,10)===tag,ts=G.warn2_zeit.slice(0,16)>=TH0;R.push({h:+hz.slice(0,2)*60+ +hz.slice(3),html:zeile(hz,'🟠 Warn-Story (Stufe 2): '+(G.warn2_titel||''),'✓ gepostet um '+hz+' Uhr · sofort',chips(true,tw,true,ts),'vb wn','uws')})}
@@ -6893,7 +6895,7 @@ async function spielLaden(){
 }
 </script>
 <script>
-/* Glätte-Karte von Hand posten (01.12.2026) */
+/* Glätte-Karte von Hand posten (01.12.2026) – Bildbeitrag oder Story */
 window.glkLaden=function(){var W='https://wetter-badkoenig.de/',v='?v='+Date.now(),$$=function(i){return document.getElementById(i)};
  Promise.all([fetch(W+'data/glaette-karte.json'+v,{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){return null}),
    fetch(W+'fb/glaette.json'+v,{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){return null}),
@@ -6901,18 +6903,19 @@ window.glkLaden=function(){var W='https://wetter-badkoenig.de/',v='?v='+Date.now
   var K=r[0],P=r[1],G=r[2]||{},heute=new Date().toLocaleDateString('sv-SE');
   if(!K){$$('glkSt').textContent='Keine Daten gefunden.';return}
   var n={gruen:0,gelb:0,rot:0};Object.keys(K.gemeinden).forEach(function(k){n[K.gemeinden[k].farbe]++});
-  var st=K.stand.slice(8,10)+'.'+K.stand.slice(5,7)+'. '+K.stand.slice(11,16)+' Uhr';
+  var st=K.stand.slice(8,10)+'.'+K.stand.slice(5,7)+'. '+K.stand.slice(11,16)+' Uhr',bp=G.glaette===heute,sp=G.glaettestory===heute||G.fb_glaettestory===heute;
   $$('glkSt').innerHTML='<b style="font-size:17px">'+K.nacht.titel+'</b><div style="margin-top:6px">'+(n.rot?'🔴 '+n.rot+' × Glätte · ':'')+(n.gelb?'🟡 '+n.gelb+' × Reif möglich · ':'')+'🟢 '+n.gruen+' × frei</div><div style="color:var(--mut);font-size:13px;margin-top:4px">Berechnet '+st
-   +(G.glaette===heute?' · <b style="color:#16a34a">heute schon gepostet um '+(G.glaette_zeit||'').slice(11,16)+' Uhr</b>':' · heute noch nicht gepostet')+'</div>';
-  $$('glkBild').src=W+'fb/glaette.jpg'+v;$$('glkText').value=P&&P.text?P.text:'';
-  var B=$$('glkPost');B.disabled=G.glaette===heute;if(G.glaette===heute)$$('glkPostSt').textContent='✅ Heute schon gepostet – morgen wieder möglich.';
+   +' · Bildbeitrag: '+(bp?'<b style="color:#16a34a">✓ heute um '+(G.glaette_zeit||'').slice(11,16)+' Uhr</b>':'heute noch nicht')+' · Story: '+(sp?'<b style="color:#16a34a">✓ heute um '+((G.glaettestory_zeit||G.fb_glaettestory_zeit||'').slice(11,16))+' Uhr</b>':'heute noch nicht')+'</div>';
+  $$('glkBild').src=W+'fb/glaette.jpg'+v;$$('glkStoryBild').src=W+'fb/glaette-story.jpg'+v;$$('glkText').value=P&&P.text?P.text:'';
+  $$('glkPost').disabled=bp;$$('glkStory').disabled=G.glaettestory===heute&&G.fb_glaettestory===heute;
  });
- var B=$$('glkPost');if(B._an)return;B._an=1;
- B.onclick=async function(){var tok=window.kzFbTok&&window.kzFbTok(),S=$$('glkPostSt');if(!tok){S.textContent='🔑 Noch kein GitHub-Schlüssel hinterlegt.';return}
-  if(!confirm('Glätte-Karte jetzt neu berechnen und auf Facebook, Instagram und Threads posten?'))return;B.disabled=true;S.textContent='⏳ Wird gestartet …';
-  try{var r=await fetch('https://api.github.com/repos/sakomobil-beep/wetterstation/actions/workflows/glaette-karte.yml/dispatches',{method:'POST',headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json'},body:JSON.stringify({ref:'main'})});
-   S.textContent=r.status==204?'⏳ Gestartet – die Karte wird frisch berechnet und in ca. 3–5 Min. gepostet. Du bekommst eine Push-Nachricht.':'❌ Start nicht möglich ('+r.status+')';if(r.status!=204)B.disabled=false;setTimeout(window.glkLaden,300000)}
-  catch(e){S.textContent='❌ GitHub nicht erreichbar.';B.disabled=false}};
+ if($$('glkPost')._an)return;$$('glkPost')._an=1;
+ function los(art){return async function(){var tok=window.kzFbTok&&window.kzFbTok(),S=$$('glkPostSt'),B=$$(art=='story'?'glkStory':'glkPost');if(!tok){S.textContent='🔑 Noch kein GitHub-Schlüssel hinterlegt.';return}
+  if(!confirm(art=='story'?'Glätte-Karte jetzt neu berechnen und als Story auf Facebook und Instagram posten?':'Glätte-Karte jetzt neu berechnen und als Bildbeitrag auf Facebook, Instagram und Threads posten?'))return;B.disabled=true;S.textContent='⏳ Wird gestartet …';
+  try{var r=await fetch('https://api.github.com/repos/sakomobil-beep/wetterstation/actions/workflows/glaette-karte.yml/dispatches',{method:'POST',headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json'},body:JSON.stringify({ref:'main',inputs:{art:art}})});
+   S.textContent=r.status==204?'⏳ Gestartet ('+(art=='story'?'Story':'Bildbeitrag')+') – die Karte wird frisch berechnet und in ca. 3–5 Min. gepostet. Du bekommst eine Push-Nachricht.':'❌ Start nicht möglich ('+r.status+')';if(r.status!=204)B.disabled=false;setTimeout(window.glkLaden,300000)}
+  catch(e){S.textContent='❌ GitHub nicht erreichbar.';B.disabled=false}}}
+ $$('glkPost').onclick=los('post');$$('glkStory').onclick=los('story');
 };
 </script>
 </body>
