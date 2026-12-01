@@ -1,11 +1,12 @@
 {
- "version": "1.0.0",
- "code": 1,
+ "version": "1.0.1",
+ "code": 2,
  "datum": "2026-12-01",
  "apk": "https://sakomobil-beep.github.io/zentrale/app/kingmans-zentrale.apk",
- "sha256": "e59c20b9e35c8e0887edb01090de8bfbab519b30c5792ba52c6624882d8ce7df",
- "kurz": "Erste Version",
+ "sha256": "4d51e68828c82300a5bc631b33c25b5be4e4c64472cd57f752c6c32bd2bc231b",
+ "kurz": "Neuladen ohne Neustart",
  "neu": [
-  "Erste Version der App „Kingmans Zentrale“"
+  "Zum Neuladen oben auf der Seite nach unten ziehen",
+  "Neue Versionen der Zentrale werden automatisch geladen, wenn du in die App zurückkommst (nicht während du tippst) – kein Neustart mehr nötig"
  ]
 }

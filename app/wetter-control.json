@@ -1,14 +1,12 @@
 {
- "version": "1.0.7",
- "code": 8,
+ "version": "1.0.8",
+ "code": 9,
  "datum": "2026-12-01",
  "apk": "https://sakomobil-beep.github.io/zentrale/app/wetterstation-verwalten.apk",
- "sha256": "b1f0dd9088a405d5d6e62bd66629311c967946d22ba3675458f910e2866ee740",
- "kurz": "Nur noch eine Leiste unten",
+ "sha256": "f62ea7e3d61a750722cad0d7b069eef1d84d0b1c2cf9d37f102e51023d83a15d",
+ "kurz": "Neuladen ohne Neustart",
  "neu": [
-  "Nur noch eine Leiste unten: „🔔 Meldungen“ mit Zahl steckt jetzt in der WC-Leiste (statt „App“ – die findest du unter „Mehr“)",
-  "Version neben Datum und Uhrzeit auf der Startseite",
-  "Leisten in App-Farbe, nichts mehr verdeckt",
-  "DWD-Ampel erst nach 75 Min. gelb"
+  "Zum Neuladen oben auf der Seite nach unten ziehen",
+  "Neue Versionen der Zentrale werden automatisch geladen, wenn du in die App zurückkommst (nicht während du tippst) – kein Neustart mehr nötig"
  ]
 }
