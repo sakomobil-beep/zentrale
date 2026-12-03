@@ -2365,7 +2365,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>03.12.2026, 20:24 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>03.12.2026, 21:57 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2839,6 +2839,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>Testvorschau: Seite „📲 WhatsApp teilen“</b> (03.12.2026, 21:57 Uhr): Kingman hat den WhatsApp-Kanal „Private Wetterstation Bad König“ angelegt (https://whatsapp.com/channel/0029Vb9Vuog3rZZelcSkYN0o, Kanalbild „Logo hellblau“). Wunsch: „Noch nichts einbauen, nur eine Testvorschau-Seite; in Wetter Control hätte ich gerne eine Extra-Seite, wo mir die Inhalte zum Teilen angezeigt werden und ich sie darüber teilen kann.“ Testseite nur über den Link <a href="https://sakomobil-beep.github.io/zentrale/?seite=wat">?seite=wat</a> (nicht im Menü): alle Inhalte von heute (Morgenvideo, Mittagskarte, Wetterwissen, Abendvideo, Morgen-/Mittags-/Abend-Story, Glätte-Karte; DWD-Warnung der letzten 36 Std., Wochenausblick der letzten 30 Std.) mit Vorschau, fertigem Text und Knöpfen „📲 Teilen“ (Teilen-Menü des Handys mit Datei + Text → WhatsApp → Kanal), „📋 Text kopieren“, „💾 Datei laden“; oben „Kanal öffnen“ und „Kanal-Link kopieren“. Teilen geht im Handy-Browser (Chrome); in der App Wetter Control braucht es dafür später ein App-Update. Sonst nichts geändert (kein Website-Knopf, keine Push). <span class="tg">test 03.12.</span></li>
 <li><b>E-Mail-Signatur für info@wetter-badkoenig.de</b> (03.12.2026, 20:24 Uhr): Kingman nutzt für die neue Adresse Thunderbird (Strato-Postfach, IMAP). HTML-Signatur Version 1 gewählt (von 3 Entwürfen: Logo / Max / beides): Gruß + Name, goldener Strich, Logo aus dem Seitenkopf, „Live-Wetter &amp; Vorhersage mit Max“, Website, Mailadresse, Facebook/Instagram/Threads. Logo-Bild liegt auf wetter-badkoenig.de/mail/signatur-logo.png (wird von der Signatur geladen – nicht löschen). <span class="tg">neu 03.12.</span></li>
 <li><b>Kontakt-Adresse: info@wetter-badkoenig.de</b> (03.12.2026, 20:08 Uhr): Kingman: „Ändere bitte überall, wo meine sako_mi@gmx.de-Adresse hinterlegt ist, die E-Mail auf info@wetter-badkoenig.de.“ Gesucht in wetter-badkoenig.de (alle Seiten, Odenwetter-App, Abläufe), Zentrale, UAP-Observatorium und den App-Quellen: einzige Fundstelle war das Impressum – dort jetzt info@wetter-badkoenig.de (anklickbar). <span class="tg">neu 03.12.</span></li>
 <li><b>Lützelbach in der Vorhersage Odenwaldkreis</b> (03.12.2026, 18:26 Uhr): Kingman: „Bei der Vorhersage Odenwald fehlt Lützelbach, aber bei Odenwald aktuell haben wir es drin.“ Lützelbach ist jetzt der 9. Ort der Kreis-Vorhersage (Schild auf der Reliefkarte rechts unter dem Punkt, Zeile in der Tabelle, Modellmischung wie bei den anderen Orten) und wird im Lern-Ablauf mit der Station ILTZEL13 verglichen – die gelernte Korrektur greift nach einigen Tagen. Max, Stories und Mittagskarte unverändert. <span class="tg">neu 03.12.</span></li>
@@ -4920,7 +4921,7 @@ var kzApp=(function(){try{if(new URLSearchParams(location.search).get('app')==='
 if(kzApp){document.documentElement.classList.add('kzApp');var kzAppSt=document.createElement('style');kzAppSt.textContent='html.kzApp nav .nZ,html.kzApp #wBack,html.kzApp .hnG button[data-p="home"]{display:none!important}';document.head.appendChild(kzAppSt)}
 function show(p){if(kzApp&&['home','hb','cal','sky','garden','car','gas','zapp','spiel','notes0'].indexOf(p)>=0)p='cc';if(p=='son')p='uws';var fbv=(p=='vid'||p=='sto'||p=='bild'||p=='son'||p=='spv'||p=='thv'||p=='uws')?p:null;document.body.classList.toggle('fbUws',fbv=='uws');document.body.classList.toggle('fbSpv',fbv=='spv');document.body.classList.toggle('fbThv',fbv=='thv');document.body.classList.toggle('fbSon',fbv=='son');document.body.classList.toggle('fbVid',fbv=='vid');document.body.classList.toggle('fbSto',fbv=='sto');document.body.classList.toggle('fbBild',fbv=='bild');if(fbv=='son'||fbv=='uws')setTimeout(musterLoad,300);if(fbv){var h=$('fbH1');if(h)h.textContent={'vid':'🎬 Videos','sto':'📸 Stories','bild':'🖼️ Bildposts','son':'⚡ Sondermeldungen','spv':'🎆 Special-Videos','thv':'🎓 Themenvideos','uws':'⚠️ Warnungen & Sondermeldungen'}[fbv];var _p=p;p='tp';show._fb=_p}else show._fb=null;if(p=='web'){setTimeout(loadWeb,0)}if(p=='tp'){setTimeout(fbOpen,0);setTimeout(()=>{if(!window._tmI){window._tmI=1;tmInit()}else tmLoad()},0)}if(p=='sich'){setTimeout(()=>{if(!window._archI){window._archI=1;archInit()}else archLoad()},0)}if(p=='tk'){if(!window._tkI){window._tkI=1;tkInit()}else tkLoad()}document.querySelectorAll('main').forEach(m=>m.hidden=m.id!=p);if(p=='cc')ccLoad();if(p=='fehler')feLoad();if(p=='ww')wwLoad();if(p=='app')apLoad();if(p=='spiel'&&window.spielLaden)spielLaden();if(p=='glk'&&window.glkLaden)glkLaden();if(p=='vs'){vsLoad();vs2Load();vs3Load()}if(p=='th'&&window.thLaden)thLaden();const CCS=['web','tp','tk','wf','mx','lk','notes','ideen','fehler','sich','ww','th','vs','app'];if(show._fb)p=show._fb;document.body.classList.toggle('wMode',p=='cc'||CCS.includes(p)||p=='vid'||p=='sto'||p=='bild'||p=='son'||p=='spv'||p=='thv'||p=='uws');document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.p==p));try{sessionStorage.setItem('kz-page',p)}catch(e){}scrollTo(0,0)}
 /* Zuletzt geöffnete Seite nach dem Neuladen wieder öffnen (sessionStorage kz-page; gilt, solange App/Tab offen ist) */
-function kzSeiteZurueck(){try{const q=new URLSearchParams(location.search).get('seite');if(['cc','glk','thv','sto','uws'].indexOf(q)>=0){history.replaceState(null,'',location.pathname+(kzApp?'?app=1':''));show(q);return}   /* 01.12.2026: auch direkt zu Glätte-Karte / Selbst-Posten (Link aus der Push-Nachricht) */   /* App-Verknüpfung „Wetterstation verwalten“ (19.11.2026) */
+function kzSeiteZurueck(){try{const q=new URLSearchParams(location.search).get('seite');if(['cc','glk','thv','sto','uws','wat'].indexOf(q)>=0){history.replaceState(null,'',location.pathname+(kzApp?'?app=1':''));show(q);return}   /* 01.12.2026: auch direkt zu Glätte-Karte / Selbst-Posten (Link aus der Push-Nachricht) */   /* App-Verknüpfung „Wetterstation verwalten“ (19.11.2026) */
   const s=sessionStorage.getItem('kz-page');if(!s||s=='home')return;const FB=['vid','sto','bild','spv','thv','uws'],m=document.getElementById(s);if(FB.includes(s)||(m&&m.tagName=='MAIN'))show(s)}catch(e){console.warn(e)}}
 function tpLoad(){const _j=u=>fetch(u+'?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({}));Promise.all([_j('https://wetter-badkoenig.de/fb/gepostet.json'),_j('https://wetter-badkoenig.de/fb/sonder.json')]).then(([G,SJ])=>{
   const now=new Date(),fmt=d=>d.toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'}),WT=['So','Mo','Di','Mi','Do','Fr','Sa'],rows=[],TAGE=[];let next=null;
@@ -7144,6 +7145,90 @@ window.glkLaden=function(){var W='https://wetter-badkoenig.de/',v='?v='+Date.now
   var kl=lsGet('hpKlick',{}),frisch=Object.keys(kl).some(function(k){return Date.now()-kl[k]<45*6e4}),plan=(window.pzGeplant?window.pzGeplant():[]).length>0;
   if(akt||frisch||plan)timer=setTimeout(window.hpTick,akt?15000:60000)};
  document.addEventListener('visibilitychange',function(){if(!document.hidden&&W.length)window.hpTick()});
+})();
+</script>
+<!-- TEST 03.12.2026 (Kingman): Seite „📲 WhatsApp teilen“ – nur Testvorschau, nicht im Menü. Aufruf: ?seite=wat -->
+<main id="wat" hidden>
+<h1 style="margin-top:0">📲 WhatsApp teilen <span style="font-size:13px;background:#f59e0b;color:#111;border-radius:8px;padding:2px 8px;vertical-align:middle">TESTVORSCHAU</span></h1>
+<p style="color:var(--mut);margin-top:-6px">Alles von heute, was du in deinen Kanal <b>„Private Wetterstation Bad König“</b> stellen kannst. „Teilen“ öffnet das Teilen-Menü des Handys mit Bild/Video <b>und</b> passendem Text – dort WhatsApp wählen und oben deinen Kanal antippen.</p>
+<div class="card" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><b style="flex:1;min-width:200px">📢 Dein Kanal</b>
+  <button class="b" style="background:#25d366" onclick="window.open('https://whatsapp.com/channel/0029Vb9Vuog3rZZelcSkYN0o','_blank')">Kanal öffnen</button>
+  <button class="g" id="watKopie">Kanal-Link kopieren</button></div>
+<div id="watListe"><div class="card">wird geladen …</div></div>
+<p style="font-size:12.5px;color:var(--mut)">Testvorschau: Teilen klappt im Handy-Browser (Chrome). In der App „Wetter Control“ braucht es dafür noch ein kleines App-Update. Inhalte kommen direkt von wetter-badkoenig.de/fb/.</p>
+</main>
+<style>
+#watListe .watK{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-start}
+#watListe .watM{width:150px;max-width:42%;border-radius:12px;background:#0f172a;flex:none}
+#watListe .watM.quer{width:220px;max-width:100%}
+#watListe .watT{flex:1;min-width:220px}
+#watListe .watT pre{white-space:pre-wrap;font:13px/1.45 system-ui,sans-serif;background:rgba(127,127,127,.1);border-radius:10px;padding:8px 10px;margin:6px 0 10px;max-height:150px;overflow:auto}
+#watListe .watZ{font-size:12.5px;color:var(--mut)}
+#watListe .watAlt{opacity:.55}
+</style>
+<script>
+(function () {
+  var BASIS = 'https://wetter-badkoenig.de/fb/', KANAL = 'https://whatsapp.com/channel/0029Vb9Vuog3rZZelcSkYN0o';
+  var FUSS = '\n\n🌦️ Live-Werte & Vorhersage: wetter-badkoenig.de';
+  var LISTE = [
+    { k: 'wetter', ic: '🎬', n: 'Morgenvideo mit Max', datei: 'wetter.mp4', json: 'wetter.json', art: 'video', text: function (j) { return '☀️ Guten Morgen, Odenwald! Max mit dem Wetter für heute 🎬' + FUSS; } },
+    { k: 'mittag', ic: '🗺️', n: 'Mittagskarte', datei: 'mittag.jpg', json: 'mittag.json', art: 'quer', text: function (j) { return (j.text || '🗺️ Mittagsausblick für den Odenwaldkreis').trim(); } },
+    { k: 'wissen', ic: '💡', n: 'Wetterwissen mit Max', datei: 'wissen.mp4', json: 'wissen.json', art: 'video', text: function (j) { return (j.beitrag || ('💡 Wetterwissen mit Max: ' + (j.titel || ''))).trim(); } },
+    { k: 'abend', ic: '🌙', n: 'Abendvideo mit Max', datei: 'abendvideo.mp4', json: 'abendvideo.json', txt: 'abend.json', art: 'video', text: function (j, t) { return ((t && t.text) || '🌙 Guten Abend, Odenwald! Max mit dem Wetter für morgen').trim(); } },
+    { k: 'story', ic: '📸', n: 'Morgen-Story (Bild)', datei: 'story.jpg', json: 'story.json', art: 'hoch', text: function () { return '☀️ So wird das Wetter heute im Odenwald.' + FUSS; } },
+    { k: 'mstory', ic: '📸', n: 'Mittags-Story (Bild)', datei: 'mittagstory.jpg', json: 'mittagstory.json', art: 'hoch', text: function () { return '🗺️ So geht der Tag im Odenwald weiter.' + FUSS; } },
+    { k: 'astory', ic: '📸', n: 'Abend-Story (Bild)', datei: 'abendstory.jpg', json: 'abendstory.json', art: 'hoch', text: function () { return '🌙 So wird das Wetter morgen im Odenwald – und das bringt die Nacht.' + FUSS; } },
+    { k: 'glaette', ic: '🧊', n: 'Glätte-Karte', datei: 'glaette.jpg', json: 'glaette.json', art: 'quer', text: function (j) { return (j.text || '🧊 Glätte-Check für den Odenwald').trim(); } },
+    { k: 'warn', ic: '⚠️', n: 'DWD-Warnung', datei: 'warn2-post.jpg', json: 'warn2.json', art: 'quer', nurNeu: 36, text: function (j) { return (j.text || '⚠️ DWD-Warnung für den Odenwald').trim(); } },
+    { k: 'woche', ic: '📅', n: 'Wochenausblick (Video)', datei: 'woche.mp4', json: 'woche.json', art: 'video', nurNeu: 30, text: function () { return '📅 Max mit dem Wetter für die neue Woche im Odenwald 🎬' + FUSS; } }
+  ];
+  var W = {};
+  function holen(u) { return fetch(BASIS + u + '?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
+  function heute() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  function zeit(s) { if (!s) return ''; var d = new Date(s); return ('0' + d.getDate()).slice(-2) + '.' + ('0' + (d.getMonth() + 1)).slice(-2) + '., ' + ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2) + ' Uhr'; }
+  function esc(s) { return String(s).replace(/[&<>]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]; }); }
+  function teilen(x, knopf) {
+    var alt = knopf.textContent; knopf.disabled = true; knopf.textContent = '⏳ lädt …';
+    fetch(BASIS + x.datei + '?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.blob(); }).then(function (b) {
+      var f = new File([b], 'wetter-badkoenig-' + x.k + (x.art === 'video' ? '.mp4' : '.jpg'), { type: x.art === 'video' ? 'video/mp4' : 'image/jpeg' });
+      var d = { files: [f], text: W[x.k].text };
+      if (!(navigator.canShare && navigator.canShare(d))) throw new Error('kein-teilen');
+      return navigator.share(d);
+    }).then(function () { knopf.textContent = '✓ geteilt'; }).catch(function (e) {
+      if (e && e.name === 'AbortError') { knopf.textContent = alt; return; }
+      knopf.textContent = alt;
+      alert(e && e.message === 'kein-teilen' ? 'Dieses Gerät/Browser kann Dateien nicht direkt teilen. Nimm „Text kopieren“ und „Datei laden“ und hänge die Datei in WhatsApp selbst an.' : 'Teilen nicht möglich: ' + (e && e.message || e));
+    }).then(function () { knopf.disabled = false; });
+  }
+  function laden() {
+    var box = document.getElementById('watListe'), t = heute();
+    Promise.all(LISTE.map(function (x) {
+      return Promise.all([holen(x.json).catch(function () { return null; }), x.txt ? holen(x.txt).catch(function () { return null; }) : null]).then(function (r) { return { x: x, j: r[0], t: r[1] }; });
+    })).then(function (L) {
+      var html = '';
+      L.forEach(function (e) {
+        var x = e.x, j = e.j; if (!j) return;
+        var alter = j.erstellt ? (Date.now() - new Date(j.erstellt).getTime()) / 36e5 : 999;
+        var vonHeute = (j.datum || (j.erstellt || '').slice(0, 10)) === t;
+        if (x.nurNeu ? alter > x.nurNeu : !vonHeute) return;
+        if (j.probe) return;
+        W[x.k] = { text: x.text(j, e.t) };
+        var m = x.art === 'video' ? '<video class="watM" src="' + BASIS + x.datei + '?v=' + encodeURIComponent(j.erstellt || '') + '" controls preload="metadata" playsinline></video>'
+                                  : '<img class="watM' + (x.art === 'quer' ? ' quer' : '') + '" src="' + BASIS + x.datei + '?v=' + encodeURIComponent(j.erstellt || '') + '" alt="">';
+        html += '<div class="card"><div class="watK">' + m + '<div class="watT"><b>' + x.ic + ' ' + x.n + '</b> <span class="watZ">· erstellt ' + zeit(j.erstellt) + '</span>' +
+          '<pre>' + esc(W[x.k].text) + '</pre><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="b" data-t="' + x.k + '" style="background:#25d366">📲 Teilen</button>' +
+          '<button class="g" data-c="' + x.k + '">📋 Text kopieren</button><button class="g" data-d="' + x.datei + '">💾 Datei laden</button></div></div></div></div>';
+      });
+      box.innerHTML = html || '<div class="card">Heute liegt noch nichts zum Teilen bereit.</div>';
+      box.querySelectorAll('[data-t]').forEach(function (b) { b.onclick = function () { teilen(LISTE.filter(function (x) { return x.k === b.dataset.t; })[0], b); }; });
+      box.querySelectorAll('[data-d]').forEach(function (b) { b.onclick = function () { window.open(BASIS + b.dataset.d, '_blank'); }; });
+      box.querySelectorAll('[data-c]').forEach(function (b) { b.onclick = function () { navigator.clipboard.writeText(W[b.dataset.c].text).then(function () { b.textContent = '✓ kopiert'; setTimeout(function () { b.textContent = '📋 Text kopieren'; }, 1500); }); }; });
+    });
+  }
+  document.getElementById('watKopie').onclick = function () { var b = this; navigator.clipboard.writeText(KANAL).then(function () { b.textContent = '✓ kopiert'; }); };
+  window.watLaden = laden;
+  var altShow = window.show;
+  window.show = show = function (p) { altShow(p); if (p === 'wat') laden(); };
 })();
 </script>
 </body>
