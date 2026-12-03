@@ -1,12 +1,12 @@
 {
- "version": "1.0.8",
- "code": 9,
- "datum": "2026-12-01",
+ "version": "1.0.9",
+ "code": 10,
+ "datum": "2026-12-03",
  "apk": "https://sakomobil-beep.github.io/zentrale/app/wetterstation-verwalten.apk",
- "sha256": "f62ea7e3d61a750722cad0d7b069eef1d84d0b1c2cf9d37f102e51023d83a15d",
- "kurz": "Neuladen ohne Neustart",
+ "sha256": "f8bb5fb9791e0894d76bb0e2504a4f67108e5f51534b7491a0e56d24373476a1",
+ "kurz": "Inhalte direkt in WhatsApp teilen",
  "neu": [
-  "Zum Neuladen oben auf der Seite nach unten ziehen",
-  "Neue Versionen der Zentrale werden automatisch geladen, wenn du in die App zurückkommst (nicht während du tippst) – kein Neustart mehr nötig"
+  "Neue Seite „📲 WhatsApp teilen“: Videos und Bilder von heute mit passendem Text direkt ins Teilen-Menü – dort WhatsApp und deinen Kanal wählen",
+  "„Text kopieren“ funktioniert jetzt auch in der App"
  ]
 }
