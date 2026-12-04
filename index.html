@@ -2366,7 +2366,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>03.12.2026, 23:38 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>04.12.2026, 10:33 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2841,6 +2841,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>Testvorschau: ausführlichere Ortsseite</b> (04.12.2026, 10:33 Uhr) <span class="tg">test 04.12.</span>: Kingman: „kannst du die Ortsseiten ausführlicher gestalten?“ Testansicht der echten Seite Michelstadt unter wetter-badkoenig.de/michelstadt-test.html (nicht für Google): alles Bisherige bleibt, neu dazu: Mehr Messwerte (gefühlt, Taupunkt, Windrichtung, Luftdruck-Tendenz, heute bisher min/max, Platz im Kreis), die nächsten Stunden (Ortsvorhersage alle 2 h), ab Mittag „Heute Nacht“ (Tiefstwert, Wolken, Niederschlag, Scheibenkratzen), 7 Tage, Kurve der letzten 24 Stunden (gemessen) und „So warm ist es gerade im Odenwaldkreis“. Live-Ortsseiten unverändert (nur mit ORT_TEST=1).</li>
 <li><b>Abend-Story: Karte mit der Nacht kommt wieder sicher</b> (03.12.2026, 23:38 Uhr): Kingman: „Sollte die Abendstory nicht auch die Nacht beleuchten, anstatt nur morgen das Wetter?“ Ursache: Im Abendlauf um 19 Uhr ist das Chrome für die Kartenaufnahme nicht rechtzeitig gestartet (nach 20 Sekunden noch nicht bereit). Deshalb kam die Ersatz-Story ohne Karte, nur mit dem Wetter für morgen. Jetzt wartet die Aufnahme bis zu 50 Sekunden und versucht es bei einem Fehler ein zweites Mal (karte_shot.mjs, fb_post.py web_karte – gilt auch für Morgen-Story und Mittagskarte). Vorschlag offen: auch die Ersatz-Story ohne Karte zeigt die Nacht (Vorschau in Drive).</li>
 <li><b>„📲 WhatsApp“ als eigener Hauptmenüpunkt</b> (03.12.2026, 22:13 Uhr): Kingman: „Kannst du WhatsApp teilen bitte als Hauptmenüpunkt dazu nehmen?“ Neuer Bereich „📲 WhatsApp – Im Kanal teilen“ im Hauptmenü direkt unter 🎬 Max (Seitenleiste am PC, am Handy unter „Mehr“); dafür der Reiter bei Max wieder raus.</li>
 <li><b>Handy-Ansicht: unten nichts mehr verdeckt</b> (03.12.2026, 22:09 Uhr): Kingman: „Ganz unten wird was verschluckt in der Menüleiste, wenn ich ganz nach unten scrolle.“ Ursache: Der Abstand unter dem Inhalt war fest 96 px – bei großer Handy-Schrift ist die untere Leiste (Start · Plan · Max · Meldungen · Mehr) höher. Jetzt misst die Seite die echte Höhe der Leiste und lässt darunter immer so viel Platz plus etwas Luft. Gilt für Zentrale und beide Apps (kein App-Update nötig).</li>
