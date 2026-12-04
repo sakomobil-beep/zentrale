@@ -2356,6 +2356,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="vs">🎤 Vorstellung</button>
   <button class="nW" data-p="thv">🎓 Themenvideos</button>
   <button class="nW" data-p="wat">📲 WhatsApp teilen</button>
+  <button class="nW" data-p="spost">📤 Selbst posten</button>
   <div class="nW nWg">Website</div>
   <button class="nW" data-p="web" data-p2="lk">📈 Besucher &amp; Lernkurve</button>
   <button class="nW" data-p="tk">📰 Newsticker</button>
@@ -4935,9 +4936,9 @@ function fbOpen(){if(!$('fbSec').childElementCount)fbReload();var h=$('fbH1');if
 /* App „Wetterstation verwalten“ (01.12.2026): ?app=1 → nur der Wetter-Teil, Zentrale-Seiten (Haushaltsbuch usw.) ausgeblendet. Merkt sich das nur in der App (eigener Speicher). */
 var kzApp=(function(){try{if(new URLSearchParams(location.search).get('app')==='1')localStorage.setItem('kz-app','1');return localStorage.getItem('kz-app')==='1'}catch(e){return false}})();
 if(kzApp){document.documentElement.classList.add('kzApp');var kzAppSt=document.createElement('style');kzAppSt.textContent='html.kzApp nav .nZ,html.kzApp #wBack,html.kzApp .hnG button[data-p="home"]{display:none!important}';document.head.appendChild(kzAppSt)}
-function show(p){if(kzApp&&['home','hb','cal','sky','garden','car','gas','zapp','spiel','notes0'].indexOf(p)>=0)p='cc';if(p=='son')p='uws';var fbv=(p=='vid'||p=='sto'||p=='bild'||p=='son'||p=='spv'||p=='thv'||p=='uws')?p:null;document.body.classList.toggle('fbUws',fbv=='uws');document.body.classList.toggle('fbSpv',fbv=='spv');document.body.classList.toggle('fbThv',fbv=='thv');document.body.classList.toggle('fbSon',fbv=='son');document.body.classList.toggle('fbVid',fbv=='vid');document.body.classList.toggle('fbSto',fbv=='sto');document.body.classList.toggle('fbBild',fbv=='bild');if(fbv=='son'||fbv=='uws')setTimeout(musterLoad,300);if(fbv){var h=$('fbH1');if(h)h.textContent={'vid':'🎬 Videos','sto':'📸 Stories','bild':'🖼️ Bildposts','son':'⚡ Sondermeldungen','spv':'🎆 Special-Videos','thv':'🎓 Themenvideos','uws':'⚠️ Warnungen & Sondermeldungen'}[fbv];var _p=p;p='tp';show._fb=_p}else show._fb=null;if(p=='web'){setTimeout(loadWeb,0)}if(p=='tp'){setTimeout(fbOpen,0);setTimeout(()=>{if(!window._tmI){window._tmI=1;tmInit()}else tmLoad()},0)}if(p=='sich'){setTimeout(()=>{if(!window._archI){window._archI=1;archInit()}else archLoad()},0)}if(p=='tk'){if(!window._tkI){window._tkI=1;tkInit()}else tkLoad()}document.querySelectorAll('main').forEach(m=>m.hidden=m.id!=p);if(p=='cc')ccLoad();if(p=='fehler')feLoad();if(p=='ww')wwLoad();if(p=='app')apLoad();if(p=='spiel'&&window.spielLaden)spielLaden();if(p=='glk'&&window.glkLaden)glkLaden();if(p=='vs'){vsLoad();vs2Load();vs3Load()}if(p=='th'&&window.thLaden)thLaden();const CCS=['web','tp','tk','wf','mx','lk','notes','ideen','fehler','sich','ww','th','vs','app','wat'];if(show._fb)p=show._fb;document.body.classList.toggle('wMode',p=='cc'||CCS.includes(p)||p=='vid'||p=='sto'||p=='bild'||p=='son'||p=='spv'||p=='thv'||p=='uws');document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.p==p));try{sessionStorage.setItem('kz-page',p)}catch(e){}scrollTo(0,0)}
+function show(p){if(kzApp&&['home','hb','cal','sky','garden','car','gas','zapp','spiel','notes0'].indexOf(p)>=0)p='cc';if(p=='son')p='uws';var fbv=(p=='vid'||p=='sto'||p=='bild'||p=='son'||p=='spv'||p=='thv'||p=='uws')?p:null;document.body.classList.toggle('fbUws',fbv=='uws');document.body.classList.toggle('fbSpv',fbv=='spv');document.body.classList.toggle('fbThv',fbv=='thv');document.body.classList.toggle('fbSon',fbv=='son');document.body.classList.toggle('fbVid',fbv=='vid');document.body.classList.toggle('fbSto',fbv=='sto');document.body.classList.toggle('fbBild',fbv=='bild');if(fbv=='son'||fbv=='uws')setTimeout(musterLoad,300);if(fbv){var h=$('fbH1');if(h)h.textContent={'vid':'🎬 Videos','sto':'📸 Stories','bild':'🖼️ Bildposts','son':'⚡ Sondermeldungen','spv':'🎆 Special-Videos','thv':'🎓 Themenvideos','uws':'⚠️ Warnungen & Sondermeldungen'}[fbv];var _p=p;p='tp';show._fb=_p}else show._fb=null;if(p=='web'){setTimeout(loadWeb,0)}if(p=='tp'){setTimeout(fbOpen,0);setTimeout(()=>{if(!window._tmI){window._tmI=1;tmInit()}else tmLoad()},0)}if(p=='sich'){setTimeout(()=>{if(!window._archI){window._archI=1;archInit()}else archLoad()},0)}if(p=='tk'){if(!window._tkI){window._tkI=1;tkInit()}else tkLoad()}document.querySelectorAll('main').forEach(m=>m.hidden=m.id!=p);if(p=='cc')ccLoad();if(p=='fehler')feLoad();if(p=='ww')wwLoad();if(p=='app')apLoad();if(p=='spiel'&&window.spielLaden)spielLaden();if(p=='glk'&&window.glkLaden)glkLaden();if(p=='vs'){vsLoad();vs2Load();vs3Load()}if(p=='th'&&window.thLaden)thLaden();const CCS=['web','tp','tk','wf','mx','lk','notes','ideen','fehler','sich','ww','th','vs','app','wat','spost'];if(show._fb)p=show._fb;document.body.classList.toggle('wMode',p=='cc'||CCS.includes(p)||p=='vid'||p=='sto'||p=='bild'||p=='son'||p=='spv'||p=='thv'||p=='uws');document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.p==p));try{sessionStorage.setItem('kz-page',p)}catch(e){}scrollTo(0,0)}
 /* Zuletzt geöffnete Seite nach dem Neuladen wieder öffnen (sessionStorage kz-page; gilt, solange App/Tab offen ist) */
-function kzSeiteZurueck(){try{const q=new URLSearchParams(location.search).get('seite');if(['cc','glk','thv','sto','uws','wat'].indexOf(q)>=0){history.replaceState(null,'',location.pathname+(kzApp?'?app=1':''));show(q);return}   /* 01.12.2026: auch direkt zu Glätte-Karte / Selbst-Posten (Link aus der Push-Nachricht) */   /* App-Verknüpfung „Wetterstation verwalten“ (19.11.2026) */
+function kzSeiteZurueck(){try{const q=new URLSearchParams(location.search).get('seite');if(['cc','glk','thv','sto','uws','wat','spost'].indexOf(q)>=0){history.replaceState(null,'',location.pathname+(kzApp?'?app=1':''));show(q);return}   /* 01.12.2026: auch direkt zu Glätte-Karte / Selbst-Posten (Link aus der Push-Nachricht) */   /* App-Verknüpfung „Wetterstation verwalten“ (19.11.2026) */
   const s=sessionStorage.getItem('kz-page');if(!s||s=='home')return;const FB=['vid','sto','bild','spv','thv','uws'],m=document.getElementById(s);if(FB.includes(s)||(m&&m.tagName=='MAIN'))show(s)}catch(e){console.warn(e)}}
 function tpLoad(){const _j=u=>fetch(u+'?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({}));Promise.all([_j('https://wetter-badkoenig.de/fb/gepostet.json'),_j('https://wetter-badkoenig.de/fb/sonder.json')]).then(([G,SJ])=>{
   const now=new Date(),fmt=d=>d.toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'}),WT=['So','Mo','Di','Mi','Do','Fr','Sa'],rows=[],TAGE=[];let next=null;
@@ -6100,7 +6101,7 @@ body.rf #cc .ccMehr>summary{display:none}
   var G=[
    {k:'start',ic:'🟢',n:'Start',s:'Läuft alles?',t:[['cc','🟢 Start']]},
    {k:'plan',ic:'📅',n:'Tagesplan',s:'Was wird gepostet?',t:[['rfPlan','🗓️ Plan'],['th','🧵 Threads nachreichen'],['rfInfo','ℹ️ Was geht wohin?']]},
-   {k:'max',ic:'🎬',n:'Max',s:'Videos, Storys, Unwetter',t:[['vid','🎬 Videos'],['sto','📸 Storys & Bilder'],['uws','⚠️ Unwetter'],['glk','🧊 Glätte-Karte'],['ww','💡 Wetterwissen'],['vs','🎤 Vorstellung'],['thv','✋ Zum Selbst-Posten']]},
+   {k:'max',ic:'🎬',n:'Max',s:'Videos, Storys, Unwetter',t:[['vid','🎬 Videos'],['sto','📸 Storys & Bilder'],['uws','⚠️ Unwetter'],['glk','🧊 Glätte-Karte'],['ww','💡 Wetterwissen'],['vs','🎤 Vorstellung'],['thv','✋ Zum Selbst-Posten'],['spost','📤 Selbst posten']]},
    {k:'wa',ic:'📲',n:'WhatsApp',s:'Im Kanal teilen',t:[['wat','📲 WhatsApp teilen']]},
    {k:'web',ic:'🌐',n:'Website',s:'Besucher, Lernkurve',t:[['web','📈 Besucher'],['rfStat','📡 Stationen'],['lk','🧠 Lernkurve'],['tk','📰 Newsticker'],['rfSoc','📱 Social Media']]},
    {k:'app',ic:'📱',n:'Apps',s:'Odenwetter, Wetter Control',t:[['app','📱 App „Odenwetter“'],['appv','🛠️ App „Wetter Control“']]},
@@ -7250,6 +7251,92 @@ window.glkLaden=function(){var W='https://wetter-badkoenig.de/',v='?v='+Date.now
   window.watLaden = laden;
   var altShow = window.show;
   window.show = show = function (p) { altShow(p); if (p === 'wat') laden(); };
+})();
+</script>
+<main id="spost" hidden>
+<h1 style="margin-top:0">📤 Selbst posten</h1>
+<p style="color:var(--mut);margin-top:-6px">Falls etwas hängen geblieben ist: Bilder, Stories und Videos von heute selbst auf <b>Facebook</b>, <b>Instagram</b> und <b>Threads</b> posten. Bei jedem Inhalt siehst du, wo er heute schon automatisch erschienen ist – Häkchen nur dort setzen, wo er noch fehlt.</p>
+<div id="spListe"><div class="card">wird geladen …</div></div>
+<p style="font-size:12.5px;color:var(--mut)">Gepostet wird über den Ablauf „Selbst posten (Wetter Control)“ (dauert 1–3 Min., Videos länger). Erfolge werden vermerkt, damit der Automatik-Lauf nicht doppelt postet. Du bekommst eine Push-Nachricht.</p>
+</main>
+<style>
+#spListe .spK{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-start}
+#spListe .spM{width:130px;max-width:38%;border-radius:12px;background:#0f172a;flex:none}
+#spListe .spM.quer{width:200px;max-width:100%}
+#spListe .spT{flex:1;min-width:220px}
+#spListe .spZ{font-size:12.5px;color:var(--mut)}
+#spListe .spP{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+#spListe .spP label{display:flex;align-items:center;gap:6px;border:1px solid rgba(127,127,127,.35);border-radius:10px;padding:6px 10px;font-size:14px;cursor:pointer}
+#spListe .spP .da{opacity:.6}
+#spListe textarea{width:100%;min-height:54px;font:13px/1.4 system-ui,sans-serif;border-radius:10px;padding:6px 8px;box-sizing:border-box}
+#spListe .spS{font-size:13px;margin-top:6px}
+</style>
+<script>
+(function () {
+  var BASIS = 'https://wetter-badkoenig.de/fb/', API = 'https://api.github.com/repos/sakomobil-beep/wetterstation/actions/workflows/nachreichen.yml';
+  // Datei, Begleit-JSON, Merkzettel-Schlüssel (Facebook / Instagram / Threads)
+  var LISTE = [
+    { ic: '🎬', n: 'Morgenvideo', datei: 'wetter.mp4', json: 'wetter.json', art: 'video', m: ['video', 'video', 'th_wetter'] },
+    { ic: '🗺️', n: 'Mittagskarte', datei: 'mittag.jpg', json: 'mittag.json', art: 'quer', m: ['mittag', 'mittag', 'th_mittag'] },
+    { ic: '💡', n: 'Wetterwissen', datei: 'wissen.mp4', json: 'wissen.json', art: 'video', m: ['wissen', 'wissen', 'th_wissen'] },
+    { ic: '🌙', n: 'Abendvideo', datei: 'abendvideo.mp4', json: 'abendvideo.json', art: 'video', m: ['abend', 'abend', 'th_abendvideo'] },
+    { ic: '📸', n: 'Morgen-Story', datei: 'story.jpg', json: 'story.json', art: 'hoch', m: ['fb_story', 'story', 'th_story'] },
+    { ic: '📸', n: 'Mittags-Story', datei: 'mittagstory.jpg', json: 'mittagstory.json', art: 'hoch', m: ['fb_mittagstory', 'mittagstory', 'th_mittagstory'] },
+    { ic: '📸', n: 'Abend-Story', datei: 'abendstory.jpg', json: 'abendstory.json', art: 'hoch', m: ['fb_abendstory', 'abendstory', 'th_abendstory'] },
+    { ic: '🧊', n: 'Glätte-Karte', datei: 'glaette.jpg', json: 'glaette.json', art: 'quer', m: ['glaette', 'glaette', 'th_glaette'] },
+    { ic: '⚠️', n: 'DWD-Warnung', datei: 'warn2-post.jpg', json: 'warn2.json', art: 'quer', nurNeu: 36, m: ['warn2_post', 'warn2_post', 'th_warn2-post'] },
+    { ic: '📅', n: 'Wochenausblick', datei: 'woche.mp4', json: 'woche.json', art: 'video', nurNeu: 30, m: ['woche', 'woche', 'th_woche'] }
+  ];
+  var PL = [['fb', 'Facebook'], ['ig', 'Instagram'], ['th', 'Threads']];
+  function holen(u) { return fetch(BASIS + u + '?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
+  function heute() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  function zeit(s) { if (!s) return ''; var d = new Date(s); return ('0' + d.getDate()).slice(-2) + '.' + ('0' + (d.getMonth() + 1)).slice(-2) + '., ' + ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2) + ' Uhr'; }
+  function istHeute(v) { return !!v && String(v).slice(0, 10) === heute(); }
+  function laden() {
+    var box = document.getElementById('spListe'), t = heute();
+    Promise.all([holen('gepostet.json').catch(function () { return {}; })].concat(LISTE.map(function (x) { return holen(x.json).catch(function () { return null; }); }))).then(function (r) {
+      var M = r[0], html = '';
+      LISTE.forEach(function (x, i) {
+        var j = r[i + 1]; if (!j) return;
+        var alter = j.erstellt ? (Date.now() - new Date(j.erstellt).getTime()) / 36e5 : 999;
+        if (x.nurNeu ? alter > x.nurNeu : (j.datum || (j.erstellt || '').slice(0, 10)) !== t) return;
+        var src = BASIS + x.datei + '?v=' + encodeURIComponent(j.erstellt || '');
+        var m = x.art === 'video' ? '<video class="spM" src="' + src + '" controls preload="metadata" playsinline></video>' : '<img class="spM' + (x.art === 'quer' ? ' quer' : '') + '" src="' + src + '" alt="">';
+        var pl = PL.map(function (p, k) { var da = istHeute(M[x.m[k]]); return '<label class="' + (da ? 'da' : '') + '"><input type="checkbox" data-p="' + p[0] + '"' + (da ? '' : ' checked') + '> ' + p[1] + (da ? ' <small>✓ schon ' + (M[x.m[k] + '_zeit'] ? M[x.m[k] + '_zeit'].slice(11, 16) : 'heute') + '</small>' : ' <small style="color:#d97706">fehlt</small>') + '</label>'; }).join('');
+        html += '<div class="card" data-datei="' + x.datei + '" data-n="' + x.n + '"><div class="spK">' + m + '<div class="spT"><b>' + x.ic + ' ' + x.n + '</b> <span class="spZ">· erstellt ' + zeit(j.erstellt) + (j.probe ? ' · <b style="color:#d97706">Probe (von Hand neu erstellt)</b>' : '') + '</span>' +
+          '<div class="spP">' + pl + '</div><textarea placeholder="Text leer lassen = Standardtext wie beim automatischen Posten"></textarea>' +
+          '<div style="margin-top:8px"><button class="b" data-los="1">📤 Jetzt posten</button></div><div class="spS"></div></div></div></div>';
+      });
+      box.innerHTML = html || '<div class="card">Heute liegt noch nichts zum Posten bereit.</div>';
+      box.querySelectorAll('[data-los]').forEach(function (b) { b.onclick = function () { posten(b.closest('.card'), b); }; });
+    });
+  }
+  async function posten(k, B) {
+    var S = k.querySelector('.spS'), tok = window.kzFbTok && window.kzFbTok();
+    if (!tok) { S.textContent = '🔑 Noch kein GitHub-Schlüssel hinterlegt (unter 🎬 Videos ganz unten).'; return; }
+    var z = [].slice.call(k.querySelectorAll('[data-p]')).filter(function (c) { return c.checked; }).map(function (c) { return c.dataset.p; });
+    if (!z.length) { S.textContent = 'Bitte mindestens eine Plattform ankreuzen.'; return; }
+    var namen = z.map(function (p) { return { fb: 'Facebook', ig: 'Instagram', th: 'Threads' }[p]; }).join(', ');
+    if (!confirm(k.dataset.n + ' jetzt auf ' + namen + ' posten?')) return;
+    B.disabled = true; S.textContent = '⏳ Wird gestartet …';
+    var H = { Authorization: 'Bearer ' + tok, Accept: 'application/vnd.github+json' }, st = Date.now();
+    var r = await fetch(API + '/dispatches', { method: 'POST', headers: H, body: JSON.stringify({ ref: 'main', inputs: { datei: k.dataset.datei, ziele: z.join(','), text: k.querySelector('textarea').value.trim() } }) });
+    if (!r.ok) { S.textContent = '❌ Start nicht möglich (' + r.status + ')'; B.disabled = false; return; }
+    var poll = async function (n) {
+      try {
+        var j = await (await fetch(API + '/runs?per_page=1&t=' + Date.now(), { headers: H, cache: 'no-store' })).json(), l = j.workflow_runs && j.workflow_runs[0];
+        if (!l || new Date(l.created_at) < st - 60000) { if (n < 12) return setTimeout(function () { poll(n + 1); }, 8000); throw new Error('Lauf nicht gefunden'); }
+        if (l.status !== 'completed') { S.textContent = '⏳ Wird gepostet … (' + Math.round((Date.now() - st) / 60000) + ' Min.)'; return setTimeout(function () { poll(n); }, 12000); }
+        var e = null; try { e = await holen('nachreichen-ergebnis.json'); } catch (x) {}
+        var det = e && e.datei === k.dataset.datei && e.ergebnis ? ' – ' + Object.keys(e.ergebnis).map(function (p) { return p + (e.ergebnis[p] ? ' ✓' : ' ✗'); }).join(' · ') : '';
+        S.innerHTML = (l.conclusion === 'success' ? '✅ Gepostet' : '⚠️ Nicht überall geklappt') + det + ' <a target="_blank" href="' + l.html_url + '">Details</a>';
+        B.disabled = false; setTimeout(laden, 60000);
+      } catch (x) { S.textContent = '❌ ' + (x.message || x); B.disabled = false; }
+    };
+    poll(0);
+  }
+  var altShow = window.show;
+  window.show = show = function (p) { altShow(p); if (p === 'spost') laden(); };
 })();
 </script>
 </body>
