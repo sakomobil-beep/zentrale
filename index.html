@@ -2367,7 +2367,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>04.12.2026, 21:02 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>04.12.2026, 21:29 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2842,6 +2842,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>AWEKAS-Test</b> (04.12.2026, 21:29 Uhr): Kingman hat seinen AWEKAS-API-Schlüssel als GitHub-Secret AWEKAS_KEY eingetragen; neuer Ablauf „AWEKAS-Test (von Hand)“. Ergebnis: Der Schlüssel liefert nur die eigene Station (Angabe einer anderen Station wird ignoriert) – für Robins Schneehöhe braucht es seinen Schlüssel. Auffällig: Die eigene Station hat bei AWEKAS den letzten Wert vom 18.11.2026 (9,7 °C) – sie sendet seitdem nicht mehr an AWEKAS. Datenfelder enthalten snowheight (Schneehöhe).</li>
 <li><b>Ortsseite Lützelbach: Quellenangabe prominent</b> (04.12.2026, 21:02 Uhr): Kingman: „Das kannst du gerne prominenter einbauen.“ Direkt unter den Messwerten ein hellblauer Kasten „📡 Messwerte von der Wetterstation Lützelbach (Robin Volkmann)“ mit Knöpfen „🌐 Website“ und „💬 WhatsApp-Kanal“; Kopfzeile „Messwerte der Wetterstation Lützelbach (Robin Volkmann) in Lützelbach“. Fußzeile bleibt.</li>
 <li><b>Lützelbach: Station ILTZEL16 von Robin Volkmann + Quellenangabe</b> (04.12.2026, 20:54 Uhr): Robin hat geantwortet – seine Station ist ILTZEL16 („Wetterstation Lützelbach“, Ecowitt GW2000A/WS90, AWEKAS 32843), nicht ILTZEL13 (andere Station im Ort, Luftdruck war um 16 hPa falsch). Kingman gab Website und WhatsApp-Kanal frei. Jetzt fest ILTZEL16 für „Jetzt im Odenwald“, Ortsseite, Stories und Kreis-Vorhersage (Lernen); nur wenn sie über 60 Min. nicht sendet, sucht die Automatik eine andere Station. Luftdruck-Korrektur −1,7 hPa (erster Lauf: 1037,8 zu 1037,9 in Bad König). Quellenangabe „Wetterstation Lützelbach (Robin Volkmann)“ mit Links zu Website und WhatsApp-Kanal auf der Ortsseite Lützelbach und im Ortsfenster von „Jetzt im Odenwald“. Schneehöhe (Laser-Sensor, AWEKAS) folgt, wenn der Abruf geklärt ist.</li>
 <li><b>Facebook: richtige Abend-Story nachgereicht</b> (04.12.2026, 20:16 Uhr): Kingman: „jetzt bitte noch die richtige Abendstory auf Facebook posten, nur die Story!“ Die neue Abend-Story (Heute Nacht 0 bis 1°, Morgen 4°/früh 1°) als Facebook-Story gepostet. Neuer Ablauf „Facebook-Story nachreichen (von Hand)“ (fb-story-nachreichen.yml): postet ein Story-Bild aus fb/ nur als Facebook-Story.</li>
