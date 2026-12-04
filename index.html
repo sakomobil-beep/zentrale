@@ -2367,7 +2367,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>04.12.2026, 23:57 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>05.12.2026, 00:04 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2603,7 +2603,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 #wf td,#wf th{text-align:left;padding:4px 6px;border-bottom:1px solid rgba(128,128,128,.2);vertical-align:top}
 </style>
 <div class="card">
-  <div class="wfh"><h3 style="margin-top:0">🌦️ Wetterfunktionen – was wetter-badkoenig.de alles kann</h3><small style="opacity:.65">Stand: 04.12.2026, 23:57 Uhr</small></div>
+  <div class="wfh"><h3 style="margin-top:0">🌦️ Wetterfunktionen – was wetter-badkoenig.de alles kann</h3><small style="opacity:.65">Stand: 05.12.2026, 00:04 Uhr</small></div>
   <p style="margin:4px 0 0;opacity:.8">Übersicht aller Funktionen der Website „Private Wetterstation Bad König“ (Station IBADKN33, Bresser 8-in-1, 184,5 m ü. NN, seit 20.01.2026), der Facebook-Automatik und der Hintergrund-Abläufe – immer der aktuelle Stand; Neues ist mit „neu TT.MM.“ markiert.</p>
   <p style="margin:8px 0 0"><a class="wxbtn" href="https://wetter-badkoenig.de" target="_blank" rel="noopener">Zur Website ›</a></p>
 </div>
@@ -2693,6 +2693,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <div class="card">
 <h3 style="margin-top:0">🗺️ Aktuell Odenwald</h3>
 <ul>
+<li><b>Lützelbach über AWEKAS</b>: Werte der Station von Robin Volkmann kommen direkt über die AWEKAS-Schnittstelle (inkl. Laser-Schneehöhe), Weather Underground nur noch als Ersatz <span class="tg">neu 05.12.</span></li>
 <li>Glätte-Karte für die kommende Nacht: alle 12 Gemeinden grün/gelb/rot (gemeinsame Glätte-Regel je Gemeinde) mit Tiefstwert, dazu die Hitliste des Tages (wärmster, kältester, nassester, windigster Ort) – als eigener Reiter „Glätte-Karte“ (vor Solarwetter, live seit 30.11.2026, 22:55 Uhr) <span class="tg">neu 30.11.</span></li>
 <li>Live-Werte (private Stationen alle 20 Min.) der 6 Kartenorte: Breuberg (IBREUB7), Höchst (IHCHST74), Bad König (IBADKN33), Michelstadt (IMICHE124), Mossautal, Oberzent; Luftdruck aller Stationen auf die eigene Station IBADKN33 abgeglichen (P_KORR in odenwald_live.py) – Kurzinfos, Tabelle, „Verlauf heute“, Reliefkarte mit Wert-Schildern; alle 10 Min. aus data/odenwald-live.json, mit Messwert-Archiv</li>
 <li>Wettersymbol je Ort in Karte und Tabelle (Regen, Schauer, nass, Schnee, Nebel, sonnig/bewölkt nach Strahlung, Nacht), mit Legende</li>
@@ -2856,6 +2857,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>Lützelbach live über AWEKAS inkl. Schneehöhe</b> (05.12.2026, 00:04 Uhr): Kingman: „ja bau das so ein und hole die Livewerte bitte auch über die API für die Odenwaldkarten“. odenwald_live.py holt Lützelbach (Station ILTZEL16 / AWEKAS 32843, Robin Volkmann) jetzt bei jedem 10-Minuten-Lauf über die AWEKAS-Schnittstelle (Secret AWEKAS_KEY_LUETZELBACH): Temperatur, Feuchte, Wind, Böen, Richtung, Regen, Regenrate, Taupunkt, Sonne, UV, Luftdruck (−1,7 hPa Abgleich wie bisher) und neu Schneehöhe (schnee, schnee_zeit, schnee_morgen). Gilt für Odenwald-Karten, Aktuell Odenwald, Ortsseite und Max. Fällt AWEKAS aus oder ist der Wert älter als 30 Min., wie bisher Weather Underground. Ortsseite Lützelbach: Kasten „❄️ Schneehöhe jetzt: x cm“ mit „● live“, „seit heute früh ±x cm“ und Quelle Robin Volkmann (nur bei Schnee, max. 3 Std. alt, sonst DWD Höchst-Annelsbach); Startseite: Schnee-Streifen zeigt Lützelbach live vorne, DWD-Werte vom Morgen dahinter (Test mit ?schneetest). Erster Lauf 00:03 Uhr: 3,3 °C, 1037,3 hPa, Schnee 0 cm.</li>
 <li><b>AWEKAS-Schlüssel Lützelbach + Testablauf</b> (04.12.2026, 23:57 Uhr): Kingman hat Robin Volkmanns AWEKAS-Schlüssel selbst als Secret AWEKAS_KEY_LUETZELBACH in GitHub eingetragen. Neuer Ablauf „AWEKAS-Test Lützelbach (von Hand)“ (awekas-luetzelbach-test.yml, Schlüssel nie im Log). Test 23:57 Uhr erfolgreich: aktuelle Werte (Stand 23:55 Uhr, 3,4 °C, 93 %) und Feld snowheight = 0 cm mit eigenem Zeitstempel. Noch nichts auf der Website geändert.</li>
 <li><b>BDKNG-Vorschau: Fußzeile ergänzt</b> (04.12.2026, 23:48 Uhr): In der Testansicht ?bdkng=test steht jetzt auch in der Fußzeile „🤝 Partner: 📰 BDKNG – Nachrichten aus Bad König“ (über dem Website-Stand). Hinweis unten links geändert in „Vorschau für BDKNG – normale Besucher sehen das noch nicht“, damit Jens Sagmeister (BDKNG) den Link ansehen kann. Antwortmail an ihn als Entwurf.</li>
 <li><b>BDKNG-Logo in der Test-Zeile</b> (04.12.2026, 23:39 Uhr): Logo von Kingman (bdkng-logo.png, 240 px) steht links in der dezenten Zeile unter dem Titelbild statt 📰, im Dunkelmodus auf weißem Kärtchen. Weiterhin nur in der Testansicht ?bdkng=test; vor dem Freischalten Logo-Nutzung mit BDKNG abklären.</li>
