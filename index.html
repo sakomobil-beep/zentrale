@@ -2367,7 +2367,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>04.12.2026, 21:48 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>04.12.2026, 21:52 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2603,7 +2603,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 #wf td,#wf th{text-align:left;padding:4px 6px;border-bottom:1px solid rgba(128,128,128,.2);vertical-align:top}
 </style>
 <div class="card">
-  <div class="wfh"><h3 style="margin-top:0">🌦️ Wetterfunktionen – was wetter-badkoenig.de alles kann</h3><small style="opacity:.65">Stand: 04.12.2026, 21:29 Uhr</small></div>
+  <div class="wfh"><h3 style="margin-top:0">🌦️ Wetterfunktionen – was wetter-badkoenig.de alles kann</h3><small style="opacity:.65">Stand: 04.12.2026, 21:52 Uhr</small></div>
   <p style="margin:4px 0 0;opacity:.8">Übersicht aller Funktionen der Website „Private Wetterstation Bad König“ (Station IBADKN33, Bresser 8-in-1, 184,5 m ü. NN, seit 20.01.2026), der Facebook-Automatik und der Hintergrund-Abläufe – immer der aktuelle Stand; Neues ist mit „neu TT.MM.“ markiert.</p>
   <p style="margin:8px 0 0"><a class="wxbtn" href="https://wetter-badkoenig.de" target="_blank" rel="noopener">Zur Website ›</a></p>
 </div>
@@ -2843,6 +2843,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>Schneehöhen vom DWD im Odenwald</b> (04.12.2026, 21:52 Uhr): Kingman: „ok dann los“ (nur die Schneewerte kommen vom DWD, alles andere bleibt). Neu: dwd_schnee.py holt stündlich (Ablauf „DWD-Warnung (schnell)“) die Schneehöhe um 7 Uhr und den Neuschnee von 5 DWD-Stationen (Höchst-Annelsbach, Michelstadt, Grasellenbach-Hammelbach, Michelstadt-Vielbrunn, Oberzent-Beerfelden) → data/schnee.json. Nur wenn Schnee liegt (Wert höchstens 2 Tage alt): Startseite „Jetzt im Odenwald“ hellblauer Streifen „❄️ Schnee heute früh (DWD, 7 Uhr): Vielbrunn 7 cm · …“, Ortsseiten Kasten „❄️ Schneehöhe heute früh: x cm“ der nächsten DWD-Station (Höchst/Breuberg/Lützelbach → Annelsbach, Bad König/Michelstadt/Brombachtal → Michelstadt, Oberzent → Beerfelden, Mossautal/Reichelsheim → Hammelbach), Max im Morgenvideo (Teil Heute): „Laut Wetterdienst lagen heute früh in Vielbrunn 7 Zentimeter Schnee, in Beerfelden 5.“ Hinweis: DWD veröffentlicht die Werte zeitverzögert.</li>
 <li><b>AWEKAS-Test</b> (04.12.2026, 21:29 Uhr): Kingman hat seinen AWEKAS-API-Schlüssel als GitHub-Secret AWEKAS_KEY eingetragen; neuer Ablauf „AWEKAS-Test (von Hand)“. Ergebnis: Der Schlüssel liefert nur die eigene Station (Angabe einer anderen Station wird ignoriert) – für Robins Schneehöhe braucht es seinen Schlüssel. Auffällig: Die eigene Station hat bei AWEKAS den letzten Wert vom 18.11.2026 (9,7 °C) – sie sendet seitdem nicht mehr an AWEKAS. Datenfelder enthalten snowheight (Schneehöhe).</li>
 <li><b>Ortsseite Lützelbach: Quellenangabe prominent</b> (04.12.2026, 21:02 Uhr): Kingman: „Das kannst du gerne prominenter einbauen.“ Direkt unter den Messwerten ein hellblauer Kasten „📡 Messwerte von der Wetterstation Lützelbach (Robin Volkmann)“ mit Knöpfen „🌐 Website“ und „💬 WhatsApp-Kanal“; Kopfzeile „Messwerte der Wetterstation Lützelbach (Robin Volkmann) in Lützelbach“. Fußzeile bleibt.</li>
 <li><b>Lützelbach: Station ILTZEL16 von Robin Volkmann + Quellenangabe</b> (04.12.2026, 20:54 Uhr): Robin hat geantwortet – seine Station ist ILTZEL16 („Wetterstation Lützelbach“, Ecowitt GW2000A/WS90, AWEKAS 32843), nicht ILTZEL13 (andere Station im Ort, Luftdruck war um 16 hPa falsch). Kingman gab Website und WhatsApp-Kanal frei. Jetzt fest ILTZEL16 für „Jetzt im Odenwald“, Ortsseite, Stories und Kreis-Vorhersage (Lernen); nur wenn sie über 60 Min. nicht sendet, sucht die Automatik eine andere Station. Luftdruck-Korrektur −1,7 hPa (erster Lauf: 1037,8 zu 1037,9 in Bad König). Quellenangabe „Wetterstation Lützelbach (Robin Volkmann)“ mit Links zu Website und WhatsApp-Kanal auf der Ortsseite Lützelbach und im Ortsfenster von „Jetzt im Odenwald“. Schneehöhe (Laser-Sensor, AWEKAS) folgt, wenn der Abruf geklärt ist.</li>
@@ -3174,6 +3175,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <ul>
 <li>Comic-Wettersprecher für den Odenwald („Odenwald-Wetter“), freundlich und bodenständig; nennt immer Bad König und die Station; montags stellt er sich kurz vor</li>
 <li>Look: Wettersprecher mit Ansteckmikrofon, Kleidung passend zum Wetter (Tabelle unten)</li>
+<li><b>Schneehöhe vom DWD im Morgenvideo</b> (04.12.2026, 21:52 Uhr): Liegt im Odenwald Schnee, sagt Max im Teil HEUTE z. B. „Laut Wetterdienst lagen heute früh in Vielbrunn 7 Zentimeter Schnee, in Beerfelden 5.“ (DWD-Stationen, 7 Uhr). Ohne Schnee kein Satz.</li>
 <li><b>Tiefstwert auf den Tafeln = Nacht davor</b> (04.12.2026, 19:58 Uhr): Kingman: „ich glaube das Max-Video hatte denselben Fehler mit den Temperaturen?“ – gesprochen war die Nacht richtig (0 bis 2 Grad), die Tagestafel und der Text unter dem Video nahmen aber den Kalendertag-Tiefstwert (Samstag −3° statt 1°). Jetzt zeigen Tafeln, Wochenend-/Wochenausblick und Sätze als Tiefstwert immer die Nacht vor dem Tag (20–8 Uhr). Probe-Abendvideo ausgelöst.</li>
 <li><b>Atempause nach der Web-Adresse</b> (02.12.2026, 21:49 Uhr): nach „wetter-badkoenig.de“ (und bdkng.de) am Satzende macht Max eine kurze Pause, bevor der nächste Satz kommt <span class="tg">neu 02.12.</span></li>
 <li><b>„Frost“ erst unter 0 Grad; Regentag nennt immer den Regen</b> (02.12.2026, 20:58 Uhr): bei genau 0 Grad „bis an den Gefrierpunkt“/„bis null Grad“ und im Merksatz „morgens kalt“; der Satz „Sonne hinter den Wolken versteckt“ nur noch an trockenen Tagen <span class="tg">neu 02.12.</span></li>
