@@ -2366,7 +2366,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>04.12.2026, 12:15 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>04.12.2026, 19:58 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2841,6 +2841,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>Tiefstwert = Nacht davor + neue Abend-Story</b> (04.12.2026, 19:58 Uhr): Kingman: „Es soll den Tiefstwert zeigen von Freitag auf Samstag – also immer von heute auf morgen! Kannst du den Abendausblick so informativ machen wie den Mittagsausblick?“ – „ja“. (1) Der Tiefstwert eines Tages ist jetzt überall die Nacht DAVOR (20–8 Uhr, Mittel der Talorte; kältester Talort für Frost) statt des Kalendertags 0–24 Uhr, der schon die Folgenacht anschnitt (Beispiel 04.12.: Samstag stand mit −3° statt 1°, Post-Text sagte fälschlich „Heute Nacht −3 °C – Frost!“). Gilt für Post-Texte morgens/abends, Mittagskarte („früh“), Stories, Max-Tafeln und App-Push. Trefferquote misst weiter Kalendertage (tmin_tag). (2) Abend-Story neu: Jetzt gemessen · Heute Nacht (Täler/Höhen, Regen, Kratzen) · Nachtkarte · „So geht es durch die Nacht“ 20–8 Uhr (Bad König, an die Karte angeglichen) · Morgen (Höchstwert, früh, Höhen, Regen, Böen) · Gut zu wissen bzw. DWD-Warnung. Probe-Abendvideo ausgelöst.</li>
 <li><b>Impressum: Adresse nur noch einmal</b> (04.12.2026, 12:15 Uhr): Kingman: „Wieso ist im Impressum zweimal meine Adresse drin?“ – „Ja, fass es bitte zusammen.“ Anbieter (§ 18 Abs. 1 MStV) und Verantwortlicher für den Inhalt (§ 18 Abs. 2 MStV) sind dieselbe Person – jetzt ein Block mit Name, Anschrift, E-Mail und dem Satz „Zugleich verantwortlich für den Inhalt nach § 18 Abs. 2 MStV.“</li>
 <li><b>Ortsseiten ausführlich – live für alle 8 Orte</b> (04.12.2026, 10:37 Uhr): Kingman zur Testvorschau: „Ja, das kannst du so machen.“ Alle Ortsseiten (Michelstadt, Höchst, Breuberg, Mossautal, Oberzent, Reichelsheim, Brombachtal, Lützelbach) zeigen jetzt zusätzlich: Mehr Messwerte (gefühlt, Taupunkt, Windrichtung, Luftdruck-Tendenz, heute bisher, Platz im Kreis), die nächsten Stunden, ab Mittag „Heute Nacht“ mit Scheibenkratzen, 7 Tage, Kurve der letzten 24 Stunden und „So warm ist es gerade im Odenwaldkreis“. Werden mit den Widget-Daten automatisch neu geschrieben. Testseite michelstadt-test.html gelöscht. Lützelbach: noch ohne Heute/Morgen und 7 Tage (keine Ortsvorhersage in daten.json).</li>
 <li><b>Testvorschau: ausführlichere Ortsseite</b> (04.12.2026, 10:33 Uhr) <span class="tg">test 04.12.</span>: Kingman: „kannst du die Ortsseiten ausführlicher gestalten?“ Testansicht der echten Seite Michelstadt unter wetter-badkoenig.de/michelstadt-test.html (nicht für Google): alles Bisherige bleibt, neu dazu: Mehr Messwerte (gefühlt, Taupunkt, Windrichtung, Luftdruck-Tendenz, heute bisher min/max, Platz im Kreis), die nächsten Stunden (Ortsvorhersage alle 2 h), ab Mittag „Heute Nacht“ (Tiefstwert, Wolken, Niederschlag, Scheibenkratzen), 7 Tage, Kurve der letzten 24 Stunden (gemessen) und „So warm ist es gerade im Odenwaldkreis“. Live-Ortsseiten unverändert (nur mit ORT_TEST=1).</li>
@@ -3154,7 +3155,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 #mx td,#mx th{text-align:left;padding:4px 6px;border-bottom:1px solid rgba(128,128,128,.2);vertical-align:top}
 </style>
 <div class="card">
-  <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px"><h3 style="margin-top:0">🎬 Was kann Max?</h3><small style="opacity:.65">Stand: 02.12.2026, 21:49 Uhr</small></div>
+  <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px"><h3 style="margin-top:0">🎬 Was kann Max?</h3><small style="opacity:.65">Stand: 04.12.2026, 19:58 Uhr</small></div>
   <p style="margin:4px 0 0;opacity:.8">Alle Funktionen unseres Comic-Moderators Max in den Wettervideos – immer der aktuelle Stand; Neues ist mit „neu TT.MM.“ markiert.</p>
 </div>
 
@@ -3164,6 +3165,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <ul>
 <li>Comic-Wettersprecher für den Odenwald („Odenwald-Wetter“), freundlich und bodenständig; nennt immer Bad König und die Station; montags stellt er sich kurz vor</li>
 <li>Look: Wettersprecher mit Ansteckmikrofon, Kleidung passend zum Wetter (Tabelle unten)</li>
+<li><b>Tiefstwert auf den Tafeln = Nacht davor</b> (04.12.2026, 19:58 Uhr): Kingman: „ich glaube das Max-Video hatte denselben Fehler mit den Temperaturen?“ – gesprochen war die Nacht richtig (0 bis 2 Grad), die Tagestafel und der Text unter dem Video nahmen aber den Kalendertag-Tiefstwert (Samstag −3° statt 1°). Jetzt zeigen Tafeln, Wochenend-/Wochenausblick und Sätze als Tiefstwert immer die Nacht vor dem Tag (20–8 Uhr). Probe-Abendvideo ausgelöst.</li>
 <li><b>Atempause nach der Web-Adresse</b> (02.12.2026, 21:49 Uhr): nach „wetter-badkoenig.de“ (und bdkng.de) am Satzende macht Max eine kurze Pause, bevor der nächste Satz kommt <span class="tg">neu 02.12.</span></li>
 <li><b>„Frost“ erst unter 0 Grad; Regentag nennt immer den Regen</b> (02.12.2026, 20:58 Uhr): bei genau 0 Grad „bis an den Gefrierpunkt“/„bis null Grad“ und im Merksatz „morgens kalt“; der Satz „Sonne hinter den Wolken versteckt“ nur noch an trockenen Tagen <span class="tg">neu 02.12.</span></li>
 <li><b>Morgenvideo mit Temperaturverlauf, Regenmenge und Wind</b> (02.12.2026, 20:50 Uhr): im Teil HEUTE sagt Max zusätzlich den Verlauf morgens/mittags/abends, an nassen Tagen die Regenmenge in Litern und bei Böen von 30–44 km/h einen Windsatz; Überleitung ohne „So, Was …“ <span class="tg">neu 02.12.</span></li>
