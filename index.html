@@ -2367,7 +2367,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>04.12.2026, 23:05 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>04.12.2026, 23:10 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2603,12 +2603,25 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 #wf td,#wf th{text-align:left;padding:4px 6px;border-bottom:1px solid rgba(128,128,128,.2);vertical-align:top}
 </style>
 <div class="card">
-  <div class="wfh"><h3 style="margin-top:0">🌦️ Wetterfunktionen – was wetter-badkoenig.de alles kann</h3><small style="opacity:.65">Stand: 04.12.2026, 23:05 Uhr</small></div>
+  <div class="wfh"><h3 style="margin-top:0">🌦️ Wetterfunktionen – was wetter-badkoenig.de alles kann</h3><small style="opacity:.65">Stand: 04.12.2026, 23:10 Uhr</small></div>
   <p style="margin:4px 0 0;opacity:.8">Übersicht aller Funktionen der Website „Private Wetterstation Bad König“ (Station IBADKN33, Bresser 8-in-1, 184,5 m ü. NN, seit 20.01.2026), der Facebook-Automatik und der Hintergrund-Abläufe – immer der aktuelle Stand; Neues ist mit „neu TT.MM.“ markiert.</p>
   <p style="margin:8px 0 0"><a class="wxbtn" href="https://wetter-badkoenig.de" target="_blank" rel="noopener">Zur Website ›</a></p>
 </div>
 
 <div class="wfgrid">
+<div class="card" id="bdkngKarte">
+<h3 style="margin-top:0">🤝 BDKNG-Kasten (Kooperation)</h3>
+<p style="margin:0 0 8px;opacity:.8">Live-Wetter-Kasten für bdkng.de/wetter.html (Platz „Live-Wetterstation“). Läuft von selbst: Live-Werte, Tiefst/Höchst heute, Nacht/Morgen, aktuelles Max-Video. <span class="tg">neu 04.12.</span></p>
+<p style="margin:0 0 8px"><a class="wxbtn" href="https://wetter-badkoenig.de/einbetten/index.html" target="_blank" rel="noopener">Kasten öffnen ›</a> <button class="wxbtn" type="button" onclick="bdkngKopie()">📋 Code für BDKNG kopieren</button> <span id="bdkngOk" style="opacity:.75"></span></p>
+<details><summary>👀 Vorschau anzeigen</summary><div id="bdkngVor" style="margin-top:8px"></div></details>
+<details><summary>Code ansehen</summary><textarea id="bdkngCode" readonly style="width:100%;height:120px;font:12px monospace;margin-top:6px">&lt;iframe id=&quot;wbk-wetter&quot; src=&quot;https://wetter-badkoenig.de/einbetten/index.html&quot; style=&quot;width:100%;height:960px;border:0&quot; loading=&quot;lazy&quot; title=&quot;Live-Wetter Bad König&quot;&gt;&lt;/iframe&gt;
+&lt;script&gt;addEventListener(&quot;message&quot;,function(e){if(e.origin===&quot;https://wetter-badkoenig.de&quot;&amp;&amp;e.data&amp;&amp;e.data.wbkHoehe){document.getElementById(&quot;wbk-wetter&quot;).style.height=e.data.wbkHoehe+&quot;px&quot;}});&lt;/script&gt;</textarea></details>
+<script>
+(function(){var d=document.querySelector("#bdkngKarte details");d.addEventListener("toggle",function(){var v=document.getElementById("bdkngVor");if(d.open&&!v.firstChild){var f=document.createElement("iframe");f.src="https://wetter-badkoenig.de/einbetten/index.html";f.style.cssText="width:100%;height:960px;border:0;border-radius:12px";f.title="Vorschau BDKNG-Kasten";f.id="bdkngIf";v.appendChild(f)}})})();
+addEventListener("message",function(e){if(e.origin==="https://wetter-badkoenig.de"&&e.data&&e.data.wbkHoehe){var f=document.getElementById("bdkngIf");if(f)f.style.height=e.data.wbkHoehe+"px"}});
+function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=function(){document.getElementById("bdkngOk").textContent="✓ kopiert"};try{if(window.WcBruecke&&WcBruecke.kopieren){WcBruecke.kopieren(c);ok();return}}catch(x){}if(navigator.clipboard){navigator.clipboard.writeText(c).then(ok,function(){var a=document.getElementById("bdkngCode");a.parentNode.open=true;a.select();document.execCommand("copy");ok()})}else{var a=document.getElementById("bdkngCode");a.parentNode.open=true;a.select();document.execCommand("copy");ok()}}
+</script>
+</div>
 <div class="card">
 <h3 style="margin-top:0">🖥️ Website – Grundlagen</h3>
 <details open><summary>Allgemein</summary><ul>
@@ -2843,6 +2856,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>Wetterfunktionen: Karte „🤝 BDKNG-Kasten“</b> (04.12.2026, 23:10 Uhr): Kingman: „ja“. Neue Karte ganz oben in Wetterfunktionen: Knopf „Kasten öffnen“, „📋 Code für BDKNG kopieren“ (iframe + Höhen-Anpassung, in der App über die WC-Brücke), aufklappbare Live-Vorschau des Kastens und Code zum Ansehen.</li>
 <li><b>Einbett-Kasten für BDKNG (Kooperation)</b> (04.12.2026, 23:05 Uhr): Kingman: „mach daraus was Festes“. Neue Seite wetter-badkoenig.de/einbetten/ (nicht in Suchmaschinen): Live-Werte deiner Station (Temperatur, gefühlt, Wetterlage, Wind, Regen heute, Feuchte, Druck, Tiefst-/Höchstwert heute), kleine Vorhersage (vor 12 Uhr Heute + Heute Nacht, ab 12 Uhr Heute Nacht + Morgen; Nacht-Tiefstwert Bad König und Hinweise Glätte/Nebel/Frost aus der Odenwald-Einstufung in fb/daten.json) und das aktuelle Max-Video (ab 19 Uhr Abendvideo, sonst Morgenvideo; lädt erst beim Abspielen). Farbe BDKNG-Grün #1B4D2E, Link „Mehr auf wetter-badkoenig.de“. Meldet seine Höhe an die einbettende Seite (für automatische iframe-Höhe). Gedacht für den Platz „Live-Wetterstation“ auf bdkng.de/wetter.html. Noch nicht an BDKNG geschickt.</li>
 <li><b>Schneehöhen vom DWD im Odenwald</b> (04.12.2026, 21:52 Uhr): Kingman: „ok dann los“ (nur die Schneewerte kommen vom DWD, alles andere bleibt). Neu: dwd_schnee.py holt stündlich (Ablauf „DWD-Warnung (schnell)“) die Schneehöhe um 7 Uhr und den Neuschnee von 5 DWD-Stationen (Höchst-Annelsbach, Michelstadt, Grasellenbach-Hammelbach, Michelstadt-Vielbrunn, Oberzent-Beerfelden) → data/schnee.json. Nur wenn Schnee liegt (Wert höchstens 2 Tage alt): Startseite „Jetzt im Odenwald“ hellblauer Streifen „❄️ Schnee heute früh (DWD, 7 Uhr): Vielbrunn 7 cm · …“, Ortsseiten Kasten „❄️ Schneehöhe heute früh: x cm“ der nächsten DWD-Station (Höchst/Breuberg/Lützelbach → Annelsbach, Bad König/Michelstadt/Brombachtal → Michelstadt, Oberzent → Beerfelden, Mossautal/Reichelsheim → Hammelbach), Max im Morgenvideo (Teil Heute): „Laut Wetterdienst lagen heute früh in Vielbrunn 7 Zentimeter Schnee, in Beerfelden 5.“ Hinweis: DWD veröffentlicht die Werte zeitverzögert.</li>
 <li><b>AWEKAS-Test</b> (04.12.2026, 21:29 Uhr): Kingman hat seinen AWEKAS-API-Schlüssel als GitHub-Secret AWEKAS_KEY eingetragen; neuer Ablauf „AWEKAS-Test (von Hand)“. Ergebnis: Der Schlüssel liefert nur die eigene Station (Angabe einer anderen Station wird ignoriert) – für Robins Schneehöhe braucht es seinen Schlüssel. Auffällig: Die eigene Station hat bei AWEKAS den letzten Wert vom 18.11.2026 (9,7 °C) – sie sendet seitdem nicht mehr an AWEKAS. Datenfelder enthalten snowheight (Schneehöhe).</li>
