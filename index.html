@@ -2367,7 +2367,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>05.12.2026, 10:00 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>05.12.2026, 10:07 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2857,6 +2857,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>05.12.2026, 10:07 Uhr – Website, Text bei „Heute“:</b> Der Beschreibungstext unter dem Tagesbild nimmt jetzt wie die Kachel den Frühwert (z. B. „bei -1 bis 4 °C“). Die kommende Nacht steht als eigener Satz dahinter („In der kommenden Nacht bis -4 °C, Frostgefahr.“). Vorher stand dort fälschlich der Nachtwert als Tagesspanne. Max und Storys unverändert.</li>
 <li><b>Vorhersage „Heute“: Frühwert = Messwert der Station</b> (05.12.2026, 10:00 Uhr): Kingman: „ja“. Bei „Heute“ (Bad König-Kachel, Tagesansicht, Bad-König-Zeile/Karte im Odenwaldkreis) ist der Tiefstwert jetzt der tiefste gemessene Wert deiner Station von 0 bis 9 Uhr (ab 6 Uhr), statt des Modellwerts (zeigte 0° statt gemessener 2,2°). Andere Tage und Orte weiter aus der Vorhersage. Geprüft: Station Bad König 4° / 2°.</li>
 <li><b>Vorhersage: „Kommende Nacht“</b> (05.12.2026, 09:57 Uhr): Kingman: „schreib kommende Nacht, ist verständlicher“. Zeile in der Heute-Kachel jetzt „🌙 Kommende Nacht bis x°“ (vor 6 Uhr weiter „Diese Nacht“), im Odenwaldkreis-Text „Kommende Nacht Frost bis …“.</li>
 <li><b>Website-Vorhersage wie die großen Portale</b> (05.12.2026, 09:37 Uhr): Kingman: „nur die Website, Max und Stories nicht ändern“. Jede Tageskachel zeigt jetzt Höchstwert / Frühwert desselben Tages (tiefster Wert bis 9 Uhr = Nacht davor, wie DWD/WetterOnline). „Heute“ bekommt eine eigene Zeile „🌙 Heute Nacht bis x°“ (vor 6 Uhr „Diese Nacht“), „heute früh“ entfällt. Odenwaldkreis-Reiter: Tabelle und Karte ebenfalls Höchst / Frühwert; Text bei Heute „Heute Nacht Frost bis …“, bei den anderen Tagen „Früh Frost bis …“. Frost-Hinweis bei Heute bezieht sich weiter auf die kommende Nacht. Geprüft: Heute 4° / 2° + „Heute Nacht bis −4°“, Morgen 2° / −4°.</li>
