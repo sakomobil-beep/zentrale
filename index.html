@@ -2367,7 +2367,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>08.12.2026, 17:50 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>08.12.2026, 18:35 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2771,7 +2771,8 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <tr><td>von Hand, bei Bedarf</td><td>🧊 Glätte-Karte der 12 Gemeinden für die Nacht – als Bildbeitrag oder Story, Knöpfe unter Max › „🧊 Glätte-Karte“ <span class="tg">neu 01.12.</span></td><td>✋ von Hand</td></tr>
 <tr><td>1. des Monats 21 Uhr</td><td>Monatsrückblick mit Max (erstmals 01.12.2026; seit 01.12.2026 um 21 statt 17 Uhr)</td><td>automatisch</td></tr>
 <tr><td>30.12. 18 Uhr</td><td>Jahresrückblick mit Max</td><td>automatisch</td></tr>
-<tr><td>sofort, rund um die Uhr</td><td>DWD-Warnung Stufe 2: orange Warn-Story + Beitrag · Stufe 3/4: zuerst Unwetter-Story, dann Unwetter-Special mit Max · Stufe 1: nichts</td><td>automatisch</td></tr>
+<tr><td>sofort, rund um die Uhr</td><td>DWD-Warnung Stufe 2: orange Warn-Story + Beitrag · Stufe 3/4: Unwetter-Story + Unwetter-Warnbild (Beitrag) · Stufe 1: nichts</td><td>automatisch</td></tr>
+<tr><td>bei Stufe 3/4</td><td>Unwetter-Video mit Max: wird automatisch gebaut, Push-Nachricht, Posten per Knopf (Max › ⚠️ Unwetter) <span class="tg">neu 08.12.</span></td><td>✋ Selbstpost</td></tr>
 <tr><td>bei Bedarf</td><td>Frost-/Nebel-Hinweis und Sondermeldungen – per Knopf „🖼️ Als Bildbeitrag posten“ / „📱 Als Story posten“ <span class="tg">neu 01.12.</span>; Themenvideos „Max erklärt“ selbst teilen</td><td>✋ von Hand</td></tr>
 </table>
 <ul>
@@ -2866,6 +2867,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>08.12.2026, 18:35 Uhr – Unwetter-Video mit Max nur noch als Selbstpost, DWD-Muster Stufe 2–4:</b> Kingman: „wir lassen das Unwetter Video weg … behalten wir als Selbstpost“, Rückfragen: automatisch erstellen, Muster je Stufe. 1) Das Unwetter-Video (Stufe 3/4) wird weiter automatisch gebaut, aber <b>nicht mehr automatisch gepostet</b>; Push-Nachricht „Unwetter-Video liegt bereit“; unter 🎬 Max › ⚠️ Unwetter Karte „⚠️ Unwetter-Video mit Max“ mit Knopf „🎥 Jetzt als Video posten (Facebook, Instagram, Threads)“ (bis 24 Std. nach dem Erstellen, Rückmeldung am Knopf; Ablauf „Von Hand posten“, Typ unwettervideo). 2) Automatisch bleiben Story + Warnbild-Beitrag für alle DWD-Warnungen ab Stufe 2 (Facebook, Instagram, Threads); „Das Video mit Max folgt“ aus Story-, Beitrags- und Threads-Text entfernt, Fußzeile der Unwetterbilder jetzt „Live-Werte &amp; Radar online“ statt „Max erklärt alles im Video“; Warn-Titel im Nominativ („EXTREME ORKANBÖEN“). 3) ⚡ Sondermeldungen: neue Karte „Muster: So sehen DWD-Warnungen aus – Stufe 2 bis 4“ mit Bildbeitrag + Story + Text je Stufe (erfundene Warnungen, Programm muster_dwd.py, data/muster/dwd-*). Tabellen „So gehen Warnungen raus“ und Abläufe angepasst.</li>
 <li><b>08.12.2026, 17:50 Uhr – Website: Nacht-Glätte nur, wo es kalt genug ist:</b> Kingman: „3“. Glätte in der Nacht (Vorhersagetexte Bad König und Odenwald) nur noch, wenn der Nacht-Tiefstwert dort höchstens 1 °C beträgt (Tal bzw. Höhen, aus der gemeinsamen Einstufung), und mit Ortsangabe: „…, in der Nacht auf den Höhen kann es glatt sein!“. Ist es auch auf den Höhen zu mild, fällt der Zusatz weg (behebt „auch in der Nacht kann es glatt sein“ am Mittwoch bei 4 °C).</li>
 <li><b>08.12.2026, 16:38 Uhr – DWD MOSMIX in Einstufung und Vergleich + drei Korrekturen:</b> Kingman: „BITTE JA !“ (nach DWD-Abgleich: Website sah keinen Schnee in der Nacht, DWD warnt vor leichtem Schneefall und Glatteis). 1) Gemeinsame Einstufung (Website, Max, Tafel, Beiträge): zusätzlich die DWD-Punktvorhersage MOSMIX (Michelstadt K2507 fürs Tal, Michelstadt-Vielbrunn 10648 + Beerfelden K2667 für die Höhen); bei der Niederschlagsart (gefrierender Regen, Schnee, Schneeregen) hat MOSMIX Vorrang vor der Temperaturregel; sagt MOSMIX Schnee, die Modelle aber Regen → Schneeregen; fehlt MOSMIX, gilt die alte Regel. 2) Gefrierender Regen auch auf gefrorenem Boden: Regen bis ca. 1 °C, wenn es in den 6 Stunden davor im Tal −0,5 °C oder kälter war. 3) Amtliche DWD-Warnungen fließen ein: Glatteis-Warnung → im betroffenen Abschnitt „gefrierender Regen“ und „Achtung, DWD-Warnung: Glatteis durch gefrierenden Regen!“; Schneefall-Warnung → „Nachts leichter Schneefall möglich, vor allem auf den Höhen (DWD-Warnung)“, Max: „… davor warnt auch der Deutsche Wetterdienst“. 4) „Glatteis“ (Tal und Höhen) nur noch bei echtem gefrierendem Regen (Einstufung oder DWD-Warnung), sonst „überfrierende Nässe“ – behebt „auf den Höhen Glatteisgefahr“ in der Nacht zu Donnerstag. 5) Vergleich: MOSMIX als dritte Rechnung (Karte „📊 Vergleich Website vs. Max vs. DWD MOSMIX“, Datei data/vergleich-mosmix.json, 19:40 Uhr). Probevideo „Abend“ ausgelöst.</li>
 <li><b>08.12.2026, 15:25 Uhr – „Aktuell Odenwald“: Warnungen wie auf der Startseite:</b> Kingman: „Auf der Odenwald-Aktuell-Seite steht die Unwetterwarnung Stufe 3 nicht“ → Vorschau → „Genauso wollte ich das haben“. Statt der einfachen Kästen (nur gerade gültige Warnungen) jetzt die Box „Amtliche Warnungen für Odenwaldkreis“ mit denselben aufklappbaren Karten wie auf der Startseite: alle amtlichen Warnungen inkl. kommender (z. B. Vorabinformation ab morgen 7 Uhr), sortiert nach Stufe, aufgeklappt mit DWD-Text, Zeitraum und Gebiet; darunter Quelle und Stand. Aktualisiert sich mit den Warnungen der Startseite. Live geprüft.</li>
@@ -3262,6 +3264,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <li><b>Tafel HEUTE: Tiefstwert der kommenden Nacht</b> (05.12.2026, 00:45 Uhr): Im Morgenvideo zeigt die Tafel HEUTE als Tiefstwert die kommende Nacht (heute auf morgen), wie Website und Karten.</li>
 <li><b>Schneehöhe vom DWD im Morgenvideo</b> (04.12.2026, 21:52 Uhr): Liegt im Odenwald Schnee, sagt Max im Teil HEUTE z. B. „Laut Wetterdienst lagen heute früh in Vielbrunn 7 Zentimeter Schnee, in Beerfelden 5.“ (DWD-Stationen, 7 Uhr). Ohne Schnee kein Satz.</li>
 <li><b>BDKNG-Partnerhinweis am Schluss (nur Probevideo)</b> (05.12.2026, 20:28 Uhr): Vor der Verabschiedung im Morgen- und Abendvideo kann Max die Tafel „UNSER PARTNER“ (BDKNG-Logo, „Nachrichten aus Bad König“, bdkng.de) zeigen und einen wechselnden Satz sagen, z. B. „Die Nachrichten aus Bad König gibt es bei unserem Partner BDKNG.“ Bisher nur im Probevideo (Schalter bdkng), echte Videos unverändert bis zur Freigabe <span class="tg">neu 05.12.</span></li>
+<li><b>Unwetter-Video nur noch als Selbstpost</b> (08.12.2026, 18:35 Uhr): Max baut bei DWD-Stufe 3/4 weiter automatisch sein Warnvideo, es wird aber nicht mehr automatisch gepostet – Posten per Knopf unter Max › ⚠️ Unwetter. <span class="tg">neu 08.12.</span></li>
 <li><b>Niederschlagsart mit DWD MOSMIX + DWD-Warnungen</b> (08.12.2026, 16:38 Uhr): Max sagt gefrierenden Regen, Schnee und Schneeregen nach der Einstufung mit DWD MOSMIX (Vorrang vor der Temperaturregel), gefrierender Regen auch auf gefrorenem Boden; bei amtlicher Schneefallwarnung: „… leichter Schneefall möglich, vor allem auf den Höhen – davor warnt auch der Deutsche Wetterdienst“; „Glatteis“ nur bei echtem gefrierendem Regen, sonst „kann glatt sein“. <span class="tg">neu 08.12.</span></li>
 <li><b>Warnvideos: Handlungsempfehlungen</b> (08.12.2026, 14:55 Uhr): liest Max nicht mehr vor, sondern verweist auf dwd.de. <span class="tg">neu 08.12.</span></li>
 <li><b>Sendeplan</b> (08.12.2026, 09:10 Uhr): Morgenvideo täglich 7 Uhr (auch Sa/So), Abendvideo täglich 19 Uhr (auch sonntags) – der Wochenausblick am Sonntag ist gestrichen. <span class="tg">neu 08.12.</span></li>
@@ -3310,7 +3313,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <tr><td>💡 Wetterwissen</td><td>Mo–Fr 15 Uhr, ca. 45 Sek. im Wissenszimmer; nummerierte Folgen (Folge 1 am 15.11.2026)</td></tr>
 <tr><td>📅 Monatsrückblick</td><td>am 1. um 21 Uhr aus dem Studio: Monat in Zahlen, Temperaturkurve, Regen je Tag, Vergleich mit Klimamittel und Vorjahr, besondere Momente, Ausblick</td></tr>
 <tr><td>🎆 Jahresrückblick</td><td>30.12. 18 Uhr: Wetterjahr in Zahlen, Rekorde, Höhepunkte, Klimavergleich</td></tr>
-<tr><td>⚠️ Unwetter-Special</td><td>sofort bei DWD-Stufe 3/4, rund um die Uhr: reines Warnvideo (~50 Sek.: Warnung, Zeitraum, DWD-Beschreibung, DWD-Tipps, „Passt auf euch auf“); die Unwetter-Story geht vorab raus <span class="tg">neu 18.11.</span></td></tr>
+<tr><td>⚠️ Unwetter-Special</td><td>sofort bei DWD-Stufe 3/4, rund um die Uhr: reines Warnvideo (~50 Sek.: Warnung, Zeitraum, DWD-Beschreibung, DWD-Tipps, „Passt auf euch auf“); die Unwetter-Story geht vorab raus <span class="tg">neu 18.11.</span> · <b>seit 08.12.2026 nicht mehr automatisch gepostet</b> – Selbstpost per Knopf unter Max › ⚠️ Unwetter <span class="tg">neu 08.12.</span></td></tr>
 <tr><td>🎓 Max erklärt</td><td>lange Themenvideos im Querformat (El Niño, Polarwirbel, Vulkane, Sommer 2026), kein Autopost, auf der Themenseite eingebaut</td></tr>
 </table>
 <p style="margin:6px 0 0;opacity:.75"><small>Alle Videos lassen sich in der Zentrale neu erstellen (ohne Posten). Solche Probe-Videos werden nie gepostet, kommen nicht in die Videothek, sondern nach Google Drive „Wetterstation – Videos / Probevideos“; Wetterwissen-Proben am Wochenende verbrauchen kein Thema und keine Folgennummer <span class="tg">neu 18.11.</span></small></p>
@@ -3718,18 +3721,21 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
       <details class="card" id="fb_musterBox" style="margin-top:14px"><summary style="cursor:pointer;font-weight:700">🧪 Muster: So sehen Sondermeldungen aus (wird nicht gepostet)</summary>
         <p class="hint">Beispiele mit erfundenen DWD-Warnungen, erstellt mit demselben Programm wie die echten Meldungen. Normaler Frost kommt im Tagesbeitrag – als Sondermeldung nur <b>strenger</b> Frost.</p>
         <div id="fb_musterListe">wird geladen …</div></details>
+      <details class="card" id="fb_dwdMusterBox" style="margin-top:14px" open><summary style="cursor:pointer;font-weight:700">🟠🔴🟣 Muster: So sehen DWD-Warnungen aus – Stufe 2 bis 4 (wird nicht gepostet)</summary>
+        <p class="hint">Diese Bilder gehen bei einer amtlichen DWD-Warnung automatisch raus – als Story und als Bildbeitrag auf Facebook, Instagram und Threads. Beispiele mit erfundenen Warnungen, gebaut mit demselben Programm wie die echten. Stufe 1 wird nicht gepostet. Das Unwetter-Video mit Max (Stufe 3/4) postest du selbst unter Max › ⚠️ Unwetter.</p>
+        <div id="fb_dwdMuster">wird geladen …</div></details>
     </section>
 
     <section class="spalte" id="fbs_hand">
       <h2 class="sp">✋ Zum Selbst-Teilen <span class="apb man">✋ MANUELL POSTEN</span></h2>
       <div class="card fbinfo"><b>Wird nicht automatisch gepostet.</b> Hier liegt, was du bei Bedarf selbst teilst: der Frost-/Nebel-Hinweis (erscheint nur, wenn er dran ist) – seit 01.12.2026 direkt per Knopf als Bildbeitrag oder Story. Special-Videos, Unwetter-Specials und „Max erklärt“ haben eigene Menüpunkte.</div>
       <div id="fb_frostBox"></div>
-      <div class="card fbinfo" id="fb_uwsInfo"><b>🤖 Automatisch ab DWD-Stufe 3/4 (seit 15.11.2026).</b> Rund um die Uhr wird jede Minute geprüft (Cloudflare-Worker „dwd-wecker“, seit 18.11.2026; Reserve alle 15 Min.). Bei Stufe 3/4 geht zuerst die Unwetter-Story raus, das Video mit Max folgt; nicht Gepostetes wird nachgeholt, solange die Warnung gilt (bis 30 Min. vor Ende). Bei Stufe 2 (markantes Wetter) gehen eine orange Warn-Story und ein Beitrag raus, bei Stufe 1 nichts. Bei einer neuen Unwetterwarnung (Stufe 3) oder extremen Unwetterwarnung (Stufe 4) baut Max sofort ein reines Warnvideo mit Zeitraum, DWD-Beschreibung und den Verhaltenstipps des DWD; dazu kommt eine Unwetter-Story. Beides geht automatisch auf Facebook und Instagram. Probe ohne Posten: „Video neu erstellen“ → special-test.</div>
+      <div class="card fbinfo" id="fb_uwsInfo"><b>🤖 Automatisch: Story + Warnbild · ✋ Video mit Max als Selbstpost (seit 08.12.2026).</b> Rund um die Uhr wird jede Minute geprüft (Cloudflare-Worker „dwd-wecker“, seit 18.11.2026; Reserve alle 15 Min.). Bei Stufe 2 (markantes Wetter) gehen eine orange Warn-Story und ein Warnbild-Beitrag raus, bei Stufe 3/4 die Unwetter-Story und ein Unwetter-Warnbild als Beitrag (Facebook, Instagram, Threads); bei Stufe 1 nichts. Nicht Gepostetes wird nachgeholt, solange die Warnung gilt. Bei Stufe 3/4 baut Max zusätzlich ein Warnvideo (Zeitraum, DWD-Beschreibung, Hinweis auf die Handlungsempfehlungen unter dwd.de) – das wird <b>nicht</b> automatisch gepostet: Du bekommst eine Push-Nachricht und postest es unten per Knopf. Probe ohne Posten: „Video neu erstellen“ → special-test.</div>
       <div class="card fbinfo" id="fb_uwsTh"><b>So gehen Warnungen raus</b>
       <div style="overflow-x:auto"><table style="margin-top:6px"><tr style="opacity:.7"><td>Warnung</td><td><span class="pf fb">f</span> Facebook</td><td><span class="pf ig">ig</span> Instagram</td><td><span class="pf th" style="background:#111;color:#fff">@</span> Threads</td></tr>
         <tr><td>🟠 DWD-Warnung Stufe 2<br><small>sofort, rund um die Uhr</small></td><td>📸 Warn-Story + 🖼️ Beitrag (Warnbild)<span class="wzH" data-k="fb_warn2_story_zeit|warn2_post_zeit"></span></td><td>📸 Warn-Story + 🖼️ Beitrag (Warnbild)<span class="wzH" data-k="warn2_story_zeit|warn2_post_zeit"></span></td><td>🖼️ Bildpost (Warnbild)<span class="thH" data-k="warn2-post"></span></td></tr>
-        <tr><td>🔴 Unwetter Stufe 3/4<br><small>sofort</small></td><td>📸 Unwetter-Story<span class="wzH" data-k="fb_uw3_story_zeit"></span></td><td>📸 Unwetter-Story<span class="wzH" data-k="uw3_story_zeit"></span></td><td>🖼️ Bildpost<span class="thH" data-k="special-story"></span></td></tr>
-        <tr><td>⚠️ Unwetter-Special mit Max<br><small>bei Stufe 3/4, 6–22 Uhr</small></td><td>🎥 Video<span class="wzH" data-k="special_zeit"></span></td><td>🎥 Reel<span class="wzH" data-k="special_zeit"></span></td><td>🎥 Video<span class="thH" data-k="special"></span></td></tr>
+        <tr><td>🔴 Unwetter Stufe 3/4<br><small>sofort</small></td><td>📸 Unwetter-Story + 🖼️ Beitrag (Warnbild)<span class="wzH" data-k="fb_uw3_story_zeit|uw3_post_zeit"></span></td><td>📸 Unwetter-Story + 🖼️ Beitrag (Warnbild)<span class="wzH" data-k="uw3_story_zeit|uw3_post_zeit"></span></td><td>🖼️ Bildpost<span class="thH" data-k="special-story"></span></td></tr>
+        <tr><td>⚠️ Unwetter-Video mit Max<br><small>✋ Selbstpost (seit 08.12.2026), wird bei Stufe 3/4 gebaut</small></td><td>🎥 Video<span class="wzH" data-k="special_zeit"></span></td><td>🎥 Reel<span class="wzH" data-k="special_zeit"></span></td><td>🎥 Video<span class="thH" data-k="special"></span></td></tr>
         <tr><td>⚡ Sondermeldungen<br><small>zurzeit von Hand</small></td><td>🖼️ Beitrag<span class="wzH" data-k="sonder_zeit"></span></td><td>🖼️ Beitrag<span class="wzH" data-k="sonder_zeit"></span></td><td>🖼️ Bildpost</td></tr>
       </table></div></div>
       <div id="fb_specialBox"></div>
@@ -5111,8 +5117,14 @@ function tpLoad(){const _j=u=>fetch(u+'?v='+Date.now(),{cache:'no-store'}).then(
    $('thTab').innerHTML=TH.join('')}
   if(next){const m=Math.round((next.t-now)/6e4),h=Math.floor(m/60);$('tpNext').innerHTML='<b>Als Nächstes:</b> '+next.x.n+' – '+(next.o?'morgen':'heute')+' um '+next.x.h+':00 Uhr · in '+(h?h+' Std. ':'')+(m%60)+' Min.'}
   else $('tpNext').innerHTML='<b>Als Nächstes:</b> heute und morgen ist nichts mehr geplant.'})}
-function musterLoad(){const L=$('fb_musterListe');if(!L||L.dataset.ok)return;const W='https://wetter-badkoenig.de/data/muster/';
+function musterLoad(){dwdMusterLoad();const L=$('fb_musterListe');if(!L||L.dataset.ok)return;const W='https://wetter-badkoenig.de/data/muster/';
   fetch(W+'muster.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(a=>{L.dataset.ok=1;L.innerHTML=a.map(m=>'<div style="border-top:1px solid var(--line);padding:14px 0"><img src="'+W+m.bild+'" alt="Muster '+m.titel+'" style="width:100%;max-width:420px;display:block;border-radius:10px;margin-bottom:8px"><div style="min-width:0"><b>MUSTER · '+m.titel+'</b><pre style="white-space:pre-wrap;font-family:inherit;font-size:13px;margin:6px 0 0">'+m.text.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</pre></div></div>').join('')}).catch(()=>L.textContent='Muster nicht erreichbar.')}
+/* 08.12.2026 (Kingman): Muster der DWD-Warnbilder je Stufe 2–4 (Bildbeitrag + Story) */
+function dwdMusterLoad(){const L=$('fb_dwdMuster');if(!L||L.dataset.ok)return;const W='https://wetter-badkoenig.de/data/muster/',v='?v='+Date.now();
+  fetch(W+'dwd.json'+v,{cache:'no-store'}).then(r=>r.json()).then(a=>{L.dataset.ok=1;L.innerHTML=a.map(m=>'<div style="border-top:1px solid var(--line);padding:14px 0"><b>MUSTER · '+m.titel+'</b>'+
+    '<div style="display:flex;gap:10px;align-items:flex-start;margin:8px 0;flex-wrap:wrap"><figure style="margin:0;flex:0 1 230px"><img src="'+W+m.post+v+'" alt="Muster Bildbeitrag '+m.titel+'" style="width:100%;border-radius:10px;display:block"><figcaption style="font-size:12px;opacity:.7;margin-top:3px">🖼️ Bildbeitrag (4:5)</figcaption></figure>'+
+    '<figure style="margin:0;flex:0 1 150px"><img src="'+W+m.story+v+'" alt="Muster Story '+m.titel+'" style="width:100%;border-radius:10px;display:block"><figcaption style="font-size:12px;opacity:.7;margin-top:3px">📸 Story (9:16)</figcaption></figure></div>'+
+    '<pre style="white-space:pre-wrap;font-family:inherit;font-size:13px;margin:6px 0 0">'+m.text.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</pre></div>').join('')}).catch(()=>L.textContent='Muster nicht erreichbar.')}
 function wwLoad(){const W='https://wetter-badkoenig.de/fb/',v='?v='+Date.now();
   fetch(W+'wissen.json'+v,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
     $('wwTitel').textContent='💡 '+(j.folge?'Folge '+j.folge+': ':'')+j.titel;const d=new Date(j.erstellt);$('wwDatum').textContent='Erstellt '+d.toLocaleString('de-DE',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})+' Uhr · '+Math.round(j.dauer)+' Sek.';
@@ -5398,21 +5410,29 @@ function fbInit(){
   fetch('https://wetter-badkoenig.de/fb/wetter.json?v=' + v, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) { zeigeVideo('wetter', j); }).catch(function () {});
   // Wetter-Special (mittags/nachmittags bei neuer Warnung): eigene Karte, nur am selben Tag
   fetch('https://wetter-badkoenig.de/fb/special.json?v=' + v, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) {
-    if (j.datum !== heute) return;
+    if (!j.erstellt || Date.now() - new Date(j.erstellt).getTime() > 24 * 36e5) return;   /* 08.12.2026: bis 24 Std. zum Selbstposten */
     var src = 'https://wetter-badkoenig.de/fb/special.mp4?v=' + v, sb = null, c = document.createElement('div'); c.className = 'card';
-    c.innerHTML = '<div class="vhead sp">⚠️ Wetter-Special-Video · ' + Math.round(j.dauer) + ' Sek.</div><div class="datum"></div>' +
-      '<video controls playsinline preload="metadata"></video><div class="btns"><button class="prim teilen">📤 Special teilen</button>' +
+    c.innerHTML = '<div class="vhead sp">⚠️ Unwetter-Video mit Max · ' + Math.round(j.dauer) + ' Sek. <span class="apb man">✋ SELBSTPOST</span></div><div class="datum"></div>' +
+      '<video controls playsinline preload="metadata"></video>' +
+      '<button class="prim hpVid" style="width:100%;margin:8px 0 4px;background:#b91c1c">🎥 Jetzt als Video posten (Facebook, Instagram, Threads)</button><p class="hint hpSt">Wird nicht mehr automatisch gepostet – Story und Warnbild gehen automatisch raus. Das Video postest du hier selbst (bis 24 Std. nach dem Erstellen).</p>' +
+      '<div class="btns"><button class="prim teilen">📤 Special teilen</button>' +
       '<a class="btn sec" download="odenwald-wetter-special.mp4" style="grid-column:1 / -1">💾 Video speichern</a></div>';
     c.querySelector('video').src = src; c.querySelector('a').href = src;
     if (j.erstellt) setzeDatum(c.querySelector('.datum'), j.erstellt);
+    c.querySelector('.hpVid').onclick = function () { handPost('unwettervideo', 'post', '', '', this, c.querySelector('.hpSt')); };
+    if (window.hpWatch) hpWatch(c.querySelector('.hpVid'), 'special', 'post', 'hand-post.yml');
     fetch(src, { cache: 'no-store' }).then(function (r) { return r.blob(); }).then(function (b) { sb = b; }).catch(function () {});
-    c.querySelector('button').onclick = function () {
+    c.querySelector('.teilen').onclick = function () {
       if (sb && navigator.canShare) { var f = new File([sb], 'odenwald-wetter-special.mp4', { type: 'video/mp4' });
         if (navigator.canShare({ files: [f] })) { navigator.share({ files: [f] }).catch(function () {}); return; } }
       toast('Video bitte speichern und auf Facebook hochladen');
     };
     document.getElementById('fb_specialBox').appendChild(c);
   }).catch(function () {});
+  if (!document.getElementById('fb_uwvLeer')) { var lv = document.createElement('div'); lv.id = 'fb_uwvLeer'; lv.className = 'card ruhig';
+    lv.innerHTML = '🎥 <b>Unwetter-Video mit Max</b> <span class="apb man">✋ SELBSTPOST</span><br><small>Bei DWD-Stufe 3/4 baut Max automatisch ein Warnvideo. Es erscheint dann hier mit dem Knopf „Jetzt als Video posten“ (du bekommst eine Push-Nachricht). Zurzeit liegt keins vor.</small>';
+    document.getElementById('fb_specialBox').appendChild(lv);
+    setTimeout(function () { if (document.querySelector('#fb_specialBox .hpVid')) lv.remove(); }, 4000); }
   document.getElementById('fb_vTeilen').onclick = function () {
     var t = document.getElementById('fb_text').value;
     kopieren().finally(function () {
@@ -7142,10 +7162,10 @@ async function spielLaden(){
 </script>
 <script>
 /* Frost-Hinweis / Sondermeldung direkt posten (01.12.2026): startet hand-post.yml */
-window.handPost=async function(typ,art,text,sonderTyp,knopf,status){var tok=window.kzFbTok&&window.kzFbTok(),key=typ=='frost'?'frost':'sonder-'+(sonderTyp||''),L=window.hpZeile?window.hpZeile(knopf):status;
+window.handPost=async function(typ,art,text,sonderTyp,knopf,status){var tok=window.kzFbTok&&window.kzFbTok(),key=typ=='frost'?'frost':typ=='unwettervideo'?'special':'sonder-'+(sonderTyp||''),L=window.hpZeile?window.hpZeile(knopf):status;
  function zeig(t,c){L.textContent=t;L.style.display='';L.style.color=c||''}
  if(!tok){zeig('🔑 Noch kein GitHub-Schlüssel hinterlegt.');return}
- var was=(typ=='frost'?'Frost-Hinweis':'Sondermeldung')+(art=='story'?' als Story (Facebook + Instagram)':' als Bildbeitrag (Facebook, Instagram, Threads)');
+ var was=typ=='unwettervideo'?'Unwetter-Video mit Max als Video (Facebook, Instagram, Threads)':(typ=='frost'?'Frost-Hinweis':'Sondermeldung')+(art=='story'?' als Story (Facebook + Instagram)':' als Bildbeitrag (Facebook, Instagram, Threads)');
  if(!confirm(was+' jetzt posten?'+(typ=='frost'?'\n\nDer Frost wird vorher nochmal geprüft – ist er nicht sicher, wird nichts gepostet.':'')))return;
  knopf.disabled=true;zeig('⏳ Wird gestartet …','#2563eb');
  try{var r=await fetch('https://api.github.com/repos/sakomobil-beep/wetterstation/actions/workflows/hand-post.yml/dispatches',{method:'POST',headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json'},body:JSON.stringify({ref:'main',inputs:{typ:typ,art:art,sonder_typ:sonderTyp||'',text:art=='story'?'':(text||'')}})});
