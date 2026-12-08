@@ -2367,7 +2367,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>08.12.2026, 08:16 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>08.12.2026, 09:10 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2443,16 +2443,15 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 <tr><td><b>Technik</b></td><td>Ablauf „Glätte-Karte + Hitliste“ (glaette-karte.yml) → glaette_karte.py → data/glaette-karte.json, data/hitliste.json, fb/glaette.jpg; posten: fb_senden.py glaette; Merker „glaette“ in fb/gepostet.json.</td></tr>
 </tbody></table></details>
 <details class="card" id="ablCard"><summary><h3 style="display:inline;margin:0">⏰ Abläufe &amp; Weckrufe</h3> <small style="opacity:.65">– zum Aufklappen tippen</small></summary>
-    <p style="margin:4px 0 10px;opacity:.8">Was wann von allein läuft – damit du nicht im Code nachsehen musst. Alle Zeiten in Ortszeit (Stand 30.11.2026, 23:20 Uhr).</p>
+    <p style="margin:4px 0 10px;opacity:.8">Was wann von allein läuft – damit du nicht im Code nachsehen musst. Alle Zeiten in Ortszeit (Stand 08.12.2026, 08:55 Uhr).</p>
     <div class="ue-wrap"><table class="ue"><thead><tr><th>Zeit</th><th>Was passiert</th><th>Weckruf bei cron-job.org</th></tr></thead><tbody>
-      <tr><td>6:30</td><td>Vorhersage holen, Beitragstext, Morgen-Story und Morgenvideo bauen (Reserve-Video, falls der Neubau um 7/8 Uhr scheitert)</td><td>–</td></tr>
-      <tr><td>7:00 <small>Mo–Fr</small></td><td>Morgenvideo frisch bauen und posten + Morgen-Story „Heute Vormittag“ (FB + IG) <span class="tg">neu 05.12.</span></td><td>Wettervideo Facebook Weckruf · 7:02</td></tr>
-      <tr><td>8:00 <small>Sa/So</small></td><td>Morgenvideo frisch bauen und posten + Morgen-Story „Heute Vormittag“ (FB + IG) <span class="tg">neu 05.12.</span></td><td>Wochenende Morgen Weckruf · 8:02</td></tr>
+      <tr><td>6:30</td><td>Vorhersage holen, Beitragstext, Morgen-Story und Morgenvideo bauen (Reserve-Video, falls der Neubau um 7 Uhr scheitert)</td><td>–</td></tr>
+      <tr><td>7:00 <small>täglich</small></td><td>Morgenvideo frisch bauen und posten + Morgen-Story „Heute Vormittag“ (FB + IG) <span class="tg">neu 05.12.</span></td><td>Wettervideo Facebook Weckruf · 7:02 (seit 08.12.2026 auch Sa/So; GitHub-Rückfall 7:20 täglich) <span class="tg">neu 08.12.</span></td></tr>
+      <!-- 08.12.2026: Wochenende jetzt auch 7 Uhr (vorher Sa/So 8 Uhr, Weckruf „Wochenende Morgen“ 8:02) -->
       <tr><td>12:00</td><td>Mittagskarte (Rest des Tages) + Mittags-Story „Jetzt im Odenwald“ (Messwerte, Regen-Radar, Feierabend-Wetter) bauen und posten; Special-Video bei neuer DWD-Warnung (Unwetter Stufe 3/4 kommt sofort, siehe unten)</td><td>Mittag Weckruf · 12:02</td></tr>
       <tr><td>14:30 <small>Mo–Fr</small></td><td>Folge „Wetterwissen mit Max“ bauen</td><td>Wetterwissen Bau Weckruf · 14:02</td></tr>
       <tr><td>15:00 <small>Mo–Fr</small></td><td>„Wetterwissen mit Max“ posten (FB + IG); außerdem Special-Video, falls eine neue Warnung dazukommt</td><td>Wetterwissen Post Weckruf · 15:02</td></tr>
-      <tr><td>19:00 <small>Mo–Sa</small></td><td>Abendvideo aus dem Studio + Abend-Story bauen und posten</td><td>Abend Weckruf · 19:02</td></tr>
-      <tr><td>20:00 <small>So</small></td><td>Wochenausblick mit Max aus dem Studio + Abend-Story (Wetter für Montag)</td><td>Sonntag Wochenausblick Weckruf · 20:02</td></tr>
+      <tr><td>19:00 <small>täglich</small></td><td>Abendvideo aus dem Studio + Abend-Story bauen und posten – seit 08.12.2026 auch sonntags (Wochenausblick gestrichen) <span class="tg">neu 08.12.</span></td><td>Abend Weckruf · 19:02 (GitHub-Rückfall 19:20 täglich)</td></tr>
       <tr><td>sofort <small>rund um die Uhr</small></td><td><b>DWD-Warnungen (seit 18.11.2026 eigener Ablauf „DWD-Warnung (schnell)“):</b> Der Cloudflare-Worker „dwd-wecker“ prüft den DWD <b>jede Minute</b> und weckt den Ablauf sofort bei einer neuen Warnung (Ziel: 2–4 Min. bis Facebook/Instagram), solange eine Warnung gilt zusätzlich alle 10 Min.; außerdem <b>jede Stunde zur Minute 7</b> ein kurzer Lebenszeichen-Lauf, damit „zuletzt geprüft“ nie älter als 1 Std. ist <span class="tg">neu 30.11.</span>. Stufe 2: orange Warn-Story + Beitrag (FB + IG). Stufe 3/4: <b>zuerst die Unwetter-Story</b>, danach das Unwetter-Special mit Max. Erledigt erst, wenn wirklich gepostet – bis dahin neuer Versuch, solange die Warnung gilt (bis 30 Min. vor Ende). Reserve ohne Cloudflare: GitHub alle 15 Min (:07/:22/:37/:52). Eigene Warteschlange „dwd-warnung“, nur dieser Ablauf postet Warnungen; dazu der DWD-Warn-Push aufs Handy.</td><td>– (Cloudflare-Worker, jede Minute)</td></tr>
       <tr><td>stündlich rund um die Uhr <small>(Minute 7)</small></td><td>🧊 Glätte-Karte der 12 Gemeinden berechnen (Website + Vorschau) im Ablauf „DWD-Warnung (schnell)“ – <b>gepostet wird nur von Hand</b> (Max › 🧊 Glätte-Karte); in den Postzeit-Schutzfenstern ausgelassen <span class="tg">neu 01.12.</span></td><td>Cloudflare-Wecker</td></tr>
       <tr><td>abends 18–22 Uhr <small>(Minute 7, 1×/Tag)</small></td><td>🔔 Push „Heute lohnt sich ein Selbst-Post“, wenn die Glätte-Karte Gelb/Rot zeigt oder Frost morgen früh sicher ist – Antippen öffnet die passende WC-Seite <span class="tg">neu 01.12.</span></td><td>Cloudflare-Wecker</td></tr>
@@ -2480,7 +2479,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <div class="card" style="margin:0"><small style="color:var(--mut)">Letzter Post</small><div id="thLetzt" style="font-size:16px;font-weight:700">–</div></div>
 </div>
 <div class="card" style="max-width:760px;overflow-x:auto"><h3 style="margin-top:0">Was geht wie auf Threads?</h3>
-<table class="thT" style="width:100%;border-collapse:collapse;font-size:14px"><tr style="opacity:.7"><td>Beitrag</td><td>Auf Threads als</td><td>Wann</td><td>Heute</td></tr><tr><td>☀️ Morgenvideo mit Max</td><td>🎬 Video</td><td>mit Facebook/Instagram, Mo–Fr 7 Uhr, Sa/So 8 Uhr</td><td class="thH" data-k="wetter">–</td></tr><tr><td>📸 Morgen-Story</td><td>🖼️ Bildpost (Threads hat keine Stories)</td><td>mit dem Morgenvideo</td><td class="thH" data-k="story">–</td></tr><tr><td>🗺️ Mittagskarte</td><td>🖼️ Bildpost</td><td>12 Uhr</td><td class="thH" data-k="mittag">–</td></tr><tr><td>📸 Mittags-Story</td><td>– geht nicht auf Threads (die Mittagskarte kommt dort schon)</td><td>–</td><td class="thH" data-k="">–</td></tr><tr><td>💡 Wetterwissen mit Max</td><td>🎬 Video</td><td>Mo–Fr 15 Uhr, wenn gepostet</td><td class="thH" data-k="wissen">–</td></tr><tr><td>🎙️ Abendvideo mit Max</td><td>🎬 Video</td><td>Mo–Sa 19 Uhr</td><td class="thH" data-k="abendvideo">–</td></tr><tr><td>🌙 Abend-Story</td><td>🖼️ Bildpost</td><td>mit dem Abendvideo</td><td class="thH" data-k="abendstory">–</td></tr><tr><td>📅 Wochenausblick mit Max</td><td>🎬 Video</td><td>So 20 Uhr</td><td class="thH" data-k="woche">–</td></tr><tr><td>🟠 DWD-Warnung Stufe 2</td><td>🖼️ Bildpost (Warnbild)</td><td>sofort, rund um die Uhr</td><td class="thH" data-k="warn2-post">–</td></tr><tr><td>🔴 Unwetter-Story Stufe 3/4</td><td>🖼️ Bildpost</td><td>sofort, rund um die Uhr (neu 19.11.)</td><td class="thH" data-k="special-story">–</td></tr><tr><td>⚠️ Unwetter-Special mit Max</td><td>🎬 Video</td><td>bei Stufe 3/4, 6–22 Uhr</td><td class="thH" data-k="special">–</td></tr><tr><td>⚡ Sondermeldungen</td><td>🖼️ Bildpost</td><td>nur wenn gepostet (zurzeit von Hand)</td><td class="thH" data-k="">–</td></tr><tr><td>📆 Monats-/🎆 Jahresrückblick</td><td>🎬 Video</td><td>1. des Monats 17 Uhr / 30.12. 18 Uhr</td><td class="thH" data-k="monat">–</td></tr><tr><td>🎓 Themenvideos, ✋ Selbst-Teilen</td><td>– nur wenn du selbst postest</td><td>–</td><td class="thH" data-k="">–</td></tr></table></div>
+<table class="thT" style="width:100%;border-collapse:collapse;font-size:14px"><tr style="opacity:.7"><td>Beitrag</td><td>Auf Threads als</td><td>Wann</td><td>Heute</td></tr><tr><td>☀️ Morgenvideo mit Max</td><td>🎬 Video</td><td>mit Facebook/Instagram, täglich 7 Uhr</td><td class="thH" data-k="wetter">–</td></tr><tr><td>📸 Morgen-Story</td><td>🖼️ Bildpost (Threads hat keine Stories)</td><td>mit dem Morgenvideo</td><td class="thH" data-k="story">–</td></tr><tr><td>🗺️ Mittagskarte</td><td>🖼️ Bildpost</td><td>12 Uhr</td><td class="thH" data-k="mittag">–</td></tr><tr><td>📸 Mittags-Story</td><td>– geht nicht auf Threads (die Mittagskarte kommt dort schon)</td><td>–</td><td class="thH" data-k="">–</td></tr><tr><td>💡 Wetterwissen mit Max</td><td>🎬 Video</td><td>Mo–Fr 15 Uhr, wenn gepostet</td><td class="thH" data-k="wissen">–</td></tr><tr><td>🎙️ Abendvideo mit Max</td><td>🎬 Video</td><td>täglich 19 Uhr</td><td class="thH" data-k="abendvideo">–</td></tr><tr><td>🌙 Abend-Story</td><td>🖼️ Bildpost</td><td>mit dem Abendvideo</td><td class="thH" data-k="abendstory">–</td></tr><tr><td>🟠 DWD-Warnung Stufe 2</td><td>🖼️ Bildpost (Warnbild)</td><td>sofort, rund um die Uhr</td><td class="thH" data-k="warn2-post">–</td></tr><tr><td>🔴 Unwetter-Story Stufe 3/4</td><td>🖼️ Bildpost</td><td>sofort, rund um die Uhr (neu 19.11.)</td><td class="thH" data-k="special-story">–</td></tr><tr><td>⚠️ Unwetter-Special mit Max</td><td>🎬 Video</td><td>bei Stufe 3/4, 6–22 Uhr</td><td class="thH" data-k="special">–</td></tr><tr><td>⚡ Sondermeldungen</td><td>🖼️ Bildpost</td><td>nur wenn gepostet (zurzeit von Hand)</td><td class="thH" data-k="">–</td></tr><tr><td>📆 Monats-/🎆 Jahresrückblick</td><td>🎬 Video</td><td>1. des Monats 17 Uhr / 30.12. 18 Uhr</td><td class="thH" data-k="monat">–</td></tr><tr><td>🎓 Themenvideos, ✋ Selbst-Teilen</td><td>– nur wenn du selbst postest</td><td>–</td><td class="thH" data-k="">–</td></tr></table></div>
 <div class="card" style="max-width:760px"><h3 style="margin-top:0">🧵 Beitrag auf Threads nachreichen</h3>
 <p style="color:var(--mut);font-size:13px;margin-top:-4px">Postet einen schon erschienenen Beitrag nachträglich auf Threads (Ablauf „Threads nachreichen (von Hand)“).</p>
 <select id="thWahl" style="width:100%;padding:8px;border-radius:8px"><option value="mittag.jpg|mittag.json">🗺️ Mittagskarte von heute</option><option value="warn2-post.jpg|warn2.json">🟠 Letzte DWD-Warnung (Warnbild)</option></select>
@@ -2513,7 +2512,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 
 🌦️ Wetter für den GANZEN Odenwald – von Michelstadt bis Beerfelden, von Erbach bis Breuberg – von unserer eigenen Wetterstation.
 
-📅 Bis zu 6 Beiträge am Tag: Morgenvideo, Stories, Mittagskarte, Wetterwissen, Abendvideo, Wochenausblick – und Unwetter-Warnungen sofort, Tag und Nacht.
+📅 Bis zu 6 Beiträge am Tag: Morgenvideo, Stories, Mittagskarte, Wetterwissen, Abendvideo – und Unwetter-Warnungen sofort, Tag und Nacht.
 
 👉 Jetzt folgen auf Facebook, Instagram und Threads – dann habt ihr immer das aktuelle Wetter!
 📊 Live-Werte: https://wetter-badkoenig.de
@@ -2754,11 +2753,10 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <h3 style="margin-top:0">📱 Facebook &amp; Instagram</h3>
 <p style="margin:0 0 6px;opacity:.8">Seite „Private Wetterstation Bad König“, Instagram @wetterstation_badkoenig. Alles mit „automatisch“ geht auf beide.</p>
 <table><tr><th>Wann</th><th>Was</th><th>Wie</th></tr>
-<tr><td>Mo–Fr 7 Uhr, Sa/So 8 Uhr</td><td>Morgenvideo mit Max + Morgen-Story</td><td>automatisch</td></tr>
+<tr><td>täglich 7 Uhr</td><td>Morgenvideo mit Max + Morgen-Story (seit 08.12.2026 auch Sa/So um 7 statt 8 Uhr) <span class="tg">neu 08.12.</span></td><td>automatisch</td></tr>
 <tr><td>12 Uhr</td><td>Mittagskarte „Nachmittag im Odenwaldkreis“ + Mittags-Story „Jetzt im Odenwald“</td><td>automatisch</td></tr>
 <tr><td>Mo–Fr 15 Uhr</td><td>Wetterwissen mit Max</td><td>automatisch</td></tr>
-<tr><td>Mo–Sa 19 Uhr</td><td>Abendvideo aus dem Studio + Abend-Story</td><td>automatisch</td></tr>
-<tr><td>So 20 Uhr</td><td>Wochenausblick + Abend-Story (Wetter für Montag)</td><td>automatisch</td></tr>
+<tr><td>täglich 19 Uhr</td><td>Abendvideo aus dem Studio + Abend-Story (seit 08.12.2026 auch sonntags – Wochenausblick gestrichen) <span class="tg">neu 08.12.</span></td><td>automatisch</td></tr>
 <tr><td>von Hand, bei Bedarf</td><td>🧊 Glätte-Karte der 12 Gemeinden für die Nacht – als Bildbeitrag oder Story, Knöpfe unter Max › „🧊 Glätte-Karte“ <span class="tg">neu 01.12.</span></td><td>✋ von Hand</td></tr>
 <tr><td>1. des Monats 21 Uhr</td><td>Monatsrückblick mit Max (erstmals 01.12.2026; seit 01.12.2026 um 21 statt 17 Uhr)</td><td>automatisch</td></tr>
 <tr><td>30.12. 18 Uhr</td><td>Jahresrückblick mit Max</td><td>automatisch</td></tr>
@@ -2767,14 +2765,14 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 </table>
 <ul>
 <li><b>📤 Selbst posten (Wetter Control)</b>: Bilder, Stories und Videos von heute von Hand auf Facebook, Instagram und Threads nachreichen – mit Anzeige, wo schon gepostet wurde; Ablauf nachreichen.yml <span class="tg">neu 04.12.</span></li>
-<li><b>Postzeit-Schutz</b> <span class="tg">neu 01.12.</span>: Von 10 Min. vor bis 15 Min. nach jeder Postzeit (Mo–Fr 7, Sa/So 8, 12, Mo–Fr 15, Mo–Sa 19, So 20 Uhr, am 1. 21:07, am 30.12. 18 Uhr) fragt jeder Knopf im WC, der einen Ablauf startet, nach: „⏳ Automatisch danach starten“ (Seite darf zu), „Jetzt trotzdem“ oder „Abbrechen“. Der stündliche Glätte-Lauf speichert in diesen Fenstern nichts. Grund: Speichern während einer Postzeit kann das Veröffentlichen der Website abbrechen (Mittagskarte 01.12.)</li>
+<li><b>Postzeit-Schutz</b> <span class="tg">neu 01.12.</span>: Von 10 Min. vor bis 15 Min. nach jeder Postzeit (täglich 7, 12, Mo–Fr 15, täglich 19 Uhr, am 1. 21:07, am 30.12. 18 Uhr) fragt jeder Knopf im WC, der einen Ablauf startet, nach: „⏳ Automatisch danach starten“ (Seite darf zu), „Jetzt trotzdem“ oder „Abbrechen“. Der stündliche Glätte-Lauf speichert in diesen Fenstern nichts. Grund: Speichern während einer Postzeit kann das Veröffentlichen der Website abbrechen (Mittagskarte 01.12.)</li>
 <li><b>Rückmeldung an den Selbst-Post-Knöpfen</b> <span class="tg">neu 01.12.</span>: Unter Glätte-Karte, Frost-Hinweis und Sondermeldung steht, was passiert – wird gestartet · startet automatisch um … · läuft … · ✅ gepostet um … auf Facebook, Instagram, Threads · ❌ nicht gepostet mit Grund. Heute schon Gepostetes ist ausgegraut; Story nur auf einer Plattform → Hinweis, nochmal drücken postet den Rest</li>
 <li><b>Abend-Push „Heute lohnt sich ein Selbst-Post“</b> <span class="tg">neu 01.12.</span>: zwischen 18 und 22 Uhr höchstens einmal, wenn die Glätte-Karte Gelb/Rot zeigt oder Frost morgen früh sicher ist; Antippen öffnet direkt Max › Glätte-Karte bzw. Zum Selbst-Posten</li>
 <li><b>DWD-Warnungen schnell</b> <span class="tg">neu 18.11.</span>: Cloudflare-Worker „dwd-wecker“ prüft den DWD jede Minute und weckt bei neuer Warnung sofort den Ablauf „DWD-Warnung (schnell)“ (Ziel: 2–4 Min. bis Facebook/Instagram); Reserve über GitHub alle 15 Min. Eine Warnung gilt erst nach dem Posten als erledigt – bis dahin neuer Versuch, solange sie gilt (bis 30 Min. vor Ende). Jede Warnart nur einmal, nur Neues oder eine Hochstufung wird gepostet</li>
 <li>Gepostet wird direkt über die Meta-App „Wetter Bad König Autopost“; Instagram mit festem Hashtag-Block; Make.com gestoppt als Reserve</li>
 <li><b>Threads</b> <span class="tg">neu 19.11.</span>: alle automatischen Feed-Beiträge (Morgenvideo, Mittagskarte, Wetterwissen, Abendvideo, Wochenausblick, Monats-/Jahresrückblick, Unwetter-Specials) gehen zusätzlich auf Threads, Warn-Stories (DWD-Stufe 2) sowie Morgen- und Abend-Story dort als Bildbeitrag (Threads kennt keine Stories); Text ohne Hashtags, max. 500 Zeichen, mit Link. Aktiv seit 19.11.2026 (Meta-App „Wetter Bad König Threads“ im Business-Portfolio ibadkn33, Profil wetterstation_badkoenig als Threads-Tester); Schlüssel wird montags nachts verlängert (Push bei Problemen); Ablauf „Threads-Schlüssel prüfen (ohne Posten)“ zum Testen</li>
 <li>Schutz gegen Doppelposts: Merkzettel fb/gepostet.json wird vor jedem Post frisch geprüft und notfalls über die GitHub-Schnittstelle gesichert</li>
-<li>Probe-Videos („Video neu erstellen (ohne Posten)“) werden nie gepostet; Abendvideo und Abend-Story müssen am Abend gebaut sein, der Wochenausblick ab 19 Uhr; Wetterwissen nie am Wochenende <span class="tg">neu 18.11.</span></li>
+<li>Probe-Videos („Video neu erstellen (ohne Posten)“) werden nie gepostet; Abendvideo und Abend-Story müssen am Abend gebaut sein, Wetterwissen nie am Wochenende <span class="tg">neu 18.11.</span></li>
 <li>Jahresrückblick nur einmal pro Jahr; Unwetter-Special höchstens 3 Stunden alt <span class="tg">neu 18.11.</span></li>
 <li>Ausfallsicherheit: Datenabruf bis zu 5 Versuche, danach Open-Meteo-Reserve (morgens bis 6 h, sonst bis 2 h alt); scheitert der frische Morgenbau, geht das 6:30-Uhr-Video raus</li>
 <li>Google Drive: jedes gepostete Video und Bild mit Beitragstext unter „Wetterstation – Videos“ bzw. „– Bilder“ / Art / Datum Uhrzeit; Probe-Videos unter „Wetterstation – Videos / Probevideos“ <span class="tg">neu 18.11.</span></li>
@@ -2857,6 +2855,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>08.12.2026, 09:10 Uhr – Wochenausblick gestrichen, sonntags normales Abendvideo; Morgenvideo auch am Wochenende um 7 Uhr:</b> Kingman: „Den Wochenausblick am Sonntag streichen wir … normaler Abendausblick, Uhrzeit wie an den anderen Tagen“ und „am Wochenende das Morgenvideo an dieselbe Uhrzeit wie unter der Woche angleichen“. Umgesetzt: Ablauf facebook-post.yml (Abendvideo täglich 19 Uhr inkl. Sonntag, Wochenausblick-Schritt und -Posten entfernt; Morgenvideo täglich 7 Uhr, GitHub-Rückfall 7:20/19:20 täglich), fb_senden (Abendvideo sonntags erlaubt, Morgenvideo/Story Sa/So ab 7 Uhr), Postzeit-Schutzfenster (sperrzeit.py und WC), Wochenbericht (Abendvideo an 7 Tagen erwartet, kein Wochenausblick), Max im Morgenvideo sonntags „heute Abend um 19 Uhr im Abendausblick“, Probe-Knopf ohne „woche“, Vorstellungsbild/-videos (Zeiten), Website-Texte (Videothek, Trefferquote). WC: Abläufe &amp; Weckrufe, Postplan, Threads-Tabelle, Tagespläne (ab Sa 12.12. Morgen 7 Uhr, ab So 13.12. Abendvideo statt Wochenausblick; frühere Tage bleiben, wie sie waren), Übersicht der Beiträge, Wochenausblick-Bereich ausgeblendet, Selbst-Post-Listen ohne Wochenausblick. Offen bei cron-job.org (Kingmans Konto): Weckrufe „Wettervideo Facebook“ 7:02 und „Abend“ 19:02 auf alle 7 Tage stellen, „Wochenende Morgen“ 8:02 und „Sonntag Wochenausblick“ 20:02 abschalten – bis dahin übernehmen die GitHub-Rückfallzeiten (7:20 bzw. 19:20).</li>
 <li><b>08.12.2026, 08:45 Uhr – Automatische Plausibilitätsprüfung der Vorhersagetexte + Glätte in der Nacht:</b> Kingman: „Ja, und baue einen Algorithmus ein, dass das immer automatisch passiert … dass immer ein plausibler Text dabeisteht“. 1) Die Website lädt jetzt auch die gemeinsame Glätte-Einstufung (dieselbe wie Max und die Glätte-Karte) und nennt im Nacht-Satz die Art: „Glätte durch überfrierende Nässe / Reif möglich“, „Schneeglätte möglich“, „Glatteisgefahr“, ggf. „auf den Höhen …“ (Bad König und Kreis; im Kreis ersetzt das das pauschale „Glätte möglich“). 2) Neue Prüfung plausibel(), die jeden Vorhersagetext (Bad König und Kreis, alle Tage) bei jedem Aufruf automatisch kontrolliert: Glätte/Frost nur einmal (bei „Achtung“-Warnung werden die übrigen Hinweise gestrichen, die Nacht wird dort mitgenannt: „… Glatteisgefahr, auch in der Nacht kann es glatt sein!“), Schneeregen nur bis 2 °C und Schnee nur bis 1 °C laut Temperatur im selben Abschnitt (sonst „zeitweise Regen“), „Frost bis“ nur bei Werten unter 0 °C, Schnee auf den Höhen nur einmal, keine doppelten Sätze. Im Browser geprüft.</li>
 <li><b>08.12.2026, 08:25 Uhr – Vorhersagetexte Bad König und Odenwaldkreis auf Plausibilität geprüft:</b> Kingman: „mehrere Warnungen von demselben Thema“. Gefunden und behoben: Bad König heute dreimal Glätte/Frost („gefrierender Regen (Glatteisgefahr)“, „Achtung: … Glatteisgefahr!“, „Frostgefahr.“) – jetzt Abschnitt nur „gefrierender Regen“, die Warnung einmal am Ende, „Frostgefahr“ entfällt dann. Kreis heute ebenso dreifach (Abschnitt, Nacht „Glätte möglich“, Achtung-Satz) – jetzt ein Satz: „Achtung: Gefrierender Regen – Glatteisgefahr, auch in der Nacht kann es glatt bleiben!“. Kreis Mittwoch „sonst verbreitet Regen und Schneeregen“ obwohl nur morgens → „sonst verbreitet Regen, am Morgen auch Schneeregen“. Sonntag „Auf den Höhen als Schnee“ und Montag „Regen und Schneeregen“ bei 4–5 °C unplausibel – Schneeregen nur noch, wenn es im Abschnitt höchstens 2 °C hat (Server: nur mit Temperaturwert), Höhen-Schnee nur, wenn es im Tal tagsüber auf 3 °C oder weniger geht. Im Browser geprüft.</li>
 <li><b>08.12.2026, 07:40 Uhr – Max wiederholt sich nicht mehr übers ganze Video:</b> Kingman: „Er plappert heute früh oft dasselbe“ → „ok“. Im Morgenvideo kam die Glätte fünfmal vor. Neue Kontrolle über das ganze Video (vorher nur je Abschnitt): Glätte höchstens zweimal je Tag (Warnsätze mit „Achtung/Ganz wichtig“, „Kurz gesagt“ und der DWD-Hinweis bleiben immer); der Fahr-Tipp beim DWD-Hinweis („Also: vorsichtig fahren …“) entfällt, wenn später die ausführliche Glatteis-Warnung kommt; „auf den Höhen“ höchstens dreimal; gleiche Sätze nur einmal. Ausflugs-Satz bei Winterwarnung ohne „glatt“: „Wer heute nicht fahren muss, lässt das Auto stehen – der Ausflug kann warten.“ Probevideos Morgen und Abend erstellt, ohne Posten.</li>
@@ -3243,6 +3242,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <li><b>Tafel HEUTE: Tiefstwert der kommenden Nacht</b> (05.12.2026, 00:45 Uhr): Im Morgenvideo zeigt die Tafel HEUTE als Tiefstwert die kommende Nacht (heute auf morgen), wie Website und Karten.</li>
 <li><b>Schneehöhe vom DWD im Morgenvideo</b> (04.12.2026, 21:52 Uhr): Liegt im Odenwald Schnee, sagt Max im Teil HEUTE z. B. „Laut Wetterdienst lagen heute früh in Vielbrunn 7 Zentimeter Schnee, in Beerfelden 5.“ (DWD-Stationen, 7 Uhr). Ohne Schnee kein Satz.</li>
 <li><b>BDKNG-Partnerhinweis am Schluss (nur Probevideo)</b> (05.12.2026, 20:28 Uhr): Vor der Verabschiedung im Morgen- und Abendvideo kann Max die Tafel „UNSER PARTNER“ (BDKNG-Logo, „Nachrichten aus Bad König“, bdkng.de) zeigen und einen wechselnden Satz sagen, z. B. „Die Nachrichten aus Bad König gibt es bei unserem Partner BDKNG.“ Bisher nur im Probevideo (Schalter bdkng), echte Videos unverändert bis zur Freigabe <span class="tg">neu 05.12.</span></li>
+<li><b>Sendeplan</b> (08.12.2026, 09:10 Uhr): Morgenvideo täglich 7 Uhr (auch Sa/So), Abendvideo täglich 19 Uhr (auch sonntags) – der Wochenausblick am Sonntag ist gestrichen. <span class="tg">neu 08.12.</span></li>
 <li><b>Keine Wiederholungen im ganzen Video</b> (08.12.2026, 07:40 Uhr): Glätte höchstens zweimal je Tag, kein doppelter Fahr-Tipp, „auf den Höhen“ höchstens dreimal, gleiche Sätze nur einmal; Schnee nur dort, wo die Einstufung ihn sieht („nur auf den Höhen … in den Tälern Regen“). <span class="tg">neu 08.12.</span></li>
 <li><b>Spricht homogen</b> (07.12.2026, 23:05 Uhr): feste Reihenfolge (Tag – Wind – Nacht – Glätte/Nebel – Höhen – Tipp), keine Doppelungen, höchstens zwei Zusätze, sparsam mit Zahlen, verbundene Satzanfänge, kein lockerer Tipp nach ernster Lage, eigene Selbstkontrolle gegen Wiederholungen. <span class="tg">neu 07.12.</span></li>
 <li><b>Mehr Wetterwörter, Teil 2</b> (07.12.2026, 22:45 Uhr): gefrierender Nebel mit Raureif, Temperatursturz/kräftiger Anstieg (ab 6 Grad), „der erste Frost / Eistag / Schnee im Tal in diesem Herbst bzw. Winter“. <span class="tg">neu 07.12.</span></li>
@@ -3282,9 +3282,9 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <div class="card">
 <h3 style="margin-top:0">📼 Video-Arten</h3>
 <table><tr><th>Video</th><th>Wann / Inhalt</th></tr>
-<tr><td>☀️ Morgenvideo</td><td>Mo–Fr 7 Uhr, Sa/So 8 Uhr aus dem <b>Morgenmagazin-Studio</b> <span class="tg">neu 19.11.</span>: dunkelgraue Rückwand mit weißen Lichtleisten, große LED-Wand mit deinen gemalten Odenwald-Bildern passend zum Wetter (Regen, Schnee, Nebel, Sturm nur auf der Wand), Wetterhinweise ebenfalls auf der LED-Wand, Logo „GUTEN MORGEN, ODENWALD!“, Stehtisch Holz + Blau „ODENWALD AM MORGEN“ mit Kaffee. Max kommt herein und steht am Tisch, kein Umziehen nach Wetter; Outfit wechselt täglich (Max-Jacke, Moderator-Sakko, Studio-Polo „GMO“, Wochenhemd). Weihnachten 23.11.–27.12.: Lichterkette, Baum, Tannengirlande, Adventskranz, Geschenke, Glühwein, Schneefall auf den Advents-Bildern, Weihnachtspullis (bis 26.12.), Mütze am 6.12./24.12. Zurück nach draußen: Datei data/morgenstudio.an löschen. Ablauf siehe unten.</td></tr>
+<tr><td>☀️ Morgenvideo</td><td>täglich 7 Uhr aus dem <b>Morgenmagazin-Studio</b> <span class="tg">neu 19.11.</span>: dunkelgraue Rückwand mit weißen Lichtleisten, große LED-Wand mit deinen gemalten Odenwald-Bildern passend zum Wetter (Regen, Schnee, Nebel, Sturm nur auf der Wand), Wetterhinweise ebenfalls auf der LED-Wand, Logo „GUTEN MORGEN, ODENWALD!“, Stehtisch Holz + Blau „ODENWALD AM MORGEN“ mit Kaffee. Max kommt herein und steht am Tisch, kein Umziehen nach Wetter; Outfit wechselt täglich (Max-Jacke, Moderator-Sakko, Studio-Polo „GMO“, Wochenhemd). Weihnachten 23.11.–27.12.: Lichterkette, Baum, Tannengirlande, Adventskranz, Geschenke, Glühwein, Schneefall auf den Advents-Bildern, Weihnachtspullis (bis 26.12.), Mütze am 6.12./24.12. Zurück nach draußen: Datei data/morgenstudio.an löschen. Ablauf siehe unten.</td></tr>
 <tr><td>🌙 Abendvideo</td><td>Mo–Sa 19 Uhr aus dem Studio: „Der Tag in Zahlen“ (animierte Tafel mit den Messwerten von Bad König), <b>„Heute Nacht“ jeden Abend</b> (Nachtkarte mit den Tiefstwerten je Ort wie in der Abend-Story; Himmel, Regen bis zum Morgen, Tiefstwerte Täler/Höhen, Frost, Nebel/Glätte, Kratz-Hinweis nach der Kratz-Einstufung) <span class="tg">neu 02.12.</span>, morgen, Reliefkarte „Morgen im Kreis“, übermorgen (freitags Wochenende)</td></tr>
-<tr><td>🗓️ Wochenausblick</td><td>So 20 Uhr aus dem Studio: Mo–Mi mit Werten, Do/Fr als Tendenz</td></tr>
+<tr><td>🗓️ Wochenausblick</td><td><s>So 20 Uhr</s> – gestrichen seit 08.12.2026 (zu ungenau); sonntags kommt das normale Abendvideo um 19 Uhr</td></tr>
 <tr><td>💡 Wetterwissen</td><td>Mo–Fr 15 Uhr, ca. 45 Sek. im Wissenszimmer; nummerierte Folgen (Folge 1 am 15.11.2026)</td></tr>
 <tr><td>📅 Monatsrückblick</td><td>am 1. um 21 Uhr aus dem Studio: Monat in Zahlen, Temperaturkurve, Regen je Tag, Vergleich mit Klimamittel und Vorjahr, besondere Momente, Ausblick</td></tr>
 <tr><td>🎆 Jahresrückblick</td><td>30.12. 18 Uhr: Wetterjahr in Zahlen, Rekorde, Höhepunkte, Klimavergleich</td></tr>
@@ -3548,7 +3548,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
     <div class="vhead">📋 Übersicht Facebook &amp; Instagram <small style="opacity:.7;font-weight:normal">(Autoposts gehen auch auf Instagram @wetterstation_badkoenig)</small></div>
     <div class="ue-wrap"><table class="ue"><thead><tr><th>Beitrag</th><th>Wo</th><th>Format</th><th>Posten</th><th>Erstellt</th><th>Zuletzt gepostet</th><th>Nächster Termin</th></tr></thead>
     <tbody id="fb_letzteListe"><tr><td colspan="7">wird geladen …</td></tr></tbody></table></div>
-    <div class="hint" style="margin:8px 0 0"><span class="pf fb">f</span> = Facebook · <span class="pf ig">ig</span> = Instagram · 🤖 = postet automatisch · ✋ = du teilst selbst.<br>Automatisch gehen raus: Morgenvideo mit Story (7 Uhr, Sa/So 8 Uhr), Mittagskarte (12 Uhr), Abendvideo mit Story (19 Uhr, Mo–Sa), Wochenausblick (So 20 Uhr) und amtliche DWD-Warnungen.<br>Selbst teilen: Tagesbild, Frost-/Kratzen-Hinweis, Themenvideos, Special-Videos und Hinweise ohne amtliche Warnung.</div>
+    <div class="hint" style="margin:8px 0 0"><span class="pf fb">f</span> = Facebook · <span class="pf ig">ig</span> = Instagram · 🤖 = postet automatisch · ✋ = du teilst selbst.<br>Automatisch gehen raus: Morgenvideo mit Story (täglich 7 Uhr), Mittagskarte (12 Uhr), Abendvideo mit Story (täglich 19 Uhr) und amtliche DWD-Warnungen.<br>Selbst teilen: Tagesbild, Frost-/Kratzen-Hinweis, Themenvideos, Special-Videos und Hinweise ohne amtliche Warnung.</div>
   </div>
 
   <div class="raster">
@@ -3627,7 +3627,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
           <a class="btn sec" id="fb_avLaden" download="odenwald-abendwetter.mp4">💾 Video speichern</a>
           <a class="btn sec" id="fb_avFeed" download="odenwald-abendwetter-feed.mp4" style="grid-column:1 / -1">💾 Fassung 4:5 für den Instagram-Feed</a>
         </div>
-        <p class="hint">Sonntags entfällt es – da kommt um 20 Uhr der Wochenausblick.
+        <p class="hint">Täglich um 19 Uhr, seit 08.12.2026 auch sonntags (Wochenausblick gestrichen).
           Beim Selbst-Teilen: Hochkant nimmt Instagram nur als <b>Reel</b>, für den normalen Feed die Fassung 4:5.</p>
         <button class="sec" id="fb_avNeu" style="width:100%;margin-top:8px">🔄 Abendvideo jetzt neu erstellen (ohne Posten)</button>
         <p class="hint" id="fb_avNeuSt">Baut das Abendvideo neu (ca. 3–5 Min.). Der Knopf postet <b>nicht</b>.</p>
@@ -3647,7 +3647,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
       </div>
     </section>
 
-    <section class="spalte" id="fbs_6" style="scroll-margin-top:12px">
+    <section class="spalte" id="fbs_6" style="scroll-margin-top:12px;display:none!important" hidden>   <!-- 08.12.2026: Wochenausblick gestrichen -->
       <h2 class="sp">📅 Wochenausblick mit Max <span class="apb">🤖 AUTOPOST</span></h2>
       <div class="card fbinfo" id="fbi_6">wird geladen …</div>
       <div class="card">
@@ -3794,7 +3794,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <div id="fb_ok"></div><style>.pf{display:inline-block;min-width:20px;padding:1px 5px;border-radius:5px;color:#fff;font:700 11px/16px system-ui,sans-serif;text-align:center;margin-right:3px;vertical-align:1px}.pf.fb{background:#1877f2}.pf.ig{background:linear-gradient(45deg,#f09433,#dc2743,#bc1888)}</style></template>
   <div id="fbSec"></div>
   <div class="card" id="tmCard"><h3 style="margin-top:0">🎪 Termine für Max</h3>
-    <p style="margin:4px 0 10px;opacity:.8">Max erwähnt Termine 1–3 Tage vorher und am Tag selbst (höchstens einen pro Video), im Wochenausblick alle Termine der Woche. Feiertage und Schulferien in Hessen kennt er automatisch.</p>
+    <p style="margin:4px 0 10px;opacity:.8">Max erwähnt Termine 1–3 Tage vorher und am Tag selbst (höchstens einen pro Video). Feiertage und Schulferien in Hessen kennt er automatisch.</p>
     <div id="tmList"><small>Lade Termine …</small></div>
     <details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">➕ Neuen Termin eintragen</summary>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin-top:8px">
@@ -5031,12 +5031,12 @@ function kzSeiteZurueck(){try{const q=new URLSearchParams(location.search).get('
 function tpLoad(){const _j=u=>fetch(u+'?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({}));Promise.all([_j('https://wetter-badkoenig.de/fb/gepostet.json'),_j('https://wetter-badkoenig.de/fb/sonder.json')]).then(([G,SJ])=>{
   const now=new Date(),fmt=d=>d.toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'}),WT=['So','Mo','Di','Mi','Do','Fr','Sa'],rows=[],TAGE=[];let next=null;
   const plan=tag=>{const wd=new Date(tag+'T12:00:00').getDay(),we=wd==0||wd==6,dd=tag.slice(8,10),mm=tag.slice(5,7),L=[];const add=(h,n,k,f,ziel)=>L.push({h,n,k,f,ziel});
-    add(we?8:7,'🎬 Morgenvideo mit Max + 📸 Morgen-Story',['video','story'],'Video + Story','vid');
+    add(we&&tag<'2026-12-12'?8:7,'🎬 Morgenvideo mit Max + 📸 Morgen-Story',['video','story'],'Video + Story','vid');
     if(dd=='01')add(21,'📆 Monatsrückblick mit Max',['monat'],'Video','spv');
     add(12,'🗺️ Mittagskarte + 📸 Mittags-Story',['mittag','mittagstory'],'Bild + Story','bild');
     if(mm=='12'&&dd=='30')add(18,'🎆 Jahresrückblick mit Max',['jahr'],'Video','spv');
-    if(tag=='2026-11-15')add(15,'🎉 PREMIERE: Wetterwissen mit Max',['wissen'],'Video','ww');if(wd>=1&&wd<=5)add(15,'💡 Wetterwissen mit Max',['wissen'],'Video','ww');if(wd!=0)add(19,'🎙️ Abendvideo mit Max + 🌙 Abend-Story',['abend','abendstory'],'Video + Story','vid');
-    if(wd==0)add(20,'📅 Wochenausblick mit Max + 🌙 Abend-Story',['woche','abendstory'],'Video + Story','vid');
+    if(tag=='2026-11-15')add(15,'🎉 PREMIERE: Wetterwissen mit Max',['wissen'],'Video','ww');if(wd>=1&&wd<=5)add(15,'💡 Wetterwissen mit Max',['wissen'],'Video','ww');if(wd!=0||tag>='2026-12-13')add(19,'🎙️ Abendvideo mit Max + 🌙 Abend-Story',['abend','abendstory'],'Video + Story','vid');
+    if(wd==0&&tag<'2026-12-13')add(20,'📅 Wochenausblick mit Max + 🌙 Abend-Story',['woche','abendstory'],'Video + Story','vid');
     L.sort((a,b)=>a.h-b.h);return {tag,wd,dd,mm,L}};
   for(let o=0;o<40;o++)TAGE.push(plan(fmt(new Date(now.getTime()+o*864e5))));
   const naechst=(k,abTag,abH)=>{for(const T of TAGE){for(const y of T.L){if(y.k[0]!==k)continue;if(T.tag<abTag||(T.tag===abTag&&y.h<=abH))continue;
@@ -5065,14 +5065,15 @@ function tpLoad(){const _j=u=>fetch(u+'?v='+Date.now(),{cache:'no-store'}).then(
   {const TH=[],TL=x=>G[x+'_zeit']||'';
    TH.push('<tr class="kopf"><td>Zeit</td><td>Beitrag</td><td>Art</td><td>Gepostet</td><td>Nächster Post</td></tr>');
    const thPlan=T=>{const we=T.wd==0||T.wd==6,L=[],a=(h,n,k,f,ziel)=>L.push({h,n,k,f,ziel});
-     a(we?8:7,'🎬 Morgenvideo mit Max','wetter','Video','vid');a(we?8:7,'🌤️ Morgenbild (Morgen-Story)','story','Bild','vid');
+     var mz_=we&&T.tag<'2026-12-12'?8:7;a(mz_,'🎬 Morgenvideo mit Max','wetter','Video','vid');a(mz_,'🌤️ Morgenbild (Morgen-Story)','story','Bild','vid');
      if(T.dd=='01')a(21,'📆 Monatsrückblick mit Max','monat','Video','spv');
      a(12,'🗺️ Mittagskarte','mittag','Bild','bild');
      if(T.mm=='12'&&T.dd=='30')a(18,'🎆 Jahresrückblick mit Max','jahr','Video','spv');
      if(T.wd>=1&&T.wd<=5)a(15,'💡 Wetterwissen mit Max','wissen','Video','ww');
-     if(T.wd!=0)a(19,'🎙️ Abendvideo mit Max','abendvideo','Video','vid');
-     if(T.wd==0)a(20,'📅 Wochenausblick mit Max','woche','Video','vid');
-     a(T.wd==0?20:19,'🌙 Abendbild (Abend-Story)','abendstory','Bild','vid');
+     var wo_=T.wd==0&&T.tag<'2026-12-13';   /* 08.12.2026: Wochenausblick gestrichen */
+     if(!wo_)a(19,'🎙️ Abendvideo mit Max','abendvideo','Video','vid');
+     if(wo_)a(20,'📅 Wochenausblick mit Max','woche','Video','vid');
+     a(wo_?20:19,'🌙 Abendbild (Abend-Story)','abendstory','Bild','vid');
      L.sort((x,y)=>x.h-y.h);return L};
    const thNext=(k,abTag,abH)=>{for(const T of TAGE){for(const y of thPlan(T)){if(y.k!==k)continue;if(T.tag<abTag||(T.tag===abTag&&y.h<=abH))continue;
        return (T.tag===TAGE[0].tag?'heute':T.tag===TAGE[1].tag?'morgen':WT[T.wd]+' '+T.dd+'.'+T.mm+'.')+' '+y.h+':00'}}return '–'};
@@ -5255,10 +5256,10 @@ function fbInit(){
       for (var t = 0; t < 8 * 24 * 60; t += 15) {
         var d = new Date(Math.ceil(jetzt.getTime() / 9e5) * 9e5 + t * 6e4), o = bt(d), h = +o.hour, m = +o.minute, wd = o.weekday.replace('.', '');
         var we = wd === 'Sa' || wd === 'So', ok = false;
-        if (k === 'video' || k === 'story') ok = m === 0 && h === (we ? 8 : 7);
+        if (k === 'video' || k === 'story') ok = m === 0 && h === 7;   /* 08.12.2026: auch am Wochenende 7 Uhr */
         else if (k === 'mittag' || k === 'mittagstory') ok = m === 0 && h === 12;
-        else if (k === 'abend') ok = m === 0 && h === 19 && wd !== 'So';
-        else if (k === 'woche') ok = m === 0 && h === 20 && wd === 'So';
+        else if (k === 'abend') ok = m === 0 && h === 19;   /* 08.12.2026: täglich */
+        else if (k === 'woche') return 'gestrichen (seit 08.12.2026)';
         else if (k === 'jahr') ok = m === 0 && h === 18 && o.day === '30' && o.month === '12';
         else if (k === 'monat') ok = m === 0 && h === 21 && o.day === '01';
         if (!ok) continue;
@@ -5276,7 +5277,7 @@ function fbInit(){
       return z ? zeitTxt(z) : tag ? zeitTxt(tag + 'T12:00:00', true) : { t: 'noch nie', cls: '' };
     }
     var namen = ['🎬 Morgenvideo mit Max', '📸 Morgen-Story (Wetter heute)', '🗺️ Mittagskarte (Rest des Tages)', '📸 Mittags-Story (Jetzt im Odenwald)', '🎙️ Abendvideo mit Max (Studio)', '🌙 Abend-Story (Wetter morgen)', '📅 Wochenausblick mit Max', '🎆 Jahresrückblick mit Max', '⚡ Sondermeldungen', '📆 Monatsrückblick mit Max (Studio)'];
-    var art = ['🤖', '🤖', '🤖', '🤖', '🤖 Mo–Sa', '🤖 Mo–Sa', '🤖', '🤖 30.12.', '🤖 bei DWD', '🤖 am 1.'];
+    var art = ['🤖', '🤖', '🤖', '🤖', '🤖', '🤖', '— gestrichen', '🤖 30.12.', '🤖 bei DWD', '🤖 am 1.'];
     var format = ['🎥 Video', '🖼️ Story', '🖼️ Bild', '🖼️ Story', '🎥 Video', '🖼️ Story', '🎥 Video', '🎥 Video', '🖼️ Bild', '🎥 Video'];
     var FB = '<span class="pf fb" title="Facebook">f</span>', IG = '<span class="pf ig" title="Instagram">ig</span>';
     var TH = '<span class="pf th" title="Threads" style="background:#111;color:#fff">@</span>';   /* 19.11.2026: Threads */
@@ -5292,9 +5293,9 @@ function fbInit(){
       var z = G[pre + k + '_zeit'] || G[k + '_zeit'], tag = G[pre + k] || G[k];
       return z ? zeitTxt(z) : tag ? zeitTxt(tag + 'T12:00:00', true) : { t: 'noch nie', cls: '' }; }
     var wo = thKey.map(function (k) { return FB + IG + (k ? TH : ''); });
-    var postTxt = ['🤖 Autopost täglich 7 Uhr (Sa/So 8 Uhr) · Facebook + Reel auf Instagram', '🤖 Autopost täglich 7 Uhr (Sa/So 8 Uhr) mit dem Wettervideo', '🤖 Autopost täglich 12 Uhr', '🤖 Autopost täglich 12 Uhr mit der Mittagskarte',
-      '🤖 Autopost Mo–Sa 19 Uhr (sonntags nicht)', '🤖 Autopost Mo–Sa 19 Uhr mit dem Abendvideo', '🤖 Autopost sonntags 20 Uhr', '🤖 Autopost am 30.12. um 18 Uhr', '🤖 Autopost nur amtliche DWD-Warnungen (Prüfung alle 15 Min.) · übrige Hinweise ✋ selbst teilen', '🤖 Autopost am 1. jedes Monats ab 15 Uhr'];
-    var erstTxt = ['täglich ca. 6:30 Uhr', 'täglich ca. 6:30 Uhr (mit dem Wettervideo)', 'täglich ca. 12 Uhr', 'täglich ca. 12 Uhr (mit der Mittagskarte)', 'Mo–Sa ca. 19 Uhr', 'Mo–Sa ca. 19 Uhr (mit dem Abendvideo)', 'sonntags ca. 20 Uhr', 'am 30.12. um 17:15 Uhr', 'laufend alle 15 Minuten', 'am 1. des Monats ca. 13:30–14:30 Uhr'];
+    var postTxt = ['🤖 Autopost täglich 7 Uhr · Facebook + Reel auf Instagram', '🤖 Autopost täglich 7 Uhr mit dem Wettervideo', '🤖 Autopost täglich 12 Uhr', '🤖 Autopost täglich 12 Uhr mit der Mittagskarte',
+      '🤖 Autopost täglich 19 Uhr', '🤖 Autopost täglich 19 Uhr mit dem Abendvideo', '— gestrichen seit 08.12.2026 (sonntags kommt das Abendvideo)', '🤖 Autopost am 30.12. um 18 Uhr', '🤖 Autopost nur amtliche DWD-Warnungen (Prüfung alle 15 Min.) · übrige Hinweise ✋ selbst teilen', '🤖 Autopost am 1. jedes Monats ab 15 Uhr'];
+    var erstTxt = ['täglich ca. 6:30 Uhr', 'täglich ca. 6:30 Uhr (mit dem Wettervideo)', 'täglich ca. 12 Uhr', 'täglich ca. 12 Uhr (mit der Mittagskarte)', 'täglich ca. 19 Uhr', 'täglich ca. 19 Uhr (mit dem Abendvideo)', '—', 'am 30.12. um 17:15 Uhr', 'laufend alle 15 Minuten', 'am 1. des Monats ca. 13:30–14:30 Uhr'];
     quellen.forEach(function (x, i) {
       var el = document.getElementById('fbi_' + i); if (!el) return;
       var j = res[i], e = j && j.erstellt ? zeitTxt(j.erstellt) : { t: 'noch nicht erstellt', cls: '' }, g = gepostet(i);
@@ -5311,6 +5312,7 @@ function fbInit(){
         '<tr><td>' + TH + ' Threads</td><td>' + thFmt[i] + (thKey[i] ? ' · zuletzt: <span class="' + thGepostet(i).cls + '">' + thGepostet(i).t + '</span>' : '') + '</td></tr></table>';
     });
     document.getElementById('fb_letzteListe').innerHTML = quellen.map(function (x, i) {
+      if (planKey[i] === 'woche') return '';   /* 08.12.2026: Wochenausblick gestrichen */
       var j = res[i], e = j && j.erstellt ? zeitTxt(j.erstellt) : { t: '–', cls: '' }, g = gepostet(i);
       return '<tr><td><a href="#fbs_' + i + '" class="ue-link" onclick="var z=document.getElementById(\'fbs_' + i + '\');if(z){z.scrollIntoView({behavior:\'smooth\',block:\'start\'});}return false;">' + namen[i] + '</a></td><td>' + wo[i] + '</td><td>' + format[i] + '</td><td>' + art[i] + '</td><td class="' + e.cls + '">' + e.t + '</td><td class="' + g.cls + '">' + g.t + '</td><td>' + plan(i) + '</td></tr>';
     }).join('');
@@ -5689,7 +5691,7 @@ neuKnopf('thNeu', 'thNeuSt', 'thema');
 neuKnopf('pwNeu', 'pwNeuSt', 'polarwirbel');
 neuKnopf('vuNeu', 'vuNeuSt', 'vulkan');
 neuKnopf('soNeu', 'soNeuSt', 'sommer');
-neuKnopf('woNeu', 'woNeuSt', 'woche');
+/* 08.12.2026: Wochenausblick gestrichen – kein Neu-Knopf mehr */
 (function () {
   var v = Date.now();
   fetch('https://wetter-badkoenig.de/fb/abendvideo.json?v=' + v, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) {
@@ -6317,13 +6319,13 @@ body.rf #cc .ccMehr>summary{display:none}
    var V=0;document.getElementById('rfSeg').querySelectorAll('button').forEach(function(b){b.onclick=function(){V=+b.dataset.v;document.getElementById('rfSeg').querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x==b)});rfR()}});
    var fmt=function(d){return d.toLocaleDateString('sv-SE',{timeZone:'Europe/Berlin'})},WT=['So','Mo','Di','Mi','Do','Fr','Sa'],G={},TH0='2026-11-19T19:00';
    function plan(tag){var wd=new Date(tag+'T12:00:00').getDay(),we=wd==0||wd==6,dd=tag.slice(8,10),mm=tag.slice(5,7),L=[];function a(h,n,fk,tk,f,z){L.push({h:h,n:n,fk:fk,tk:tk,f:f,z:z})}
-    a(we?8:7,'🎬 Morgenvideo mit Max + 📸 Morgen-Story',['video','story'],['wetter','story'],'Video + Story','vid');
+    a(we&&tag<'2026-12-12'?8:7,'🎬 Morgenvideo mit Max + 📸 Morgen-Story',['video','story'],['wetter','story'],'Video + Story','vid');
     if(dd=='01')a(21,'📆 Monatsrückblick mit Max',['monat'],['monat'],'Video','spv');
     a(12,'🗺️ Mittagskarte + 📸 Mittags-Story',['mittag','mittagstory'],['mittag'],'Bild + Story','bild');
     if(mm=='12'&&dd=='30')a(18,'🎆 Jahresrückblick mit Max',['jahr'],['jahr'],'Video','spv');
     if(wd>=1&&wd<=5)a(15,'💡 Wetterwissen mit Max',['wissen'],['wissen'],'Video','ww');
-    if(wd!=0)a(19,'🎙️ Abendvideo mit Max + 🌙 Abend-Story',['abend','abendstory'],['abendvideo','abendstory'],'Video + Story','vid');
-    if(wd==0)a(20,'📅 Wochenausblick mit Max + 🌙 Abend-Story',['woche','abendstory'],['woche','abendstory'],'Video + Story','vid');
+    if(wd!=0||tag>='2026-12-13')a(19,'🎙️ Abendvideo mit Max + 🌙 Abend-Story',['abend','abendstory'],['abendvideo','abendstory'],'Video + Story','vid');
+    if(wd==0&&tag<'2026-12-13')a(20,'📅 Wochenausblick mit Max + 🌙 Abend-Story',['woche','abendstory'],['woche','abendstory'],'Video + Story','vid');
     L.sort(function(x,y){return x.h-y.h});return {tag:tag,wd:wd,dd:dd,mm:mm,L:L}}
    /* Posts, die nicht nachgeholt werden (Kingman entscheidet) – zählen nicht als „fehlt“, kein Hinweis (01.12.2026) */
    var AUSGELASSEN={'2026-12-01':['mittag']};
@@ -7162,9 +7164,9 @@ window.glkLaden=function(){var W='https://wetter-badkoenig.de/',v='?v='+Date.now
  function hm(d){return d.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})}
  function postzeiten(d){var wd=d.getDay(),dd=d.getDate(),mo=d.getMonth()+1,L=[];
   function a(h,m,n){var t=new Date(d);t.setHours(h,m,0,0);L.push({t:t,n:n})}
-  a(wd==0||wd==6?8:7,0,'Morgenvideo');a(12,0,'Mittags-Story');
+  a(7,0,'Morgenvideo');   /* 08.12.2026: auch Sa/So 7 Uhr */a(12,0,'Mittags-Story');
   if(wd>=1&&wd<=5)a(15,0,'Wetterwissen');
-  if(wd!=0)a(19,0,'Abendvideo');else a(20,0,'Wochenausblick');
+  a(19,0,'Abendvideo');   /* 08.12.2026: auch sonntags, Wochenausblick gestrichen */
   if(dd==1)a(21,7,'Monatsrückblick');
   if(mo==12&&dd==30)a(18,0,'Jahresrückblick');
   return L}
@@ -7286,7 +7288,6 @@ window.glkLaden=function(){var W='https://wetter-badkoenig.de/',v='?v='+Date.now
     { k: 'astory', ic: '📸', n: 'Abend-Story (Bild)', datei: 'abendstory.jpg', json: 'abendstory.json', art: 'hoch', text: function () { return '🌙 So wird das Wetter morgen im Odenwald – und das bringt die Nacht.' + FUSS; } },
     { k: 'glaette', ic: '🧊', n: 'Glätte-Karte', datei: 'glaette.jpg', json: 'glaette.json', art: 'quer', text: function (j) { return (j.text || '🧊 Glätte-Check für den Odenwald').trim(); } },
     { k: 'warn', ic: '⚠️', n: 'DWD-Warnung', datei: 'warn2-post.jpg', json: 'warn2.json', art: 'quer', nurNeu: 36, text: function (j) { return (j.text || '⚠️ DWD-Warnung für den Odenwald').trim(); } },
-    { k: 'woche', ic: '📅', n: 'Wochenausblick (Video)', datei: 'woche.mp4', json: 'woche.json', art: 'video', nurNeu: 30, text: function () { return '📅 Max mit dem Wetter für die neue Woche im Odenwald 🎬' + FUSS; } }
   ];
   var W = {};
   function holen(u) { return fetch(BASIS + u + '?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
@@ -7373,7 +7374,6 @@ window.glkLaden=function(){var W='https://wetter-badkoenig.de/',v='?v='+Date.now
     { ic: '📸', n: 'Abend-Story', datei: 'abendstory.jpg', json: 'abendstory.json', art: 'hoch', m: ['fb_abendstory', 'abendstory', 'th_abendstory'] },
     { ic: '🧊', n: 'Glätte-Karte', datei: 'glaette.jpg', json: 'glaette.json', art: 'quer', m: ['glaette', 'glaette', 'th_glaette'] },
     { ic: '⚠️', n: 'DWD-Warnung', datei: 'warn2-post.jpg', json: 'warn2.json', art: 'quer', nurNeu: 36, m: ['warn2_post', 'warn2_post', 'th_warn2-post'] },
-    { ic: '📅', n: 'Wochenausblick', datei: 'woche.mp4', json: 'woche.json', art: 'video', nurNeu: 30, m: ['woche', 'woche', 'th_woche'] }
   ];
   var PL = [['fb', 'Facebook'], ['ig', 'Instagram'], ['th', 'Threads']];
   function holen(u) { return fetch(BASIS + u + '?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
