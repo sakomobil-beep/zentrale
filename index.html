@@ -2367,7 +2367,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>10.12.2026, 22:19 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>11.12.2026, 21:51 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2664,6 +2664,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <li>Weihnachtsszene 23.11.–28.12. (schaltet sich selbst ein und aus): eigenes flaches Panorama-Titelbild (Schlossplatz mit Weihnachtsbaum im Schnee), Sternenhimmel mit Schneewehe, Schneefall bis weit nach unten, Schneedecke auf Titelbild und ersten Kacheln, warme Farben, vier Adventskerzen (an jedem Adventssonntag eine mehr), „Frohe Weihnachten“ nur 24.–26.12., bunter animierter Weihnachtsmann mit Schlitten und Rentieren. Testen: ?deko=weihnachten (&amp;advent=0–4, ?deko=weihnachten-gruss)</li>
 </ul></details>
 <details><summary>📰 Newsticker</summary><ul>
+<li><b>Zurzeit ausgeblendet</b> (seit 11.12.2026 auf Kingmans Wunsch, „aktiv: false“) – Meldungen bleiben gespeichert; wieder einschalten mit Häkchen „Ticker anzeigen“ unter 📰 Newsticker <span class="tg">neu 11.12.</span></li>
 <li>Laufband unter dem Schlossbild, Meldungen mit Link anklickbar, hält bei Mausberührung an</li>
 <li>Text pflegst du in der Zentrale unter „📰 Newsticker“ (data/ticker.json, Ablauf ticker.yml, nach 1–2 Min. sichtbar)</li>
 </ul></details>
@@ -2876,6 +2877,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>11.12.2026, 21:51 Uhr – Newsticker ausgeblendet:</b> Kingman: „Blende bitte den Live-Ticker aus der Seite aus. Die Infos waren genug da.“ → data/ticker.json auf „aktiv: false“ gesetzt; die beiden Meldungen (Polarwirbel, El Niño) bleiben gespeichert, Einschalten jederzeit über „Ticker anzeigen“.</li>
 <li><b>10.12.2026, 22:19 Uhr – Mümling-Pegel ausgebaut + Hochwasser-Info:</b> Kingman: „Alles außer 5! Max soll das erstmal nicht erwähnen! 3 Bei Meldestufe 1 eine Story und ein Bildpost.“ → nach Vorschau „das ist super mache es so“. Website (Reiter Mümling-Pegel): HLNUG-Vorhersage gestrichelt, Regenbalken Odenwald unter Michelstadt, Wassertemperatur, „Normal für Dezember?“ mit Balken, Fließzeit-Kasten, Mini-Karte Mümlinglauf (OSM), größte Hochwasser seit 1985. Neu: pegel_alarm.py – bei neuer Meldestufe Story + Bildpost + App-Push mit Quelle HLNUG (CC BY 4.0). Max unverändert.</li>
 <li><b>10.12.2026, 21:29 Uhr – Neuer Reiter „Mümling-Pegel“:</b> Kingman: „Gibt es eine Pegelstandmessung für die Mümling?“ → Abruf geprüft, Nutzungsbedingungen geklärt (HLNUG: CC BY 4.0, Namensnennung + Lizenzlink + Änderungen angeben), nach Vorschau „Ja, okay“. Website: Reiter „Mümling-Pegel“ neben „Glätte-Karte“ mit Ampel (🟢 kein Hochwasser / 🟡 Meldestufe 1 / 🔴 ab Meldestufe 2), Karten Michelstadt (oberhalb Bad König) und Hainstadt (unterhalb Höchst): Wasserstand (Mittel der letzten Stunde), Trend 6 Std., Abfluss, Abstand zu Meldestufe 1, Meldestufen + Höchststand, 7-Tage-Kurve (Stundenmittel) mit Meldestufe-1-Linie; Quelle/Lizenz unter der Karte und im Impressum. Server: .github/scripts/pegel.py im 10-Minuten-Ablauf (widget.yml), Abruf höchstens alle 15 Min. → data/pegel.json.</li>
 <li><b>10.12.2026, 16:59 Uhr – Schneehöhe Lützelbach archiviert und in der Morgen-Zeile:</b> Kingman: „Da steht Schneehöhe gestern früh DWD … da möchte ich auch den Wert von Lützelbach dabei haben“ / „nur wenn auch dort Schnee ist“ / „ja“. 1) Messwert-Archiv (data/odenwald-archiv) speichert bei Schneesensor-Stationen jetzt auch die Schneehöhe (6. Wert). 2) Der Server merkt sich je Tag die Schneehöhe um 7 Uhr (wie der DWD), über Mitternacht hinweg (nachgetragen: 09.12. 0 cm, 10.12. 1,5 cm). 3) Zeile auf der Odenwald-Seite: „❄️ Schneehöhe gestern früh (7 Uhr): Beerfelden 1 cm (DWD) · Lützelbach … cm (Schneesensor)“ – Lützelbach nur, wenn dort Schnee lag; ohne DWD-Werte „Schneehöhe heute früh (7 Uhr): Lützelbach …“. Info: Cloudflare speichert keine Messwerte (nur Weckrufe und Netatmo-Zwischenspeicher).</li>
