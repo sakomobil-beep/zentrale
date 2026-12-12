@@ -2367,7 +2367,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>12.12.2026, 20:22 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>12.12.2026, 20:39 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2877,6 +2877,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>12.12.2026, 20:39 Uhr – BDKNG-Abholskript auf RSS-Feed umgestellt:</b> Kingman: „mach mal 3“. .github/scripts/bdkng_news.py liest jetzt den offiziellen Feed https://bdkng.de/rss.xml statt die BDKNG-Seiten auszulesen: nur Überschrift + Link + Zeit + Rubrik, Rubrik „wetter“ wird ausgefiltert, „wichtig“ (Unfälle/Einsätze) als heikel markiert, überlange Überschriften gekürzt, 15 neueste Meldungen → data/bdkng.json. Noch an keinen Ablauf angeschlossen und nirgends angezeigt – Grundlage für spätere Nutzung (z. B. Max-Partnertafel oder Zentrale-Karte), nur nach Kingmans Freigabe.</li>
 <li><b>12.12.2026, 20:22 Uhr – Max: BDKNG-Partnertafel 3× pro Woche:</b> Kingman: „3x ok“ → ab Mo 14.12.2026 Montag früh, Mittwoch abends, Freitag früh (BDKNG_RHYTHMUS in wetter_video.py); einmalig zusätzlich So 13.12. früh. An Tafel-Tagen kein zusätzlicher bdkng.de-Tipp.</li>
 <li><b>12.12.2026, 20:21 Uhr – Max: BDKNG-Partnertafel erstmals im echten Video:</b> Kingman: „Wir machen 14 Videos die Woche, bitte einmal morgen früh einbauen und dann so, dass es in Abständen kommt – Vorschlag?“ → Tafel im Morgenvideo So 13.12. eingeplant (Termin-Liste BDKNG_TERMINE, Probevideos weiter jederzeit mit Schalter). An dem Tag kein zusätzlicher bdkng.de-Tipp. Rhythmus-Vorschlag an Kingman gestellt.</li>
 <li><b>12.12.2026, 20:10 Uhr – Max: BDKNG-Partnersatz mit Adresse:</b> Kingman: „Er sollte sagen ausgesprochen ‚bdkng punkt de‘ mit einer Mini-Pause bei den Leerzeichen.“ Die drei Morgen- und drei Abendsätze der Partnertafel enden jetzt auf „bei unserem Partner bdkng.de“, Aussprache „B D K N G, punkt, d e“ mit kurzen Pausen und Atempause danach. Neues Probe-Abendvideo mit Partnertafel erstellt. Partnertafel weiter nur im Probevideo; offen: Freigabe für echte Videos und wie oft.</li>
