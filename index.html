@@ -2367,7 +2367,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>14.12.2026, 22:00 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>14.12.2026, 22:08 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2887,6 +2887,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>14.12.2026, 22:08 Uhr – „Als Nächstes“ ohne Threads-Symbol:</b> Kingman (Screenshot). Im Kasten „Als Nächstes“ auf Start stand noch das Threads-@ – jetzt f · ig und ▶ (YouTube) nur bei Morgenvideo, Wetterwissen und Abendvideo.</li>
 <li><b>14.12.2026, 22:02 Uhr – Unwetter-Video auf YouTube: Sicherung 1 Std.:</b> Kingman: „auf 1 Stunde!“ Das Video geht weiterhin sofort nach dem Bau hoch; nur die Sicherungsgrenze (kein Upload mehr, wenn das Video älter ist) liegt jetzt bei 1 statt 3 Stunden.</li>
 <li><b>14.12.2026, 22:20 Uhr – Unwetter-Video automatisch auf YouTube (ab DWD-Stufe 3):</b> Kingman: „Da auf YouTube keine Bild-Sondermeldung … online gehen kann … würde ich dort das mit dem Warnvideo machen“ – Stufe 3 bestätigt („Ja, genau“). Sobald Max bei einer Unwetterwarnung Stufe 3/4 das Unwetter-Video baut (dwd-warnung.yml, 6–22 Uhr), lädt fb_senden.py (Modus special) es automatisch als Short hoch – jede Warnung einmal (Merker yt_special), höchstens 3 Std. nach dem Bau, nicht bei Proben; Titel „⚠️ Unwetterwarnung vor … – Odenwald | Max informiert“, Kategorie Nachrichten, Push „Unwetter-Video auf YouTube“, Eintrag in der Liste „youtube“ (art special). Facebook/Instagram unverändert (Story + Warnbild automatisch, Video Selbstpost). Stufe 2 nicht auf YouTube. Wetter Control: Reiter ▶️ YouTube mit neuem Abschnitt „⚠️ Unwetter-Video (ab DWD-Stufe 3)“ samt Vorschauvideo (Probe special-test, erfundene Warnung) und Zeile in „Was geht auf YouTube?“; Tagesplan YouTube, „Was geht wohin?“ und Warnungen-Tabelle ergänzt. Probe-Unwetter-Video ausgelöst.</li>
 <li><b>14.12.2026, 22:10 Uhr – „Was geht wohin?“ ohne Threads:</b> Kingman (Screenshot: „hier steht auch noch Threads“). Reiter 📅 Tagesplan › ℹ️ Was geht wohin? zeigt jetzt eine Tabelle für alle Plattformen: Beitrag · Facebook · Instagram · YouTube · Wann · Heute (✅ Uhrzeit für Facebook/Instagram, ▶ Uhrzeit für den YouTube-Short). YouTube nur bei Morgenvideo, Wetterwissen, Abendvideo; neu aufgenommen: Wetter-Prognose der Woche und Mümling-Hochwasser.</li>
@@ -6484,7 +6485,7 @@ body.rf #cc .ccMehr>summary{display:none}
     document.getElementById('rfList').innerHTML=out.join('');
     document.getElementById('rfSum').innerHTML='<span>✅ heute '+nOk+' von '+nG+' raus</span>'+(nFehl?'<span style="color:#dc2626">⚠️ '+nFehl+' unvollständig</span>':'<span>👍 nichts offen</span>');
     if(!next){for(var q=1;q<8&&!next;q++){var T2=plan(fmt(new Date(now.getTime()+q*864e5)));if(T2.L.length)next={x:T2.L[0],t:new Date(T2.tag+'T'+String(T2.L[0].h).padStart(2,'0')+':00:00'),o:q,T:T2}}}
-    if(next){var m=Math.round((next.t-now)/6e4),hh=Math.floor(m/60),wtag=next.o==0?'heute':next.o==1?'morgen':WT[next.t.getDay()];document.getElementById('rfPN').innerHTML='<span style="font-size:22px">⏭️</span><div style="flex:1"><small style="color:var(--mut)">ALS NÄCHSTES · '+wtag+' · in '+(hh?hh+' Std. ':'')+(m%60)+' Min.</small><br><span class="tt">'+next.x.h+':00</span> &nbsp;<b>'+next.x.n+'</b></div><div class="rfP"><span class="f">f</span><span class="i">ig</span><span class="t">@</span></div>'}
+    if(next){var m=Math.round((next.t-now)/6e4),hh=Math.floor(m/60),wtag=next.o==0?'heute':next.o==1?'morgen':WT[next.t.getDay()];document.getElementById('rfPN').innerHTML='<span style="font-size:22px">⏭️</span><div style="flex:1"><small style="color:var(--mut)">ALS NÄCHSTES · '+wtag+' · in '+(hh?hh+' Std. ':'')+(m%60)+' Min.</small><br><span class="tt">'+next.x.h+':00</span> &nbsp;<b>'+next.x.n+'</b></div><div class="rfP"><span class="f">f</span><span class="i">ig</span>'+(next.x.tk&&next.x.tk.length?'<span class="t">▶</span>':'')+'</div>'}
    };
    var GL={};
    function laden(){fetch('https://wetter-badkoenig.de/fb/glaette.json?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():{}}).catch(function(){return {}}).then(function(j){GL=j||{};try{rfR()}catch(e){}});
