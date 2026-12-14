@@ -2351,7 +2351,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="vid">🎬 Videos (Morgen, Abend, Woche)</button>
   <button class="nW" data-p="uws" data-p2="spv">⚠️ Warnungen &amp; Specials</button>
   <button class="nW" data-p="sto" data-p2="bild">📸 Stories &amp; Bildposts</button>
-  <button class="nW" data-p="th">🧵 Threads</button>
+  <button class="nW" data-p="yt">▶️ YouTube</button>
   <button class="nW" data-p="ww">💡 Wetterwissen</button>
   <button class="nW" data-p="vs">🎤 Vorstellung</button>
   <button class="nW" data-p="thv">🎓 Themenvideos</button>
@@ -2367,7 +2367,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>14.12.2026, 07:37 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>14.12.2026, 21:45 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2431,11 +2431,11 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
 </details>
 <div class="tpNx" id="tpNext" style="display:none">Als Nächstes: wird geladen …</div>
 <div class="card"><h3 style="margin-top:0">🗓️ Tagesplan <small style="font-weight:normal;font-size:12px;opacity:.65">· aktualisiert sich jede Minute</small></h3><table class="tpT" id="tpTab"><tr><td>wird geladen …</td></tr></table><button id="tpMorgen" class="ccMorgen" onclick="tpMorgen(true)">Morgen anzeigen ▾</button></div>
-<div class="card"><h3 style="margin-top:0"><span class="pf th" title="Threads">@</span> Tagesplan Threads <small style="font-weight:normal;font-size:12px;opacity:.65">· seit 19.11.2026 · aktualisiert sich jede Minute</small></h3><table class="tpT" id="thTab"><tr><td>wird geladen …</td></tr></table></div>
+<div class="card"><h3 style="margin-top:0"><span class="pf yt" title="YouTube" style="background:#ff0000;color:#fff">▶</span> Tagesplan YouTube <small style="font-weight:normal;font-size:12px;opacity:.65">· Shorts auf @wetterstation_badkoenig · seit 14.12.2026 (statt Threads) · aktualisiert sich jede Minute</small></h3><table class="tpT" id="thTab"><tr><td>wird geladen …</td></tr></table></div>
 <details class="card" id="glkInfo"><summary><h3 style="display:inline;margin:0">🧊 Glätte-Karte – wann, warum, wie</h3> <small style="opacity:.65">– zum Aufklappen tippen</small> <span class="tg">neu 30.11.</span></summary>
 <table class="ue" style="margin-top:8px"><tbody>
 <tr><td><b>Was</b></td><td>Karte des Odenwaldkreises mit allen 12 Gemeinden: 🟢 keine Glätte · 🟡 Reif/Bodenfrost möglich · 🔴 Glätte (überfrierende Nässe, Schnee, Glatteis). Zahl = erwarteter Tiefstwert der Nacht. Dazu die Hitliste des Tages (wärmster, kältester, nassester, windigster Ort).</td></tr>
-<tr><td><b>Wann gepostet</b></td><td><b>Nur von Hand</b> (seit 01.12.2026, 21:30 Uhr): unter Max › „🧊 Glätte-Karte“ „🖼️ Als Bildbeitrag posten“ (Facebook, Instagram, Threads mit Text) oder „📱 Als Story posten“ (Facebook- und Instagram-Story, hochkant) – die Karte wird vorher frisch berechnet; jede Art höchstens 1× am Tag. Es gibt keinen Autopost mehr. <span class="tg">neu 01.12.</span></td></tr>
+<tr><td><b>Wann gepostet</b></td><td><b>Nur von Hand</b> (seit 01.12.2026, 21:30 Uhr): unter Max › „🧊 Glätte-Karte“ „🖼️ Als Bildbeitrag posten“ (Facebook, Instagram mit Text) oder „📱 Als Story posten“ (Facebook- und Instagram-Story, hochkant) – die Karte wird vorher frisch berechnet; jede Art höchstens 1× am Tag. Es gibt keinen Autopost mehr. <span class="tg">neu 01.12.</span></td></tr>
 <tr><td><b>Berechnung</b></td><td>Rund um die Uhr stündlich im Ablauf „DWD-Warnung (schnell)“ (Cloudflare-Wecker, Minute 7) – für den Website-Reiter und als Vorschau unter „🧊 Glätte-Karte“. GitHubs eigener Zeitplan sprang nicht zuverlässig an.</td></tr>
 <tr><td><b>Wie berechnet</b></td><td>Je Gemeinde aus 4 Wettermodellen (ICON-D2, AROME, ECMWF, ICON-EU), Zeitraum 18 bis 10 Uhr, mit derselben Glätte-Regel wie Max (gemeinsame Einstufung): Stufe ab 30 % der Modelle, Glatteis schon ab 20 %. Die Karte ist feiner als Max' Kreis-Aussage – einzelne Gemeinden können gelb sein, obwohl Max für den Kreis keine Glätte nennt.</td></tr>
 <tr><td><b>Wo zu sehen</b></td><td>Website: Reiter „Glätte-Karte“ (vor Solarwetter), rund um die Uhr stündlich (Minute 7) neu berechnet. Im Tagesplan erscheint sie nur, wenn du sie gepostet hast.</td></tr>
@@ -2452,7 +2452,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
       <tr><td>14:30 <small>Mo–Fr</small></td><td>Folge „Wetterwissen mit Max“ bauen</td><td>Wetterwissen Bau Weckruf · 14:02</td></tr>
       <tr><td>15:00 <small>Mo–Fr</small></td><td>„Wetterwissen mit Max“ posten (FB + IG); außerdem Special-Video, falls eine neue Warnung dazukommt</td><td>Wetterwissen Post Weckruf · 15:02</td></tr>
       <tr><td>19:00 <small>täglich</small></td><td>Abendvideo aus dem Studio + Abend-Story bauen und posten – seit 08.12.2026 auch sonntags (Wochenausblick gestrichen) <span class="tg">neu 08.12.</span></td><td>Abend Weckruf · 19:02 täglich (GitHub-Rückfall 19:20)</td></tr>
-      <tr><td>20:05 / 20:30 <small>sonntags</small></td><td>📅 <b>Wetter-Prognose der Woche</b> (Mo–So, Sicherheitspunkte ●●●/●●○/●○○, ab Freitag Tendenz mit Spannen aus DWD/ECMWF/GFS): um ~20:05 bauen und hochladen, um 20:30 Uhr als Bildpost auf Facebook, Instagram und Threads (Ablauf „Wochenprognose“, wochen-prognose.yml) <span class="tg">neu 13.12.</span></td><td>GitHub-Zeitplan So 20:05 (Winter 19:05 UTC / Sommer 18:05 UTC), wartet bis 20:30</td></tr>
+      <tr><td>20:05 / 20:30 <small>sonntags</small></td><td>📅 <b>Wetter-Prognose der Woche</b> (Mo–So, Sicherheitspunkte ●●●/●●○/●○○, ab Freitag Tendenz mit Spannen aus DWD/ECMWF/GFS): um ~20:05 bauen und hochladen, um 20:30 Uhr als Bildpost auf Facebook und Instagram (Ablauf „Wochenprognose“, wochen-prognose.yml) <span class="tg">neu 13.12.</span></td><td>GitHub-Zeitplan So 20:05 (Winter 19:05 UTC / Sommer 18:05 UTC), wartet bis 20:30</td></tr>
       <tr><td>sofort <small>rund um die Uhr</small></td><td><b>DWD-Warnungen (seit 18.11.2026 eigener Ablauf „DWD-Warnung (schnell)“):</b> Der Cloudflare-Worker „dwd-wecker“ prüft den DWD <b>jede Minute</b> und weckt den Ablauf sofort bei einer neuen Warnung (Ziel: 2–4 Min. bis Facebook/Instagram), solange eine Warnung gilt zusätzlich alle 10 Min.; außerdem <b>jede Stunde zur Minute 7</b> ein kurzer Lebenszeichen-Lauf, damit „zuletzt geprüft“ nie älter als 1 Std. ist <span class="tg">neu 30.11.</span>. Stufe 2: orange Warn-Story + Beitrag (FB + IG). Stufe 3/4: <b>zuerst die Unwetter-Story</b>, danach das Unwetter-Special mit Max. Erledigt erst, wenn wirklich gepostet – bis dahin neuer Versuch, solange die Warnung gilt (bis 30 Min. vor Ende). Reserve ohne Cloudflare: GitHub alle 15 Min (:07/:22/:37/:52). Eigene Warteschlange „dwd-warnung“, nur dieser Ablauf postet Warnungen; dazu der DWD-Warn-Push aufs Handy.</td><td>– (Cloudflare-Worker, jede Minute)</td></tr>
       <tr><td>stündlich rund um die Uhr <small>(Minute 7)</small></td><td>🧊 Glätte-Karte der 12 Gemeinden berechnen (Website + Vorschau) im Ablauf „DWD-Warnung (schnell)“ – <b>gepostet wird nur von Hand</b> (Max › 🧊 Glätte-Karte); in den Postzeit-Schutzfenstern ausgelassen <span class="tg">neu 01.12.</span></td><td>Cloudflare-Wecker</td></tr>
       <tr><td>abends 18–22 Uhr <small>(Minute 7, 1×/Tag)</small></td><td>🔔 Push „Heute lohnt sich ein Selbst-Post“, wenn die Glätte-Karte Gelb/Rot zeigt oder Frost morgen früh sicher ist – Antippen öffnet die passende WC-Seite <span class="tg">neu 01.12.</span></td><td>Cloudflare-Wecker</td></tr>
@@ -2485,6 +2485,7 @@ document.getElementById('vglInhalt').innerHTML=h}).catch(function(){document.get
 </main>
 <main id="th" hidden>
 <h1 style="margin-top:0">🧵 Threads</h1>
+<div class="card" style="border-left:4px solid #d97706"><b>⏸️ Threads ist seit 14.12.2026 abgeschaltet</b> – brachte kaum Reichweite (1 Follower, rund 176 Aufrufe im ganzen ersten Monat). An seiner Stelle gehen Morgenvideo, Wetterwissen und Abendvideo als Shorts auf YouTube (Reiter ▶️ YouTube). Wieder einschalten: in fb_senden.py <code>TH_AN = True</code>.</div>
 <p style="color:var(--mut);margin-top:-6px">Was auf Threads geht und wie. Threads kennt keine Stories – Stories gehen dort als Bildpost. Text ohne Hashtag-Zeilen, höchstens 500 Zeichen, Link wetter-badkoenig.de am Ende. Abschalten: Repo-Variable <code>TH_AUTO = aus</code>.</p>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;max-width:760px">
   <div class="card" style="margin:0"><small style="color:var(--mut)">Heute auf Threads</small><div id="thAnz" style="font-size:22px;font-weight:700">–</div></div>
@@ -2526,7 +2527,7 @@ document.getElementById('vglInhalt').innerHTML=h}).catch(function(){document.get
 
 📅 Bis zu 6 Beiträge am Tag: Morgenvideo, Stories, Mittagskarte, Wetterwissen, Abendvideo – und Unwetter-Warnungen sofort, Tag und Nacht.
 
-👉 Jetzt folgen auf Facebook, Instagram und Threads – dann habt ihr immer das aktuelle Wetter!
+👉 Jetzt folgen auf Facebook und Instagram – dann habt ihr immer das aktuelle Wetter!
 📊 Live-Werte: https://wetter-badkoenig.de
 
 #Odenwald #BadKönig #Wetter #Wetterstation #MaxErklärt</textarea>
@@ -2726,7 +2727,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <li><b>Reiter „📡 Radar“</b>: Regenradar fest als eigener Reiter, nur noch dort; „in ca. X Min.“ – früheste Orte zuerst <span class="tg">neu 08.12.</span></li>
 <li><b>Reiter „🌊 Mümling-Pegel“</b> (neben Glätte-Karte): Pegel Michelstadt und Hainstadt (HLNUG, CC BY 4.0) mit Ampel nach Meldestufen, Wasserstand, Trend 6 Std., Abfluss, Abstand zu Meldestufe 1 und 7-Tage-Kurve; Quelle auch im Impressum <span class="tg">neu 10.12.</span></li>
 <li><b>Mümling-Pegel ausgebaut</b>: HLNUG-Vorhersage gestrichelt (beide Pegel, ca. 24 Std.), Regenbalken der Odenwald-Stationen unter der Michelstadt-Kurve, Wassertemperatur, Einordnung „normal für den Monat?“ (Tageswerte seit 1985), Fließzeit-Kasten „Wann kommt es in Bad König an?“ (nur wenn Michelstadt deutlich steigt; ca. 2 Std. bis Bad König, 4–5 Std. bis Hainstadt), Mini-Karte Mümlinglauf (© OpenStreetMap) mit Pegelpunkten in Ampelfarbe, die 5 größten Hochwasser je Pegel seit 1985 <span class="tg">neu 10.12.</span></li>
-<li><b>📅 Wetter-Prognose der Woche (Bildpost)</b>: jeden Sonntag 20:30 Uhr auf Facebook, Instagram und Threads – Montag bis Sonntag mit Max-Zusammenfassung, Sicherheitspunkten (●●● Mo/Di, ●●○ Mi/Do, ●○○ Fr–So) und ab Freitag nur Tendenz mit Temperatur-Spannen aus DWD/ECMWF/GFS, „stürmisch möglich“ wenn ein Modell Böen ≥ 55 km/h rechnet. Mo–Do aus derselben Grundlage wie Max (Stationskorrektur + gemeinsame Regen-Einstufung). Bau ~20:05 (wochen_prognose.py, Chrome-Rendering), Post 20:30 (fb_senden.py wochenprognose), Ablage in Google Drive. Probe-Knopf unter Max › Storys &amp; Bilder; Postzeit-Schutz So 20:20–20:45 <span class="tg">neu 13.12.</span></li>
+<li><b>📅 Wetter-Prognose der Woche (Bildpost)</b>: jeden Sonntag 20:30 Uhr auf Facebook und Instagram – Montag bis Sonntag mit Max-Zusammenfassung, Sicherheitspunkten (●●● Mo/Di, ●●○ Mi/Do, ●○○ Fr–So) und ab Freitag nur Tendenz mit Temperatur-Spannen aus DWD/ECMWF/GFS, „stürmisch möglich“ wenn ein Modell Böen ≥ 55 km/h rechnet. Mo–Do aus derselben Grundlage wie Max (Stationskorrektur + gemeinsame Regen-Einstufung). Bau ~20:05 (wochen_prognose.py, Chrome-Rendering), Post 20:30 (fb_senden.py wochenprognose), Ablage in Google Drive. Probe-Knopf unter Max › Storys &amp; Bilder; Postzeit-Schutz So 20:20–20:45 <span class="tg">neu 13.12.</span></li>
 <li><b>🌊 Hochwasser-Info bei Meldestufe</b>: erreicht Michelstadt oder Hainstadt eine neue Meldestufe (1–3) → automatisch Story (FB + IG) + Bildpost (FB, IG, Threads) und Push in der App „Odenwald-Wetter mit Max“ (Thema Warnungen); Quelle HLNUG + Lizenz im Bild und Text; jede Stufe nur 1× je Hochwasser, neu scharf erst 10 cm unter Meldestufe 1. Max erwähnt den Pegel nicht. Läuft im DWD-Warnablauf (alle 15 Min., rund um die Uhr) <span class="tg">neu 10.12.</span></li>
 <li>Schneehöhe Lützelbach (Schneesensor) wird im Odenwald-Archiv gespeichert; Wert von 7 Uhr erscheint in der Zeile „❄️ Schneehöhe gestern früh“ neben den DWD-Werten – nur wenn dort Schnee lag <span class="tg">neu 10.12.</span></li>
 </ul>
@@ -2778,7 +2779,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <tr><td>12 Uhr</td><td>Mittagskarte „Nachmittag im Odenwaldkreis“ + Mittags-Story „Jetzt im Odenwald“</td><td>automatisch</td></tr>
 <tr><td>Mo–Fr 15 Uhr</td><td>Wetterwissen mit Max</td><td>automatisch</td></tr>
 <tr><td>täglich 19 Uhr</td><td>Abendvideo aus dem Studio + Abend-Story (seit 08.12.2026 auch sonntags – Wochenausblick gestrichen) <span class="tg">neu 08.12.</span></td><td>automatisch</td></tr>
-<tr><td>sonntags 20:30 Uhr</td><td>📅 Wetter-Prognose der Woche als Bildpost (Facebook, Instagram, Threads) <span class="tg">neu 13.12.</span></td><td>automatisch</td></tr>
+<tr><td>sonntags 20:30 Uhr</td><td>📅 Wetter-Prognose der Woche als Bildpost (Facebook, Instagram) <span class="tg">neu 13.12.</span></td><td>automatisch</td></tr>
 <tr><td>von Hand, bei Bedarf</td><td>🧊 Glätte-Karte der 12 Gemeinden für die Nacht – als Bildbeitrag oder Story, Knöpfe unter Max › „🧊 Glätte-Karte“ <span class="tg">neu 01.12.</span></td><td>✋ von Hand</td></tr>
 <tr><td>1. des Monats 21 Uhr</td><td>Monatsrückblick mit Max (erstmals 01.12.2026; seit 01.12.2026 um 21 statt 17 Uhr)</td><td>automatisch</td></tr>
 <tr><td>30.12. 18 Uhr</td><td>Jahresrückblick mit Max</td><td>automatisch</td></tr>
@@ -2787,9 +2788,9 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <tr><td>bei Bedarf</td><td>Frost-/Nebel-Hinweis und Sondermeldungen – per Knopf „🖼️ Als Bildbeitrag posten“ / „📱 Als Story posten“ <span class="tg">neu 01.12.</span>; Themenvideos „Max erklärt“ selbst teilen</td><td>✋ von Hand</td></tr>
 </table>
 <ul>
-<li><b>📤 Selbst posten (Wetter Control)</b>: Bilder, Stories und Videos von heute von Hand auf Facebook, Instagram und Threads nachreichen – mit Anzeige, wo schon gepostet wurde; Ablauf nachreichen.yml <span class="tg">neu 04.12.</span></li>
+<li><b>📤 Selbst posten (Wetter Control)</b>: Bilder, Stories und Videos von heute von Hand auf Facebook und Instagram nachreichen – mit Anzeige, wo schon gepostet wurde; Ablauf nachreichen.yml <span class="tg">neu 04.12.</span></li>
 <li><b>Postzeit-Schutz</b> <span class="tg">neu 01.12.</span>: Von 10 Min. vor bis 15 Min. nach jeder Postzeit (täglich 7, 12, Mo–Fr 15, täglich 19 Uhr, am 1. 21:07, am 30.12. 18 Uhr) fragt jeder Knopf im WC, der einen Ablauf startet, nach: „⏳ Automatisch danach starten“ (Seite darf zu), „Jetzt trotzdem“ oder „Abbrechen“. Der stündliche Glätte-Lauf speichert in diesen Fenstern nichts. Grund: Speichern während einer Postzeit kann das Veröffentlichen der Website abbrechen (Mittagskarte 01.12.)</li>
-<li><b>Rückmeldung an den Selbst-Post-Knöpfen</b> <span class="tg">neu 01.12.</span>: Unter Glätte-Karte, Frost-Hinweis und Sondermeldung steht, was passiert – wird gestartet · startet automatisch um … · läuft … · ✅ gepostet um … auf Facebook, Instagram, Threads · ❌ nicht gepostet mit Grund. Heute schon Gepostetes ist ausgegraut; Story nur auf einer Plattform → Hinweis, nochmal drücken postet den Rest</li>
+<li><b>Rückmeldung an den Selbst-Post-Knöpfen</b> <span class="tg">neu 01.12.</span>: Unter Glätte-Karte, Frost-Hinweis und Sondermeldung steht, was passiert – wird gestartet · startet automatisch um … · läuft … · ✅ gepostet um … auf Facebook, Instagram · ❌ nicht gepostet mit Grund. Heute schon Gepostetes ist ausgegraut; Story nur auf einer Plattform → Hinweis, nochmal drücken postet den Rest</li>
 <li><b>Abend-Push „Heute lohnt sich ein Selbst-Post“</b> <span class="tg">neu 01.12.</span>: zwischen 18 und 22 Uhr höchstens einmal, wenn die Glätte-Karte Gelb/Rot zeigt oder Frost morgen früh sicher ist; Antippen öffnet direkt Max › Glätte-Karte bzw. Zum Selbst-Posten</li>
 <li><b>DWD-Warnungen schnell</b> <span class="tg">neu 18.11.</span>: Cloudflare-Worker „dwd-wecker“ prüft den DWD jede Minute und weckt bei neuer Warnung sofort den Ablauf „DWD-Warnung (schnell)“ (Ziel: 2–4 Min. bis Facebook/Instagram); Reserve über GitHub alle 15 Min. Eine Warnung gilt erst nach dem Posten als erledigt – bis dahin neuer Versuch, solange sie gilt (bis 30 Min. vor Ende). Jede Warnart nur einmal, nur Neues oder eine Hochstufung wird gepostet</li>
 <li>Gepostet wird direkt über die Meta-App „Wetter Bad König Autopost“; Instagram mit festem Hashtag-Block; Make.com gestoppt als Reserve</li>
@@ -2799,7 +2800,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <li>Jahresrückblick nur einmal pro Jahr; Unwetter-Special höchstens 3 Stunden alt <span class="tg">neu 18.11.</span></li>
 <li>Ausfallsicherheit: Datenabruf bis zu 5 Versuche, danach Open-Meteo-Reserve (morgens bis 6 h, sonst bis 2 h alt); scheitert der frische Morgenbau, geht das 6:30-Uhr-Video raus</li>
 <li>Google Drive: jedes gepostete Video und Bild mit Beitragstext unter „Wetterstation – Videos“ bzw. „– Bilder“ / Art / Datum Uhrzeit; Probe-Videos unter „Wetterstation – Videos / Probevideos“ <span class="tg">neu 18.11.</span></li>
-<li>Threads-Anbindung geplant ab 19.11.2026; TikTok aufgegeben, YouTube-Autopost verworfen</li>
+<li>Threads 19.11.–14.12.2026 (abgeschaltet, kaum Reichweite); seit 13./14.12.2026 YouTube-Shorts (Morgenvideo, Wetterwissen, Abendvideo); TikTok aufgegeben</li>
 <li>Max nennt im Morgenvideo den echten Minutenwert der Station <span class="tg">neu 19.11.</span></li>
 <li><b>Threads-Statistik</b>: Follower, Aufrufe, Link-Klicks und Beiträge im Statistik-Reiter <span class="tg">neu 20.11.</span></li>
 <li><b>Video-Auswertung</b>: Zuschauerverlauf je Max-Video, Ø Sehdauer, Reaktionen nach Art, Teilen, Klickarten, Follower dazu/weg <span class="tg">neu 19.11.</span></li>
@@ -2831,7 +2832,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <li><b>Website-Bereich</b>: Besucher (Kacheln mit Vergleich, Diagramm, Ranglisten), Lernkurve (Trefferquote-Kasten, aufklappbare Abschnitte), Newsticker (Live-Vorschau, Reihenfolge per ☰) <span class="tg">neu 19.11.</span></li>
 <li><b>Max-Seiten</b> (seit 13.12. zusätzlich Reiter ▶️ YouTube): 5 Reiter (Videos · Storys &amp; Bilder · Unwetter · Wetterwissen · Zum Selbst-Posten), eine Karte pro Beitrag mit Vorschau, Knöpfen und Infotabelle <span class="tg">neu 19.11.</span></li>
 <li><b>📲 WhatsApp teilen</b> (Wetter Control › eigener Hauptmenüpunkt „📲 WhatsApp“): alle heute fertigen Inhalte (Morgen-/Abendvideo, Mittagskarte, Wetterwissen, Stories, Glätte-Karte, DWD-Warnung, Wochenvideo) mit Vorschau und passendem Text; Knöpfe „Teilen“ (Datei + Text ins Teilen-Menü → WhatsApp-Kanal „Private Wetterstation Bad König“), „Text kopieren“, „Datei laden“; dazu „Kanal öffnen“ / „Kanal-Link kopieren“. Teilen in der App ab Wetter Control 1.0.9, sonst im Handy-Browser <span class="tg">neu 03.12.</span></li>
-<li><b>Tagesplan</b>: eine Liste für Facebook, Instagram und Threads mit Plattform-Markierungen, „nachreichen“-Knopf, Heute/Morgen/Woche, Kurzbilanz und „Als Nächstes“; Reiter Plan · Threads nachreichen · Was geht wohin? <span class="tg">neu 19.11.</span></li>
+<li><b>Tagesplan</b>: eine Liste für Facebook und Instagram mit Plattform-Markierungen, „nachreichen“-Knopf, Heute/Morgen/Woche, Kurzbilanz und „Als Nächstes“; Reiter Plan · Threads nachreichen · Was geht wohin? <span class="tg">neu 19.11.</span></li>
 <li><b>Control Center neu (Refresh)</b>: 6 Bereiche mit Reitern – 🟢 Start (Status, roter Fehler-Hinweis, Als Nächstes, Schnellknöpfe), 📅 Tagesplan (Facebook &amp; Instagram · Threads · Threads nachreichen), 🎬 Max (Videos · Storys · Bilder · Unwetter · Sondervideos · Wetterwissen · Zum Selbst-Posten), 🌐 Website (Besucher · Lernkurve · Newsticker), 🛠️ Technik (Fehler · Zeitplan &amp; Zugänge · Notizen · Ideen · Sicherung), 📖 Handbuch (Website-Funktionen · Was kann Max); alte Ansicht per „↩︎ Alte Ansicht“ und als Sicherung backup-control-center-2026-11-19.html <span class="tg">neu 19.11.</span></li>
 <li>Control Center aufgeräumt: Menü in Gruppen (Posten &amp; Inhalte, Website, Nachschlagen, Werkstatt), zusammengelegt mit Umschalter oben: Warnungen + Specials, Stories + Bildposts, Besucher + Lernkurve, Notizen + Ideen; Übersicht mit 4 Statuskacheln (Station sendet?, Als Nächstes, DWD, Abläufe), Schnellknöpfen, Tagesplan nur heute (Morgen auf Klick), Abläufe &amp; Weckrufe zum Aufklappen <span class="tg">neu 19.11.</span></li>
 <li>Lernkurve ausführlicher: „🧭 Was die Station gelernt hat“ mit Kurzfassung in Klartext, Sicherheit je Feld (●○○–●●●), Stunden je Wetterlage, Erklärung in Worten und „Was bringt das?“; „🗺️ Was der Odenwaldkreis gelernt hat“ (volle Breite) mit Kurzfassung, Übersicht aller 7 Orte je Tageszeit und je Ort aufgeklappt: Messstation, Klartext-Satz, alle 4 Modelle mit Fehler, Gewicht und Korrektur je Tageszeit <span class="tg">neu 19.11.</span></li>
@@ -2881,6 +2882,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>14.12.2026, 21:45 Uhr – Threads abgeschaltet, YouTube an seiner Stelle:</b> Kingman: „Dann schalten wir Threads ab … in den Videos am Schluss Threads raus und YouTube dazu … ersetze Threads mit YouTube im Wetter Control in allen Abläufen.“ Grund: Threads brachte im ersten Monat 176 Aufrufe, 3 Likes, 1 Follower (Facebook ca. 53.700 Aufrufe, Instagram ca. 6.050). Technik: fb_senden.py <code>TH_AN = False</code> (alle Threads-Posts, auch Storys als Bild und Warnungen, ruhen; Push zeigt kein Threads mehr). 🎬 Schlusstafel „Folgst du uns?“ in Morgen- und Abendvideo: „auf Facebook, Instagram &amp; YouTube“ (Probevideo „Tag“ ausgelöst). Wetter Control: „Tagesplan Threads“ → „Tagesplan YouTube“ (Morgenvideo 7, Wetterwissen Mo–Fr 15, Abendvideo 19 Uhr, mit Link zum Short); Infotabellen an den Video-/Story-Karten: Zeile YouTube statt Threads; Warnungen-Tabelle: Spalte YouTube („nicht auf YouTube“); Navigation „🧵 Threads“ → „▶️ YouTube“, Reiter „Threads nachreichen“ aus dem Tagesplan entfernt (Threads-Seite mit Hinweis „abgeschaltet“); „📤 Selbst posten“: Plattform YouTube statt Threads (nur Morgenvideo, Wetterwissen, Abendvideo; nachreichen.py lädt auf YouTube hoch und vermerkt es); Hinweistexte „Facebook, Instagram und Threads“ → „Facebook und Instagram“; 🩺 Wochenbericht zählt YouTube statt Threads. Statistik behält Threads als Rückblick.</li>
 <li><b>14.12.2026, 07:15 Uhr – Morgenvideo verspätet (Bright-Sky-Ausfall), Ablauf gegen Hängen abgesichert:</b> Ein Prüflauf von 6:42 Uhr hing über 30 Min., weil fb_post.py jede Bright-Sky-Abfrage (12 Gemeinden) 5× mit langen Pausen wiederholte, und blockierte die Warteschlange. Neu: Bright Sky wird höchstens 2× kurz versucht; ist es einmal ausgefallen, im selben Lauf nur noch 1 Versuch (wie bei Open-Meteo), danach greifen die Ersatzquellen. Das Morgenvideo ging um 7:33 Uhr raus (Facebook, Instagram, Threads) und erstmals automatisch als Short auf YouTube (youtube.com/shorts/RBneHL00IVY); Warnungen kamen dabei direkt vom DWD.</li>
 <li><b>14.12.2026, 06:50 Uhr – Ersatzquellen bei Ausfall von Bright Sky:</b> Kingman meldete fehlendes Wettersymbol in der Temperaturkarte. Ursache: Bright Sky (api.brightsky.dev, Zugang zu DWD-Daten) seit der Nacht ausgefallen (Fehler 500/502) – betroffen waren Wettersymbol, „Max sagt“, Stundenvorhersage, amtliche Warnungen („Nicht verfügbar“), Regenradar. Neu (nach Kingmans „ok“): <b>Warnungen</b> holen Website, Max (kreis.py), Warn-Push (dwd_push.py) und Widget (widget_daten.py) bei Ausfall direkt beim DWD (warnapp-JSON, Warnzelle Odenwaldkreis 106437000; DWD-Stufe 2 gelb, 3 markant, 4 Unwetter, 5 extrem, Hitze 10/11; Vorabinformationen weggelassen). <b>Stundenvorhersage der Website</b> kommt bei Ausfall von Open-Meteo (ICON, mit Symbol, Regen, Wind, Wolken, Sonne) – Mehrmodell-Mischung läuft wie gewohnt darüber. Regenradar hat keinen Ersatz. Live geprüft: Symbol, „Max sagt“ und „Keine Warnungen · Quelle: DWD“ wieder da.</li>
 <li><b>13.12.2026, 23:33 Uhr – Frisches Abendvideo + erster öffentlicher YouTube-Short:</b> Kingman: „Machst du mir bitte ein frisches Abendvideo und lädst es noch auf YouTube hoch.“ Abendvideo neu gebaut (video-neu, art=abend, 23:31 Uhr, 84 Sek., nicht auf Facebook &amp; Co. gepostet) und öffentlich auf YouTube hochgeladen: „Wetter für morgen (Montag, 14.12.) – Bad König &amp; Odenwald | Max am Abend“ → youtube.com/shorts/yrkniSqIcKk. Dafür neuer Ablauf „YouTube nachreichen“ (youtube-nachreichen.yml, Auswahl Morgenvideo/Abendvideo/Wetterwissen): lädt das vorhandene Video nur auf YouTube hoch, mit normalem Titel und Beschreibung, vermerkt es im Merkzettel (erscheint im Reiter ▶️ YouTube) und schickt eine Push-Nachricht.</li>
@@ -2972,6 +2974,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <li><b>BDKNG-Logo in der Test-Zeile</b> (04.12.2026, 23:39 Uhr): Logo von Kingman (bdkng-logo.png, 240 px) steht links in der dezenten Zeile unter dem Titelbild statt 📰, im Dunkelmodus auf weißem Kärtchen. Weiterhin nur in der Testansicht ?bdkng=test; vor dem Freischalten Logo-Nutzung mit BDKNG abklären.</li>
 <li><b>Live-Vorschau BDKNG auf der Startseite (nur Test)</b> (04.12.2026, 23:33 Uhr): Testansicht wetter-badkoenig.de/?bdkng=test (Besucher sehen nichts): dezente Zeile direkt unter dem Titelbild „📰 Heute in Bad König · Beispielmeldung · mehr bei BDKNG ›“ (weiß, grüner Rand links; am Handy zweizeilig). Kingman: Banner/Karte/Termine-Streifen zu auffällig („viel dezenter“), Folge-Knöpfe und Verkehr-bei-Warnungen abgelehnt. Fußzeilen-Partnerlink weiter vorgesehen. Echte Meldungen erst mit Freigabe von BDKNG.</li>
 <li><b>Wetterfunktionen: Karte „🤝 BDKNG-Kasten“</b> (04.12.2026, 23:10 Uhr): Kingman: „ja“. Neue Karte ganz oben in Wetterfunktionen: Knopf „Kasten öffnen“, „📋 Code für BDKNG kopieren“ (iframe + Höhen-Anpassung, in der App über die WC-Brücke), aufklappbare Live-Vorschau des Kastens und Code zum Ansehen.</li>
+<li><b>YouTube statt Threads</b> (14.12.2026, 21:45 Uhr): Threads abgeschaltet; Tagesplan YouTube, Selbst posten mit YouTube, Wochenbericht mit YouTube; Video-Schlusstafel „Facebook, Instagram &amp; YouTube“ <span class="tg">neu 14.12.</span></li>
 <li><b>Ersatzquellen bei Bright-Sky-Ausfall</b> (14.12.2026, 06:50 Uhr): Warnungen dann direkt vom DWD (Website, Max, Warn-Push, Widget), Stundenvorhersage der Website von Open-Meteo; nur das Regenradar fällt dann aus <span class="tg">neu 14.12.</span></li>
 <li><b>Reiter ▶️ YouTube</b> (13.12.2026, 23:00 Uhr): eigener Reiter unter 🎬 Max nur für YouTube – Kanal-Status, Tagesplan YouTube, Was geht auf YouTube, letzte Uploads mit Links, Test-Knopf (privat); Nachreichen eines Videos nur auf YouTube über den Ablauf „YouTube nachreichen“ <span class="tg">neu 13.12.</span></li>
 <li><b>YouTube-Shorts</b> (13.12.2026, 22:55 Uhr): Morgenvideo, Abendvideo und Wetterwissen gehen automatisch zusätzlich als Short auf youtube.com/@wetterstation_badkoenig (öffentlich, direkt nach dem Facebook-Post); Push mit ✅/⚠️ YouTube; abschaltbar mit Variable YT_AUTO=aus; Test über Ablauf „YouTube-Test“ (privat) <span class="tg">neu 13.12.</span></li>
@@ -3307,6 +3310,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <div class="card">
 <h3 style="margin-top:0">🧑 Wer ist Max?</h3>
 <ul>
+<li><b>Schlusstafel mit YouTube</b> (14.12.2026, 21:45 Uhr): Die Tafel „Folgst du uns?“ am Ende von Morgen- und Abendvideo zeigt jetzt „+ Folgen · ❤ Liken · ↻ Teilen – auf Facebook, Instagram &amp; YouTube“ (vorher Threads). Gesprochen sagt Max weiterhin keine Plattformnamen. <span class="tg">neu 14.12.</span></li>
 <li>Comic-Wettersprecher für den Odenwald („Odenwald-Wetter“), freundlich und bodenständig; nennt immer Bad König und die Station; montags stellt er sich kurz vor</li>
 <li>Look: Wettersprecher mit Ansteckmikrofon, Kleidung passend zum Wetter (Tabelle unten)</li>
 <li><b>Max-Zusammenfassung in der Wetter-Prognose der Woche</b> (13.12.2026, 20:03 Uhr): Sonntags 20:30 Uhr kommt die Wochenprognose als Bildpost auf Facebook, Instagram und Threads (kein Video) – mit Max-Zusammenfassung, Sicherheitspunkten je Tag und ab Freitag Spannen; seit 20:06 Uhr Sonnenstunden gerundet und kürzere Fußzeile, damit mehr Platz für Max bleibt. <span class="tg">neu 13.12.</span></li>
@@ -3574,7 +3578,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
       <textarea id="glkText" rows="14" readonly style="width:100%;box-sizing:border-box;margin-top:4px"></textarea></div></div></div>
 <div class="card"><h3 style="margin-top:0">📤 Posten</h3>
   <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="b" id="glkPost">🖼️ Als Bildbeitrag posten</button><button class="b" id="glkStory" style="background:#7c3aed">📱 Als Story posten</button></div>
-  <p id="glkPostSt" style="color:var(--mut);font-size:14px;margin:8px 0 0">Beide Knöpfe rechnen die Karte zuerst mit den neuesten Daten. <b>Bildbeitrag</b>: Facebook, Instagram und Threads mit Text. <b>Story</b>: Facebook- und Instagram-Story (hochkant, ohne Text). Dauert ca. 3–5 Min., danach kommt eine Push-Nachricht. Jede Art höchstens einmal am Tag.</p></div>
+  <p id="glkPostSt" style="color:var(--mut);font-size:14px;margin:8px 0 0">Beide Knöpfe rechnen die Karte zuerst mit den neuesten Daten. <b>Bildbeitrag</b>: Facebook und Instagram mit Text. <b>Story</b>: Facebook- und Instagram-Story (hochkant, ohne Text). Dauert ca. 3–5 Min., danach kommt eine Push-Nachricht. Jede Art höchstens einmal am Tag.</p></div>
 </main>
 <!-- Zweite App „Wetterstation verwalten“ (01.12.2026) – nur für Kingman, Control Center als eigene App -->
 <main id="appv" hidden>
@@ -3748,7 +3752,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
     <section class="spalte" id="fbs_wp" style="scroll-margin-top:12px">
       <h2 class="sp">📅 Wetter-Prognose der Woche (Bildpost So 20:30) <span class="apb">🤖 AUTOPOST</span></h2>
       <div class="card" id="fb_wpBox">
-        <p class="hint">Geht jeden Sonntag um 20:30 Uhr automatisch als Bildbeitrag auf Facebook, Instagram und Threads (Montag bis Sonntag der neuen Woche). Sicherheitspunkte: ●●● Mo/Di, ●●○ Mi/Do, ●○○ ab Freitag nur Tendenz mit Spannen aus drei Modellen. Mo–Do aus derselben Grundlage wie Max. Unten das zuletzt gebaute Bild (Probe oder echt).</p>
+        <p class="hint">Geht jeden Sonntag um 20:30 Uhr automatisch als Bildbeitrag auf Facebook und Instagram (Montag bis Sonntag der neuen Woche). Sicherheitspunkte: ●●● Mo/Di, ●●○ Mi/Do, ●○○ ab Freitag nur Tendenz mit Spannen aus drei Modellen. Mo–Do aus derselben Grundlage wie Max. Unten das zuletzt gebaute Bild (Probe oder echt).</p>
         <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:flex-start"><img id="wpBild" alt="Wochenprognose" style="width:270px;max-width:100%;border-radius:10px;border:1px solid var(--line,#ddd)">
         <div style="flex:1;min-width:240px"><div id="wpInfo" class="hint">wird geladen …</div><textarea id="wpText" readonly style="width:100%;height:220px;margin-top:6px;font-size:12px"></textarea>
         <button id="wpNeu" class="btn" style="margin-top:8px">🔄 Probe erstellen (wird nicht gepostet)</button> <span id="wpNeuSt" class="hint"></span></div></div></div>
@@ -3787,7 +3791,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
         <p class="hint">Beispiele mit erfundenen DWD-Warnungen, erstellt mit demselben Programm wie die echten Meldungen. Normaler Frost kommt im Tagesbeitrag – als Sondermeldung nur <b>strenger</b> Frost.</p>
         <div id="fb_musterListe">wird geladen …</div></details>
       <details class="card" id="fb_dwdMusterBox" style="margin-top:14px" open><summary style="cursor:pointer;font-weight:700">🟠🔴🟣 Muster: So sehen DWD-Warnungen aus – Stufe 2 bis 4 (wird nicht gepostet)</summary>
-        <p class="hint">Diese Bilder gehen bei einer amtlichen DWD-Warnung automatisch raus – als Story und als Bildbeitrag auf Facebook, Instagram und Threads. Beispiele mit erfundenen Warnungen, gebaut mit demselben Programm wie die echten. Stufe 1 wird nicht gepostet. Das Unwetter-Video mit Max (Stufe 3/4) postest du selbst unter Max › ⚠️ Unwetter.</p>
+        <p class="hint">Diese Bilder gehen bei einer amtlichen DWD-Warnung automatisch raus – als Story und als Bildbeitrag auf Facebook und Instagram. Beispiele mit erfundenen Warnungen, gebaut mit demselben Programm wie die echten. Stufe 1 wird nicht gepostet. Das Unwetter-Video mit Max (Stufe 3/4) postest du selbst unter Max › ⚠️ Unwetter.</p>
         <div id="fb_dwdMuster">wird geladen …</div></details>
     </section>
 
@@ -3795,15 +3799,15 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
       <h2 class="sp">✋ Zum Selbst-Teilen <span class="apb man">✋ MANUELL POSTEN</span></h2>
       <div class="card fbinfo"><b>Wird nicht automatisch gepostet.</b> Hier liegt, was du bei Bedarf selbst teilst: der Frost-/Nebel-Hinweis (erscheint nur, wenn er dran ist) – seit 01.12.2026 direkt per Knopf als Bildbeitrag oder Story. Special-Videos, Unwetter-Specials und „Max erklärt“ haben eigene Menüpunkte.</div>
       <div id="fb_frostBox"></div>
-      <div class="card fbinfo" id="fb_uwsInfo"><b>🤖 Automatisch: Story + Warnbild · ✋ Video mit Max als Selbstpost (seit 08.12.2026).</b> Rund um die Uhr wird jede Minute geprüft (Cloudflare-Worker „dwd-wecker“, seit 18.11.2026; Reserve alle 15 Min.). Bei Stufe 2 (markantes Wetter) gehen eine orange Warn-Story und ein Warnbild-Beitrag raus, bei Stufe 3/4 die Unwetter-Story und ein Unwetter-Warnbild als Beitrag (Facebook, Instagram, Threads); bei Stufe 1 nichts. Nicht Gepostetes wird nachgeholt, solange die Warnung gilt. Bei Stufe 3/4 baut Max zusätzlich ein Warnvideo (Zeitraum, DWD-Beschreibung, Hinweis auf die Handlungsempfehlungen unter dwd.de) – das wird <b>nicht</b> automatisch gepostet: Du bekommst eine Push-Nachricht und postest es unten per Knopf. Probe ohne Posten: „Video neu erstellen“ → special-test.</div>
+      <div class="card fbinfo" id="fb_uwsInfo"><b>🤖 Automatisch: Story + Warnbild · ✋ Video mit Max als Selbstpost (seit 08.12.2026).</b> Rund um die Uhr wird jede Minute geprüft (Cloudflare-Worker „dwd-wecker“, seit 18.11.2026; Reserve alle 15 Min.). Bei Stufe 2 (markantes Wetter) gehen eine orange Warn-Story und ein Warnbild-Beitrag raus, bei Stufe 3/4 die Unwetter-Story und ein Unwetter-Warnbild als Beitrag (Facebook, Instagram); bei Stufe 1 nichts. Nicht Gepostetes wird nachgeholt, solange die Warnung gilt. Bei Stufe 3/4 baut Max zusätzlich ein Warnvideo (Zeitraum, DWD-Beschreibung, Hinweis auf die Handlungsempfehlungen unter dwd.de) – das wird <b>nicht</b> automatisch gepostet: Du bekommst eine Push-Nachricht und postest es unten per Knopf. Probe ohne Posten: „Video neu erstellen“ → special-test.</div>
       <div class="card fbinfo" id="fb_uwsTh"><b>So gehen Warnungen raus</b>
-      <div style="overflow-x:auto"><table style="margin-top:6px"><tr style="opacity:.7"><td>Warnung</td><td><span class="pf fb">f</span> Facebook</td><td><span class="pf ig">ig</span> Instagram</td><td><span class="pf th" style="background:#111;color:#fff">@</span> Threads</td></tr>
-        <tr><td>📅 Wetter-Prognose der Woche<br><small>sonntags 20:30 Uhr (neu 13.12.)</small></td><td>🖼️ Beitrag<span class="wzH" data-k="wochenprognose_zeit"></span></td><td>🖼️ Beitrag<span class="wzH" data-k="wochenprognose_zeit"></span></td><td>🖼️ Bildpost<span class="thH" data-k="wochenprognose"></span></td></tr>
-        <tr><td>🟠 DWD-Warnung Stufe 2<br><small>sofort, rund um die Uhr</small></td><td>📸 Warn-Story + 🖼️ Beitrag (Warnbild)<span class="wzH" data-k="fb_warn2_story_zeit|warn2_post_zeit"></span></td><td>📸 Warn-Story + 🖼️ Beitrag (Warnbild)<span class="wzH" data-k="warn2_story_zeit|warn2_post_zeit"></span></td><td>🖼️ Bildpost (Warnbild)<span class="thH" data-k="warn2-post"></span></td></tr>
-        <tr><td>🌊 Mümling-Hochwasser (Meldestufe 1–3)<br><small>sofort, rund um die Uhr (neu 10.12.)</small></td><td>📸 Hochwasser-Story + 🖼️ Beitrag<span class="wzH" data-k="fb_pegel_story_zeit|pegel_post_zeit"></span></td><td>📸 Hochwasser-Story + 🖼️ Beitrag<span class="wzH" data-k="pegel_story_zeit|pegel_post_zeit"></span></td><td>🖼️ Bildpost<span class="thH" data-k="pegel-post"></span></td></tr>
-        <tr><td>🔴 Unwetter Stufe 3/4<br><small>sofort</small></td><td>📸 Unwetter-Story + 🖼️ Beitrag (Warnbild)<span class="wzH" data-k="fb_uw3_story_zeit|uw3_post_zeit"></span></td><td>📸 Unwetter-Story + 🖼️ Beitrag (Warnbild)<span class="wzH" data-k="uw3_story_zeit|uw3_post_zeit"></span></td><td>🖼️ Bildpost<span class="thH" data-k="special-story"></span></td></tr>
-        <tr><td>⚠️ Unwetter-Video mit Max<br><small>✋ Selbstpost (seit 08.12.2026), wird bei Stufe 3/4 gebaut</small></td><td>🎥 Video<span class="wzH" data-k="special_zeit"></span></td><td>🎥 Reel<span class="wzH" data-k="special_zeit"></span></td><td>🎥 Video<span class="thH" data-k="special"></span></td></tr>
-        <tr><td>⚡ Sondermeldungen<br><small>zurzeit von Hand</small></td><td>🖼️ Beitrag<span class="wzH" data-k="sonder_zeit"></span></td><td>🖼️ Beitrag<span class="wzH" data-k="sonder_zeit"></span></td><td>🖼️ Bildpost</td></tr>
+      <div style="overflow-x:auto"><table style="margin-top:6px"><tr style="opacity:.7"><td>Warnung</td><td><span class="pf fb">f</span> Facebook</td><td><span class="pf ig">ig</span> Instagram</td><td><span class="pf yt" style="background:#ff0000;color:#fff">▶</span> YouTube</td></tr>
+        <tr><td>📅 Wetter-Prognose der Woche<br><small>sonntags 20:30 Uhr (neu 13.12.)</small></td><td>🖼️ Beitrag<span class="wzH" data-k="wochenprognose_zeit"></span></td><td>🖼️ Beitrag<span class="wzH" data-k="wochenprognose_zeit"></span></td><td>— nicht auf YouTube</td></tr>
+        <tr><td>🟠 DWD-Warnung Stufe 2<br><small>sofort, rund um die Uhr</small></td><td>📸 Warn-Story + 🖼️ Beitrag (Warnbild)<span class="wzH" data-k="fb_warn2_story_zeit|warn2_post_zeit"></span></td><td>📸 Warn-Story + 🖼️ Beitrag (Warnbild)<span class="wzH" data-k="warn2_story_zeit|warn2_post_zeit"></span></td><td>— nicht auf YouTube</td></tr>
+        <tr><td>🌊 Mümling-Hochwasser (Meldestufe 1–3)<br><small>sofort, rund um die Uhr (neu 10.12.)</small></td><td>📸 Hochwasser-Story + 🖼️ Beitrag<span class="wzH" data-k="fb_pegel_story_zeit|pegel_post_zeit"></span></td><td>📸 Hochwasser-Story + 🖼️ Beitrag<span class="wzH" data-k="pegel_story_zeit|pegel_post_zeit"></span></td><td>— nicht auf YouTube</td></tr>
+        <tr><td>🔴 Unwetter Stufe 3/4<br><small>sofort</small></td><td>📸 Unwetter-Story + 🖼️ Beitrag (Warnbild)<span class="wzH" data-k="fb_uw3_story_zeit|uw3_post_zeit"></span></td><td>📸 Unwetter-Story + 🖼️ Beitrag (Warnbild)<span class="wzH" data-k="uw3_story_zeit|uw3_post_zeit"></span></td><td>— nicht auf YouTube</td></tr>
+        <tr><td>⚠️ Unwetter-Video mit Max<br><small>✋ Selbstpost (seit 08.12.2026), wird bei Stufe 3/4 gebaut</small></td><td>🎥 Video<span class="wzH" data-k="special_zeit"></span></td><td>🎥 Reel<span class="wzH" data-k="special_zeit"></span></td><td>— nicht auf YouTube</td></tr>
+        <tr><td>⚡ Sondermeldungen<br><small>zurzeit von Hand</small></td><td>🖼️ Beitrag<span class="wzH" data-k="sonder_zeit"></span></td><td>🖼️ Beitrag<span class="wzH" data-k="sonder_zeit"></span></td><td>— nicht auf YouTube</td></tr>
       </table></div></div>
       <div id="fb_specialBox"></div>
       <div hidden><!-- Abendbeitrag-Bild und Tagesbild seit 15.11.2026 entfallen (Texte bleiben Beschreibung der Videos) -->
@@ -5156,31 +5160,19 @@ function tpLoad(){const _j=u=>fetch(u+'?v='+Date.now(),{cache:'no-store'}).then(
       dw.sort((a,b)=>(a.z||'99').localeCompare(b.z||'99')).forEach(d=>rows.push('<tr><td class="zt">'+(d.z||'–')+'</td><td><a onclick="show(\'son\')">DWD-Warnung: '+d.n+'</a></td><td style="white-space:nowrap"><span class="pf fb" title="Facebook">f</span><span class="pf ig" title="Instagram">ig</span> <span class="tpP au">🤖 Autopost · sofort</span></td><td>'+(d.ok?'<span class="tpP ok">✓ gepostet'+(d.z?' um '+d.z+' Uhr':'')+'</span>':'<span class="tpP wa">noch nicht gepostet</span>')+'</td><td style="color:var(--mut)">bei neuer Warnung</td></tr>'))}}
   rows.push('<tr><td class="zt">–</td><td><a onclick="show(\'bild\')">✋ Frost-/Nebel-Hinweis, Themenvideos</a></td><td><span class="tpP au">von Hand</span></td><td><span class="tpP au">bei Bedarf</span></td><td></td></tr>');
   $('tpTab').innerHTML=rows.join('');
-  /* Tagesplan Threads (19.11.2026): eigene Liste, Merker th_<datei> in gepostet.json */
-  {const TH=[],TL=x=>G[x+'_zeit']||'';
-   TH.push('<tr class="kopf"><td>Zeit</td><td>Beitrag</td><td>Art</td><td>Gepostet</td><td>Nächster Post</td></tr>');
-   const thPlan=T=>{const we=T.wd==0||T.wd==6,L=[],a=(h,n,k,f,ziel)=>L.push({h,n,k,f,ziel});
-     var mz_=we&&T.tag<'2026-12-12'?8:7;a(mz_,'🎬 Morgenvideo mit Max','wetter','Video','vid');a(mz_,'🌤️ Morgenbild (Morgen-Story)','story','Bild','vid');
-     if(T.dd=='01')a(21,'📆 Monatsrückblick mit Max','monat','Video','spv');
-     a(12,'🗺️ Mittagskarte','mittag','Bild','bild');
-     if(T.mm=='12'&&T.dd=='30')a(18,'🎆 Jahresrückblick mit Max','jahr','Video','spv');
-     if(T.wd>=1&&T.wd<=5)a(15,'💡 Wetterwissen mit Max','wissen','Video','ww');
-     var wo_=T.wd==0&&T.tag<'2026-12-13';   /* 08.12.2026: Wochenausblick gestrichen */
-     if(!wo_)a(19,'🎙️ Abendvideo mit Max','abendvideo','Video','vid');
-     if(wo_)a(20,'📅 Wochenausblick mit Max','woche','Video','vid');
-     a(wo_?20:19,'🌙 Abendbild (Abend-Story)','abendstory','Bild','vid');
-     L.sort((x,y)=>x.h-y.h);return L};
-   const thNext=(k,abTag,abH)=>{for(const T of TAGE){for(const y of thPlan(T)){if(y.k!==k)continue;if(T.tag<abTag||(T.tag===abTag&&y.h<=abH))continue;
+  /* Tagesplan YouTube (14.12.2026, ersetzt Tagesplan Threads): Liste „youtube“ in gepostet.json (art, zeit, ok) */
+  {const TH=[],YL=(G.youtube||[]),YB='<span class="pf yt" title="YouTube" style="background:#ff0000;color:#fff">▶</span>';
+   TH.push('<tr class="kopf"><td>Zeit</td><td>Beitrag</td><td>Art</td><td>Hochgeladen</td><td>Nächster Upload</td></tr>');
+   const ytPlan=T=>{const L=[],a=(h,n,k,ziel)=>L.push({h,n,k,ziel});
+     a(7,'🎬 Morgenvideo mit Max','video','vid');if(T.wd>=1&&T.wd<=5)a(15,'💡 Wetterwissen mit Max','wissen','ww');a(19,'🎙️ Abendvideo mit Max','abend','vid');return L};
+   const ytNext=(k,abTag,abH)=>{for(const T of TAGE){for(const y of ytPlan(T)){if(y.k!==k)continue;if(T.tag<abTag||(T.tag===abTag&&y.h<=abH))continue;
        return (T.tag===TAGE[0].tag?'heute':T.tag===TAGE[1].tag?'morgen':WT[T.wd]+' '+T.dd+'.'+T.mm+'.')+' '+y.h+':00'}}return '–'};
    for(let o=0;o<2;o++){const T=TAGE[o],tag=T.tag;
      TH.push('<tr class="tag"><td colspan="5">'+(o?'Morgen':'Heute')+' · '+WT[T.wd]+', '+T.dd+'.'+T.mm+'.</td></tr>');
-     thPlan(T).forEach(x=>{const t=new Date(tag+'T'+String(x.h).padStart(2,'0')+':00:00'),z=TL('th_'+x.k),done=z.slice(0,10)===tag,vorbei=now>t;
-       const st=done?'<span class="tpP ok">✓ gepostet um '+z.slice(11,16)+' Uhr</span>':vorbei?(tag<'2026-11-19'||(tag==='2026-11-19'&&x.h<19)?'<span class="tpP au">vor dem Start</span>':'<span class="tpP wa">noch nicht gepostet</span>'):'<span class="tpP tpl">geplant</span>';
-       TH.push('<tr><td class="zt">'+x.h+':00</td><td><a onclick="show(\''+x.ziel+'\')">'+x.n+'</a></td><td style="white-space:nowrap"><span class="pf th" title="Threads">@</span> <span class="tpP au">🤖 Autopost · '+x.f+'</span></td><td>'+st+'</td><td style="white-space:nowrap;color:var(--mut)">'+(done||vorbei?thNext(x.k,tag,x.h):'—')+'</td></tr>')});
-     {const z=TL('th_glaette'),gp=z.slice(0,10)===tag;if(gp)TH.push('<tr><td class="zt">'+z.slice(11,16)+'</td><td><a onclick="show(\'glk\')">🧊 Glätte-Karte der Gemeinden</a></td><td style="white-space:nowrap"><span class="pf th" title="Threads">@</span> <span class="tpP">✋ von Hand</span></td><td><span class="tpP ok">✓ gepostet um '+z.slice(11,16)+' Uhr</span></td><td></td></tr>')}
-     if(!o){[['th_warn2-story','🟠 Warn-Story (Stufe 2) als Bild','Bild'],['th_warn2-post','🟠 DWD-Warnung (Stufe 2) als Bild','Bild'],['th_special','⚠️ Unwetter-Special (Stufe 3/4)','Video']].forEach(([k,n,f])=>{const z=TL(k);
-       if(z.slice(0,10)===tag)TH.push('<tr><td class="zt">'+z.slice(11,16)+'</td><td><a onclick="show(\'uws\')">'+n+'</a></td><td style="white-space:nowrap"><span class="pf th" title="Threads">@</span> <span class="tpP au">🤖 Autopost · '+f+'</span></td><td><span class="tpP ok">✓ gepostet um '+z.slice(11,16)+' Uhr</span></td><td></td></tr>')});
-       TH.push('<tr><td class="zt">–</td><td><a onclick="show(\'uws\')">⚠️ DWD-Warnungen</a></td><td style="white-space:nowrap"><span class="pf th" title="Threads">@</span> <span class="tpP au">🤖 Autopost · sofort</span></td><td><span class="tpP au">bei Warnung</span></td><td style="color:var(--mut)">rund um die Uhr</td></tr>')}}
+     ytPlan(T).forEach(x=>{const t=new Date(tag+'T'+String(x.h).padStart(2,'0')+':00:00'),e=YL.find(y=>y.art===x.k&&(y.zeit||'').slice(0,10)===tag),vorbei=now>t;
+       const st=e?(e.ok?'<span class="tpP ok">✓ online um '+e.zeit.slice(11,16)+' Uhr</span>'+(e.id?' <a href="https://youtube.com/shorts/'+e.id+'" target="_blank" rel="noopener">▶</a>':''):'<span class="tpP wa">⚠️ nicht geklappt</span>'):vorbei?'<span class="tpP wa">noch nicht hochgeladen</span>':'<span class="tpP tpl">geplant</span>';
+       TH.push('<tr><td class="zt">'+x.h+':00</td><td><a onclick="show(\''+x.ziel+'\')">'+x.n+'</a></td><td style="white-space:nowrap">'+YB+' <span class="tpP au">🤖 Autopost · Short</span></td><td>'+st+'</td><td style="white-space:nowrap;color:var(--mut)">'+(e||vorbei?ytNext(x.k,tag,x.h):'—')+'</td></tr>')})}
+   TH.push('<tr><td class="zt">–</td><td><a onclick="show(\'yt\')">▶️ Alles zu YouTube</a></td><td colspan="3" style="color:var(--mut)">Storys, Bilder, Warnungen und Specials gehen nicht auf YouTube</td></tr>');
    $('thTab').innerHTML=TH.join('')}
   if(next){const m=Math.round((next.t-now)/6e4),h=Math.floor(m/60);$('tpNext').innerHTML='<b>Als Nächstes:</b> '+next.x.n+' – '+(next.o?'morgen':'heute')+' um '+next.x.h+':00 Uhr · in '+(h?h+' Std. ':'')+(m%60)+' Min.'}
   else $('tpNext').innerHTML='<b>Als Nächstes:</b> heute und morgen ist nichts mehr geplant.'})}
@@ -5393,12 +5385,12 @@ function fbInit(){
     var art = ['🤖', '🤖', '🤖', '🤖', '🤖', '🤖', '— gestrichen', '🤖 30.12.', '🤖 bei DWD', '🤖 am 1.'];
     var format = ['🎥 Video', '🖼️ Story', '🖼️ Bild', '🖼️ Story', '🎥 Video', '🖼️ Story', '🎥 Video', '🎥 Video', '🖼️ Bild', '🎥 Video'];
     var FB = '<span class="pf fb" title="Facebook">f</span>', IG = '<span class="pf ig" title="Instagram">ig</span>';
-    var TH = '<span class="pf th" title="Threads" style="background:#111;color:#fff">@</span>';   /* 19.11.2026: Threads */
-    var thKey = ['wetter', 'story', 'mittag', null, 'abendvideo', 'abendstory', 'woche', 'jahr', 'sonder', 'monat'];
-    var thFmt = ['🎥 Video', '🖼️ Bildpost (Threads hat keine Stories)', '🖼️ Bildpost', '— geht nicht auf Threads (die Mittagskarte kommt dort schon als Bildpost)', '🎥 Video', '🖼️ Bildpost (Threads hat keine Stories)', '🎥 Video', '🎥 Video', '🖼️ Bildpost, sobald eine Sondermeldung gepostet wird', '🎥 Video'];
+    var TH = '<span class="pf yt" title="YouTube" style="background:#ff0000;color:#fff">▶</span>';   /* 14.12.2026: YouTube statt Threads */
+    var thKey = ['video', null, null, null, 'abend', null, null, null, null, null];
+    var thFmt = ['🎥 Short', '— nicht auf YouTube', '— nicht auf YouTube', '— nicht auf YouTube', '🎥 Short', '— nicht auf YouTube', '—', '— nicht auf YouTube', '— nicht auf YouTube', '— nicht auf YouTube'];
     function thGepostet(i) { var k = thKey[i]; if (!k) return { t: '—', cls: '' };
-      var z = k === 'sonder' ? Object.keys(G).filter(function (x) { return /^th_.*_zeit$/.test(x) && x.indexOf('sonder') >= 0; }).map(function (x) { return G[x]; }).sort().pop() : G['th_' + k + '_zeit'];
-      return z ? zeitTxt(z) : { t: 'noch nie', cls: '' }; }
+      var e = (G.youtube || []).filter(function (y) { return y.art === k && y.ok; })[0];
+      return e ? zeitTxt(e.zeit) : { t: 'noch nie', cls: '' }; }
     var fbFmt = ['🎥 Video', '📸 Story', '🖼️ Bildpost', '📸 Story', '🎥 Video', '📸 Story', '🎥 Video', '🎥 Video', '🖼️ Bildpost', '🎥 Video'];
     var igFmt = ['🎥 Reel', '📸 Story', '🖼️ Bildpost', '📸 Story', '🎥 Reel', '📸 Story', '🎥 Reel', '🎥 Reel', '🖼️ Bildpost', '🎥 Reel'];
     function plGep(i, pre) { var k = postKey[i]; if (!k) return { t: '—', cls: '' };   /* Stories: Instagram = key, Facebook = fb_key; sonst gemeinsam */
@@ -5422,7 +5414,7 @@ function fbInit(){
         '<tr><td>Nächster Post</td><td><b>' + plan(i) + '</b></td></tr>' +
         '<tr><td>' + FB + ' Facebook</td><td>' + fbFmt[i] + ' · zuletzt: <span class="' + plGep(i, 'fb_').cls + '">' + plGep(i, 'fb_').t + '</span></td></tr>' +
         '<tr><td>' + IG + ' Instagram</td><td>' + igFmt[i] + ' · zuletzt: <span class="' + plGep(i, '').cls + '">' + plGep(i, '').t + '</span></td></tr>' +
-        '<tr><td>' + TH + ' Threads</td><td>' + thFmt[i] + (thKey[i] ? ' · zuletzt: <span class="' + thGepostet(i).cls + '">' + thGepostet(i).t + '</span>' : '') + '</td></tr></table>';
+        '<tr><td>' + TH + ' YouTube</td><td>' + thFmt[i] + (thKey[i] ? ' · zuletzt: <span class="' + thGepostet(i).cls + '">' + thGepostet(i).t + '</span>' : '') + '</td></tr></table>';
     });
     document.getElementById('fb_letzteListe').innerHTML = quellen.map(function (x, i) {
       if (planKey[i] === 'woche') return '';   /* 08.12.2026: Wochenausblick gestrichen */
@@ -5493,7 +5485,7 @@ function fbInit(){
     var src = 'https://wetter-badkoenig.de/fb/special.mp4?v=' + v, sb = null, c = document.createElement('div'); c.className = 'card';
     c.innerHTML = '<div class="vhead sp">⚠️ Unwetter-Video mit Max · ' + Math.round(j.dauer) + ' Sek. <span class="apb man">✋ SELBSTPOST</span></div><div class="datum"></div>' +
       '<video controls playsinline preload="metadata"></video>' +
-      '<button class="prim hpVid" style="width:100%;margin:8px 0 4px;background:#b91c1c">🎥 Jetzt als Video posten (Facebook, Instagram, Threads)</button><p class="hint hpSt">Wird nicht mehr automatisch gepostet – Story und Warnbild gehen automatisch raus. Das Video postest du hier selbst (bis 24 Std. nach dem Erstellen).</p>' +
+      '<button class="prim hpVid" style="width:100%;margin:8px 0 4px;background:#b91c1c">🎥 Jetzt als Video posten (Facebook, Instagram)</button><p class="hint hpSt">Wird nicht mehr automatisch gepostet – Story und Warnbild gehen automatisch raus. Das Video postest du hier selbst (bis 24 Std. nach dem Erstellen).</p>' +
       '<div class="btns"><button class="prim teilen">📤 Special teilen</button>' +
       '<a class="btn sec" download="odenwald-wetter-special.mp4" style="grid-column:1 / -1">💾 Video speichern</a></div>';
     c.querySelector('video').src = src; c.querySelector('a').href = src;
@@ -5657,7 +5649,7 @@ function fbInit(){
         '<div class="btns"><button class="prim hpPost">🖼️ Als Bildbeitrag posten</button><button class="prim hpStory" style="background:#7c3aed">📱 Als Story posten</button></div>' +
         '<div class="btns"><button class="prim teilen">📤 Hinweis teilen</button><button class="sec">📋 Text kopieren</button>' +
         '<a class="btn sec" download="frost-hinweis.jpg">💾 Bild speichern</a></div>' +
-        '<p class="hint hpSt">Wird nicht automatisch gepostet – du entscheidest selbst. Text vorher gern anpassen. „Als Bildbeitrag posten“ postet direkt auf Facebook, Instagram und Threads (mit deinem Text), „Als Story posten“ als Facebook- und Instagram-Story.</p>';
+        '<p class="hint hpSt">Wird nicht automatisch gepostet – du entscheidest selbst. Text vorher gern anpassen. „Als Bildbeitrag posten“ postet direkt auf Facebook und Instagram (mit deinem Text), „Als Story posten“ als Facebook- und Instagram-Story.</p>';
       c.querySelector('img').src = src; c.querySelector('a').href = src;
       var ta = c.querySelector('textarea'); ta.value = text;
       var bt = c.querySelectorAll('button');
@@ -6307,7 +6299,7 @@ body.rf #cc .ccMehr>summary{display:none}
   document.body.classList.add('rf');
   var G=[
    {k:'start',ic:'🟢',n:'Start',s:'Läuft alles?',t:[['cc','🟢 Start']]},
-   {k:'plan',ic:'📅',n:'Tagesplan',s:'Was wird gepostet?',t:[['rfPlan','🗓️ Plan'],['th','🧵 Threads nachreichen'],['rfInfo','ℹ️ Was geht wohin?']]},
+   {k:'plan',ic:'📅',n:'Tagesplan',s:'Was wird gepostet?',t:[['rfPlan','🗓️ Plan'],['rfInfo','ℹ️ Was geht wohin?']]},
    {k:'max',ic:'🎬',n:'Max',s:'Videos, Storys, Unwetter',t:[['vid','🎬 Videos'],['sto','📸 Storys & Bilder'],['uws','⚠️ Unwetter'],['glk','🧊 Glätte-Karte'],['ww','💡 Wetterwissen'],['vs','🎤 Vorstellung'],['thv','✋ Zum Selbst-Posten'],['spost','📤 Selbst posten'],['yt','▶️ YouTube']]},
    {k:'wa',ic:'📲',n:'WhatsApp',s:'Im Kanal teilen',t:[['wat','📲 WhatsApp teilen']]},
    {k:'web',ic:'🌐',n:'Website',s:'Besucher, Lernkurve',t:[['web','📈 Besucher'],['rfStat','📡 Stationen'],['lk','🧠 Lernkurve'],['tk','📰 Newsticker'],['rfSoc','📱 Social Media']]},
@@ -6347,7 +6339,7 @@ body.rf #cc .ccMehr>summary{display:none}
     var o='<details class="card"'+(offen?' open':'')+'><summary style="cursor:pointer;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><b style="font-size:16px">🩺 Woche '+esc(b.woche)+'</b><span class="gsB" style="background:'+(h.length?'#fef3c7;color:#92400e':'#dcfce7;color:#166534')+'">'+(h.length?h.length+' Hinweis'+(h.length>1?'e':''):'alles gut')+'</span></summary>'
      +'<div style="color:var(--mut);font-size:12px;margin-top:4px">erstellt '+esc(b.erstellt.slice(8,10)+'.'+b.erstellt.slice(5,7)+'. '+b.erstellt.slice(11))+' Uhr</div>'
      +'<div class="gsK"><div><small>Posts</small><b>'+b.posts_ist+' / '+b.posts_soll+'</b></div><div><small>Posts geklappt</small><b>'+pr+' %</b></div><div><small>Station online</small><b>'+(b.station_online==null?'–':String(b.station_online).replace('.',',')+' %')+'</b></div><div><small>DWD-Warnungen gepostet</small><b>'+b.warnungen+'</b></div></div>'
-     +'<table class="gsT"><tr><td>Bereich</td><td>Facebook / Instagram</td><td>Threads</td></tr>'+(b.posts||[]).map(function(p){return '<tr><td>'+esc(p.name)+'</td>'+zel(p.fb,p.fb_soll)+zel(p.th,p.th_soll)+'</tr>'}).join('')+'</table>'
+     +'<table class="gsT"><tr><td>Bereich</td><td>Facebook / Instagram</td><td>'+((b.posts||[]).some(function(p){return 'yt' in p})?'YouTube':'Threads')+'</td></tr>'+(b.posts||[]).map(function(p){return '<tr><td>'+esc(p.name)+'</td>'+zel(p.fb,p.fb_soll)+('yt' in p?zel(p.yt,p.yt_soll):zel(p.th,p.th_soll))+'</tr>'}).join('')+'</table>'
      +'<h4 style="margin:16px 0 4px">Hinweise</h4>'+(h.length?h.map(function(x){return '<div class="gsH">'+(x.tag?esc(x.tag.slice(8,10)+'.'+x.tag.slice(5,7)+'. · '):'')+esc(x.text)+'</div>'}).join(''):'<div class="gsOk">Keine – alles lief rund.</div>')
      +'<h4 style="margin:16px 0 4px">Datenlücken Odenwald</h4><div style="font-size:14px;color:var(--mut)">'+Object.keys(b.abdeckung||{}).map(function(k){var v=b.abdeckung[k];return esc(k)+' <b style="color:'+(v>=97?'#16a34a':'#d97706')+'">'+String(v).replace('.',',')+' %</b>'}).join(' · ')+'</div>'
      +((b.ablauf_fehler||[]).length?'<h4 style="margin:16px 0 4px">Fehlgeschlagene GitHub-Abläufe</h4><div style="font-size:14px">'+b.ablauf_fehler.map(function(a){return esc(a.name)+' ('+a.anzahl+'×)'}).join(' · ')+'</div>':'')
@@ -6417,7 +6409,7 @@ body.rf #cc .ccMehr>summary{display:none}
   var fb=document.getElementById('feBadge'),rb=document.getElementById('rfBadge');function bd(){if(!fb||!rb)return;rb.textContent=fb.textContent;rb.style.display=fb.style.display}
   if(fb)new MutationObserver(bd).observe(fb,{attributes:true,childList:true,subtree:true,characterData:true});
   // 29.11.2026: Link „Alte Ansicht“ entfernt (Kingman)
-  // 19.11.2026, 22:10: Tagesplan neu – eine Liste für Facebook, Instagram und Threads
+  // 19.11.2026, 22:10: Tagesplan neu – eine Liste für Facebook und Instagram
   (function(){
    var inf=mk('rfInfo'),thm=document.getElementById('th');
    if(thm){var ip=thm.querySelector('p');var ic=thm.querySelector('.card[style*="overflow-x"]');if(ip)inf.appendChild(ip);if(ic){ic.style.maxWidth='none';inf.appendChild(ic)}}
@@ -6912,7 +6904,7 @@ body.rf #cc .ccMehr>summary{display:none}
         +(vf+va?'<h3 style="margin-top:16px">👁️ Wer sieht eure Beiträge?</h3><div style="display:flex;height:14px;border-radius:7px;overflow:hidden;margin:8px 0"><i style="width:'+pf+'%;background:#1877f2"></i><i style="flex:1;background:#93c5fd"></i></div><div style="font-size:13px;color:var(--mut)"><b style="color:var(--ink)">'+pf+' %</b> eure Follower · <b style="color:var(--ink)">'+(100-pf)+' %</b> andere'+(pf<30?' – eure Beiträge werden weit über die Seite hinaus ausgespielt 👍':'')+'</div>':'')+'</div>'}
      /* Herkunft */
      var dm=(D.fb&&D.fb.orte)||(D.ig&&D.ig.demografie&&D.ig.demografie.city),he='<div class="k"><h3>📍 Woher eure Follower kommen</h3>'+(dm?'<div style="font-size:14px">'+Object.keys(dm).sort(function(a,b){return dm[b]-dm[a]}).slice(0,8).map(function(k){return k.split(',')[0]+' <b>'+dm[k]+'</b>'}).join(' · ')+'</div>':'<p class="sb">Meta zeigt Orte, Alter und Geschlecht erst ab 100 Followern. Aktuell: '+N(D.fb.follower)+' auf Facebook, '+N(D.ig.follower)+' auf Instagram – erscheint dann von selbst.</p>')+'</div>';
-     $$('rfSoI').innerHTML=h+vid+'<div class="g2">'+fv+vw+'</div>'+'<div class="g2">'+rx+fd+'</div>'+tp+'<div class="g2">'+vs+(hm||he)+'</div><p style="color:var(--mut);font-size:13px">Daten werden jede Nacht um 3:10 Uhr von Facebook, Instagram und Threads abgeholt · Stand: '+new Date(D.stand).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})+' Uhr</p>';
+     $$('rfSoI').innerHTML=h+vid+'<div class="g2">'+fv+vw+'</div>'+'<div class="g2">'+rx+fd+'</div>'+tp+'<div class="g2">'+vs+(hm||he)+'</div><p style="color:var(--mut);font-size:13px">Daten werden jede Nacht um 3:10 Uhr von Facebook und Instagram abgeholt · Stand: '+new Date(D.stand).toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})+' Uhr</p>';
      $$('rfSoI').querySelectorAll('.rfLb a b').forEach(function(e,i){var b=window._rfSoLB[i];e.textContent=(b.text||ART[b.art]||'').split('\n')[0].slice(0,70)});
      T.forEach(function(b,i){var e=$$('rfSoI').querySelectorAll('.tp a b')[i];if(e)e.textContent=(b.text||ART[b.art]).split('\n')[0].slice(0,70)});
      var vs2=$$('rfSoVS');if(vs2)vs2.onchange=function(){window._rfSoV=vs2.value;draw()};
@@ -7240,7 +7232,7 @@ async function spielLaden(){
 window.handPost=async function(typ,art,text,sonderTyp,knopf,status){var tok=window.kzFbTok&&window.kzFbTok(),key=typ=='frost'?'frost':typ=='unwettervideo'?'special':'sonder-'+(sonderTyp||''),L=window.hpZeile?window.hpZeile(knopf):status;
  function zeig(t,c){L.textContent=t;L.style.display='';L.style.color=c||''}
  if(!tok){zeig('🔑 Noch kein GitHub-Schlüssel hinterlegt.');return}
- var was=typ=='unwettervideo'?'Unwetter-Video mit Max als Video (Facebook, Instagram, Threads)':(typ=='frost'?'Frost-Hinweis':'Sondermeldung')+(art=='story'?' als Story (Facebook + Instagram)':' als Bildbeitrag (Facebook, Instagram, Threads)');
+ var was=typ=='unwettervideo'?'Unwetter-Video mit Max als Video (Facebook, Instagram)':(typ=='frost'?'Frost-Hinweis':'Sondermeldung')+(art=='story'?' als Story (Facebook + Instagram)':' als Bildbeitrag (Facebook, Instagram)');
  if(!confirm(was+' jetzt posten?'+(typ=='frost'?'\n\nDer Frost wird vorher nochmal geprüft – ist er nicht sicher, wird nichts gepostet.':'')))return;
  knopf.disabled=true;zeig('⏳ Wird gestartet …','#2563eb');
  try{var r=await fetch('https://api.github.com/repos/sakomobil-beep/wetterstation/actions/workflows/hand-post.yml/dispatches',{method:'POST',headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json'},body:JSON.stringify({ref:'main',inputs:{typ:typ,art:art,sonder_typ:sonderTyp||'',text:art=='story'?'':(text||'')}})});
@@ -7263,7 +7255,7 @@ window.glkLaden=function(){var W='https://wetter-badkoenig.de/',v='?v='+Date.now
  });
  if($$('glkPost')._an)return;$$('glkPost')._an=1;
  function los(art){return async function(){var tok=window.kzFbTok&&window.kzFbTok(),B=$$(art=='story'?'glkStory':'glkPost'),S=window.hpZeile?window.hpZeile(B):$$('glkPostSt');S.style.display='';if(!tok){S.textContent='🔑 Noch kein GitHub-Schlüssel hinterlegt.';return}
-  if(!confirm(art=='story'?'Glätte-Karte jetzt neu berechnen und als Story auf Facebook und Instagram posten?':'Glätte-Karte jetzt neu berechnen und als Bildbeitrag auf Facebook, Instagram und Threads posten?'))return;B.disabled=true;S.textContent='⏳ Wird gestartet …';
+  if(!confirm(art=='story'?'Glätte-Karte jetzt neu berechnen und als Story auf Facebook und Instagram posten?':'Glätte-Karte jetzt neu berechnen und als Bildbeitrag auf Facebook und Instagram posten?'))return;B.disabled=true;S.textContent='⏳ Wird gestartet …';
   try{var r=await fetch('https://api.github.com/repos/sakomobil-beep/wetterstation/actions/workflows/glaette-karte.yml/dispatches',{method:'POST',headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json'},body:JSON.stringify({ref:'main',inputs:{art:art}})});
    S.textContent=r.status==204?'':'❌ Start nicht möglich ('+r.status+')';if(r.status==204){if(window.hpKlick)window.hpKlick('glaette',art)}else B.disabled=false;setTimeout(window.glkLaden,300000)}
   catch(e){S.textContent=/Abgebrochen/.test(e.message)?'Abgebrochen – nichts gestartet.':'❌ GitHub nicht erreichbar.';B.disabled=false}}}
@@ -7462,7 +7454,7 @@ window.glkLaden=function(){var W='https://wetter-badkoenig.de/',v='?v='+Date.now
 </script>
 <main id="yt" hidden>
 <h1 style="margin-top:0">▶️ YouTube</h1>
-<p style="color:var(--mut);margin-top:-6px">Alles, was automatisch auf <b>youtube.com/@wetterstation_badkoenig</b> online geht – läuft getrennt von Facebook, Instagram und Threads, startet aber direkt nach dem Facebook-Post desselben Videos.</p>
+<p style="color:var(--mut);margin-top:-6px">Alles, was automatisch auf <b>youtube.com/@wetterstation_badkoenig</b> online geht – läuft getrennt von Facebook und Instagram, startet aber direkt nach dem Facebook-Post desselben Videos.</p>
 <div class="card"><div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
   <img src="https://wetter-badkoenig.de/youtube-profil.jpg" onerror="this.style.display='none'" alt="" width="76" height="76" style="border-radius:50%">
   <div style="flex:1;min-width:220px"><h3 style="margin:0">Private Wetterstation Bad König</h3><div style="color:var(--mut);font-size:14px">@wetterstation_badkoenig · Shorts (hochkant, unter 3 Min.) · seit 13.12.2026</div>
@@ -7504,7 +7496,7 @@ window.ytLaden=function(){var $$=function(i){return document.getElementById(i)},
 </script>
 <main id="spost" hidden>
 <h1 style="margin-top:0">📤 Selbst posten</h1>
-<p style="color:var(--mut);margin-top:-6px">Falls etwas hängen geblieben ist: Bilder, Stories und Videos von heute selbst auf <b>Facebook</b>, <b>Instagram</b> und <b>Threads</b> posten. Bei jedem Inhalt siehst du, wo er heute schon automatisch erschienen ist – Häkchen nur dort setzen, wo er noch fehlt.</p>
+<p style="color:var(--mut);margin-top:-6px">Falls etwas hängen geblieben ist: Bilder, Stories und Videos von heute selbst auf <b>Facebook</b> und <b>Instagram</b> posten – Morgenvideo, Wetterwissen und Abendvideo auch auf <b>YouTube</b>. Bei jedem Inhalt siehst du, wo er heute schon automatisch erschienen ist – Häkchen nur dort setzen, wo er noch fehlt.</p>
 <div id="spListe"><div class="card">wird geladen …</div></div>
 <p style="font-size:12.5px;color:var(--mut)">Gepostet wird über den Ablauf „Selbst posten (Wetter Control)“ (dauert 1–3 Min., Videos länger). Erfolge werden vermerkt, damit der Automatik-Lauf nicht doppelt postet. Du bekommst eine Push-Nachricht.</p>
 </main>
@@ -7523,20 +7515,21 @@ window.ytLaden=function(){var $$=function(i){return document.getElementById(i)},
 <script>
 (function () {
   var BASIS = 'https://wetter-badkoenig.de/fb/', API = 'https://api.github.com/repos/sakomobil-beep/wetterstation/actions/workflows/nachreichen.yml';
-  // Datei, Begleit-JSON, Merkzettel-Schlüssel (Facebook / Instagram / Threads)
+  // Datei, Begleit-JSON, Merkzettel-Schlüssel (Facebook / Instagram / YouTube – 14.12.2026 statt Threads)
   var LISTE = [
-    { ic: '🎬', n: 'Morgenvideo', datei: 'wetter.mp4', json: 'wetter.json', art: 'video', m: ['video', 'video', 'th_wetter'] },
-    { ic: '🗺️', n: 'Mittagskarte', datei: 'mittag.jpg', json: 'mittag.json', art: 'quer', m: ['mittag', 'mittag', 'th_mittag'] },
-    { ic: '💡', n: 'Wetterwissen', datei: 'wissen.mp4', json: 'wissen.json', art: 'video', m: ['wissen', 'wissen', 'th_wissen'] },
-    { ic: '🌙', n: 'Abendvideo', datei: 'abendvideo.mp4', json: 'abendvideo.json', art: 'video', m: ['abend', 'abend', 'th_abendvideo'] },
-    { ic: '📸', n: 'Morgen-Story', datei: 'story.jpg', json: 'story.json', art: 'hoch', m: ['fb_story', 'story', 'th_story'] },
-    { ic: '📸', n: 'Mittags-Story', datei: 'mittagstory.jpg', json: 'mittagstory.json', art: 'hoch', m: ['fb_mittagstory', 'mittagstory', 'th_mittagstory'] },
-    { ic: '📸', n: 'Abend-Story', datei: 'abendstory.jpg', json: 'abendstory.json', art: 'hoch', m: ['fb_abendstory', 'abendstory', 'th_abendstory'] },
-    { ic: '🧊', n: 'Glätte-Karte', datei: 'glaette.jpg', json: 'glaette.json', art: 'quer', m: ['glaette', 'glaette', 'th_glaette'] },
-    { ic: '📅', n: 'Wochenprognose', datei: 'wochenprognose.jpg', json: 'wochenprognose.json', art: 'hoch', nurNeu: 30, m: ['wochenprognose', 'wochenprognose', 'th_wochenprognose'] },
-    { ic: '⚠️', n: 'DWD-Warnung', datei: 'warn2-post.jpg', json: 'warn2.json', art: 'quer', nurNeu: 36, m: ['warn2_post', 'warn2_post', 'th_warn2-post'] },
+    { ic: '🎬', n: 'Morgenvideo', datei: 'wetter.mp4', json: 'wetter.json', art: 'video', m: ['video', 'video', 'yt_video'] },
+    { ic: '🗺️', n: 'Mittagskarte', datei: 'mittag.jpg', json: 'mittag.json', art: 'quer', m: ['mittag', 'mittag', null] },
+    { ic: '💡', n: 'Wetterwissen', datei: 'wissen.mp4', json: 'wissen.json', art: 'video', m: ['wissen', 'wissen', 'yt_wissen'] },
+    { ic: '🌙', n: 'Abendvideo', datei: 'abendvideo.mp4', json: 'abendvideo.json', art: 'video', m: ['abend', 'abend', 'yt_abend'] },
+    { ic: '📸', n: 'Morgen-Story', datei: 'story.jpg', json: 'story.json', art: 'hoch', m: ['fb_story', 'story', null] },
+    { ic: '📸', n: 'Mittags-Story', datei: 'mittagstory.jpg', json: 'mittagstory.json', art: 'hoch', m: ['fb_mittagstory', 'mittagstory', null] },
+    { ic: '📸', n: 'Abend-Story', datei: 'abendstory.jpg', json: 'abendstory.json', art: 'hoch', m: ['fb_abendstory', 'abendstory', null] },
+    { ic: '🧊', n: 'Glätte-Karte', datei: 'glaette.jpg', json: 'glaette.json', art: 'quer', m: ['glaette', 'glaette', null] },
+    { ic: '📅', n: 'Wochenprognose', datei: 'wochenprognose.jpg', json: 'wochenprognose.json', art: 'hoch', nurNeu: 30, m: ['wochenprognose', 'wochenprognose', null] },
+    { ic: '⚠️', n: 'DWD-Warnung', datei: 'warn2-post.jpg', json: 'warn2.json', art: 'quer', nurNeu: 36, m: ['warn2_post', 'warn2_post', null] },
   ];
-  var PL = [['fb', 'Facebook'], ['ig', 'Instagram'], ['th', 'Threads']];
+  var PL = [['fb', 'Facebook'], ['ig', 'Instagram'], ['yt', 'YouTube']];
+  function ytDa(M, key) { var a = key.slice(3), e = (M.youtube || []).filter(function (y) { return y.ok && y.art === a && istHeute(y.zeit); })[0]; return e ? e.zeit : ''; }
   function holen(u) { return fetch(BASIS + u + '?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
   function heute() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
   function zeit(s) { if (!s) return ''; var d = new Date(s); return ('0' + d.getDate()).slice(-2) + '.' + ('0' + (d.getMonth() + 1)).slice(-2) + '., ' + ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2) + ' Uhr'; }
@@ -7551,7 +7544,7 @@ window.ytLaden=function(){var $$=function(i){return document.getElementById(i)},
         if (x.nurNeu ? alter > x.nurNeu : (j.datum || (j.erstellt || '').slice(0, 10)) !== t) return;
         var src = BASIS + x.datei + '?v=' + encodeURIComponent(j.erstellt || '');
         var m = x.art === 'video' ? '<video class="spM" src="' + src + '" controls preload="metadata" playsinline></video>' : '<img class="spM' + (x.art === 'quer' ? ' quer' : '') + '" src="' + src + '" alt="">';
-        var pl = PL.map(function (p, k) { var da = istHeute(M[x.m[k]]); return '<label class="' + (da ? 'da' : '') + '"><input type="checkbox" data-p="' + p[0] + '"' + (da ? '' : ' checked') + '> ' + p[1] + (da ? ' <small>✓ schon ' + (M[x.m[k] + '_zeit'] ? M[x.m[k] + '_zeit'].slice(11, 16) : 'heute') + '</small>' : ' <small style="color:#d97706">fehlt</small>') + '</label>'; }).join('');
+        var pl = PL.map(function (p, k) { if (!x.m[k]) return ''; var yz = x.m[k].indexOf('yt_') === 0 ? ytDa(M, x.m[k]) : null; var da = yz !== null ? !!yz : istHeute(M[x.m[k]]); return '<label class="' + (da ? 'da' : '') + '"><input type="checkbox" data-p="' + p[0] + '"' + (da ? '' : ' checked') + '> ' + p[1] + (da ? ' <small>✓ schon ' + ((yz || M[x.m[k] + '_zeit']) ? (yz || M[x.m[k] + '_zeit']).slice(11, 16) : 'heute') + '</small>' : ' <small style="color:#d97706">fehlt</small>') + '</label>'; }).join('');
         html += '<div class="card" data-datei="' + x.datei + '" data-n="' + x.n + '"><div class="spK">' + m + '<div class="spT"><b>' + x.ic + ' ' + x.n + '</b> <span class="spZ">· erstellt ' + zeit(j.erstellt) + (j.probe ? ' · <b style="color:#d97706">Probe (von Hand neu erstellt)</b>' : '') + '</span>' +
           '<div class="spP">' + pl + '</div><textarea placeholder="Text leer lassen = Standardtext wie beim automatischen Posten"></textarea>' +
           '<div style="margin-top:8px"><button class="b" data-los="1">📤 Jetzt posten</button></div><div class="spS"></div></div></div></div>';
@@ -7565,7 +7558,7 @@ window.ytLaden=function(){var $$=function(i){return document.getElementById(i)},
     if (!tok) { S.textContent = '🔑 Noch kein GitHub-Schlüssel hinterlegt (unter 🎬 Videos ganz unten).'; return; }
     var z = [].slice.call(k.querySelectorAll('[data-p]')).filter(function (c) { return c.checked; }).map(function (c) { return c.dataset.p; });
     if (!z.length) { S.textContent = 'Bitte mindestens eine Plattform ankreuzen.'; return; }
-    var namen = z.map(function (p) { return { fb: 'Facebook', ig: 'Instagram', th: 'Threads' }[p]; }).join(', ');
+    var namen = z.map(function (p) { return { fb: 'Facebook', ig: 'Instagram', yt: 'YouTube' }[p]; }).join(', ');
     if (!confirm(k.dataset.n + ' jetzt auf ' + namen + ' posten?')) return;
     B.disabled = true; S.textContent = '⏳ Wird gestartet …';
     var H = { Authorization: 'Bearer ' + tok, Accept: 'application/vnd.github+json' }, st = Date.now();
