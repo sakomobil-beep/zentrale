@@ -2367,7 +2367,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>19.12.2026, 20:19 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>19.12.2026, 20:24 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2890,6 +2890,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>19.12.2026, 20:24 Uhr</b> – Neuer Ablauf „Wetterwissen 1–21 auf YouTube nachholen“ (wissen-nachholen.yml): lädt die alten Wetterwissen-Folgen 1–21 nachträglich auf YouTube, 3 pro Tag (täglich 22:40 Uhr, YouTube-Tageskontingent), Fortschritt in fb/wissen-yt.json, Push-Nachricht nach jedem Lauf. Erster Lauf sofort: Folgen 1–3 oben, 18 offen (fertig voraussichtlich ca. 25.12.).</li>
 <li><b>19.12.2026, 20:16 Uhr</b> – Videothek über YouTube (Website + App): Morgen-/Abend-/Special-Videos werden nicht mehr nach fb/archiv kopiert (ca. 13 MB/Tag gespart); der Player zeigt das Vorschaubild mit ▶ „Abspielen über YouTube“ und lädt erst beim Klick das Video (youtube-nocookie, Kennung aus fb/gepostet.json). Noch nicht hochgeladene Videos von heute laufen aus der aktuellen Datei. Vorschaubilder jetzt 540 px. Alte Kopien der letzten 7 Tage (ca. 75 MB) entfernt. Wetterwissen-Archiv (alle 26 Folgen) bleibt unverändert.</li>
 <li><b>19.12.2026, 19:55 Uhr</b> – Speicher (Schritt 2): Bei Code-Änderungen baut „Facebook-Vorhersage + Video“ kein neues Morgenvideo mehr (vorher 37× pro Woche je ca. 8 MB in der Versionsgeschichte); nur Daten/Bild werden aktualisiert. Das 7-Uhr-Video wird wie immer frisch gebaut. Probevideos bleiben vorerst unverändert, weil die Zentrale sie von dort anzeigt.</li>
 <li><b>19.12.2026, 19:23 Uhr</b> – Max/Regenbalken: Wortwahl natürlicher – bei wenig Regen „regnet es zeitweise leicht“ / „kann es leicht regnen“, bei Schnee „fallen zeitweise ein paar Flocken“ / „kann es ein paar Flocken geben“, bei Schauerwetter „kann es einen kurzen Schauer geben“ (statt „ein paar Tropfen sind wahrscheinlich/möglich“). Probe-Abendvideo ausgelöst.</li>
@@ -3383,6 +3384,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <li><b>📊 Modellmischung</b> – heute/morgen: ICON-D2 55 / ICON-EU 30 / ECMWF 10 / AROME 5; Tag 2–4: ICON-EU 40 / ECMWF-KI 30 / ICON global 30; ab Tag 5: UKMO 40 / ECMWF-KI 30 / ICON global 30; Wochenprognose-Tendenz aus denselben drei Modellen (Stand 19.12.2026).</li>
 <li><b>❄️ Frost-Regel</b> – 1 °C (2 °C ohne dichte Wolken/Wind): Bodenfrost möglich; 0 bis −1 °C: Frost möglich; unter −1 °C: Frost (seit 19.12.2026).</li>
 <li><b>📼 Videothek über YouTube</b> – Wettervideos der letzten 7 Tage spielen von YouTube (erst beim Klick geladen), keine Videokopien mehr im Repo; Wetterwissen-Folgen bleiben komplett auf der Website (seit 19.12.2026).</li>
+<li><b>▶️ Wetterwissen nachholen</b> – Folgen 1–21 kommen nach und nach auf YouTube (3 pro Tag, 22:40 Uhr), danach tut der Ablauf nichts mehr (seit 19.12.2026).</li>
 <li><b>💾 Speicher sparen</b> – Code-Änderungen erzeugen kein neues Morgenvideo mehr im Repo (seit 19.12.2026).</li>
 <li><b>🛡️ Wetter-Wächter</b> (17.12.2026, 11:21 Uhr): Übersicht im Reiter Technik › 🛡️ Wächter. prüft alle 30 Minuten Abläufe, Posts (7/12/19 Uhr) und Live-Daten, um 7:45 Uhr zusätzlich die Nachtbilanz (Max’ Nachtwerte gegen die Messung); nach jedem Post liest eine KI (Groq) Max’ Text gegen die Daten, die Stories prüft Gemini als Bild und meldet nur neue Probleme per Push. Nur Lesen, ändert nichts. <span class="tg">neu 17.12.</span></li>
 <li><b>Nacht-Check (19 Uhr) und Morgen-Check (7 Uhr) <i>(Morgen-Check ebenfalls aus; Nacht-Check am 18.12.2026, 21:37 Uhr ausgeschaltet)</i></b> (17.12.2026, 11:15 Uhr): Direkt vor dem Videobau werden die Messungen der Odenwald-Stationen mit der Vorhersage verglichen – kühlt das Tal abends schnell ab, sagt Max tiefere Nachtwerte; morgens passen „morgens/mittags“ und Reif-Glätte zur Messung. Große Korrekturen kommen als Push. <span class="tg">neu 17.12.</span></li>
