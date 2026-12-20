@@ -2367,7 +2367,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>20.12.2026, 17:36 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>20.12.2026, 20:47 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2890,6 +2890,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>20.12.2026, 20:45 Uhr</b> – Ausfallschutz für Wetterdaten (Kingman: Daten vor dem Post höchstens 30 Min alt): Open-Meteo-Reserve wird nur noch genommen, wenn sie höchstens 30 Minuten alt ist (vorher 2–6 Std.). Sonst holt sich Max frische DWD-Daten (MOSMIX/Messwerte über Bright Sky, kostenlos, ohne Limit) und rechnet damit weiter (neues om_ersatz.py; gilt für Posts, Videos, Odenwald-Stundenwerte und Glätte-Karte). Push-Nachricht, wenn der DWD einspringt. Anlass: 20.12. Abendvideo ausgefallen (Open-Meteo-Tageslimit, Reserve 2,8 Std. alt).</li>
 <li><b>20.12.2026, 17:40 Uhr</b> – Weihnachtswetter-Update auf Wunsch (Stand 20.12., aus der Max-Mischung von 12 Uhr): deutlich milder und nasser als am 19.12. – 24.12. 4–8°, einzelne Schauer; 25.12. 6–10°, vormittags Niesel; 26.12. 7–10°, wechselhaft; Schneedecke Tal und Höhen praktisch null. Neues Bild „Weihnachtswetter Odenwald 2026 Stand 20.12.jpg“ in Drive, nicht gepostet.</li>
 <li><b>20.12.2026, 08:06 Uhr</b> – Max: Regen-/Schauerzeiten heißen jetzt „am Morgen“ statt „am Vormittag“ (z. B. „Packt für den Morgen die Regenjacke ein“), damit es nicht mehr dem Regenbalken-Satz „ab vormittags trocken“ widerspricht. Probe-Morgenvideo ausgelöst.</li>
 <li><b>20.12.2026, 07:55 Uhr</b> – Max/Morgenvideo (Kingman: „redet komisch“): keine doppelte Überleitung mehr („Kommen wir zum Wetter für heute. Und wie wird es heute?“); Schauer-/Regenzeit im Heute-Satz entfällt, wenn die Regenbalken die Tageszeiten sagen (vorher „am Vormittag schauern“ vs. „ab vormittags trocken“); Temperaturverlauf endet auf „… und abends X Grad.“; Regentag-Tipp und Gruß „Tee kochen, Füße hoch“ nur, wenn auch Nachmittag/Abend nass sind; „Reif“ in der Frage nur bei höchstens 2 Grad am Morgen. Probe-Morgenvideo ausgelöst.</li>
@@ -3389,6 +3390,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <li><b>📼 Videothek über YouTube</b> – Wettervideos der letzten 7 Tage spielen von YouTube (erst beim Klick geladen), keine Videokopien mehr im Repo; Wetterwissen-Folgen bleiben komplett auf der Website (seit 19.12.2026).</li>
 <li><b>▶️ Wetterwissen nachholen</b> – Folgen 1–21 kommen nach und nach auf YouTube (3 pro Tag, 22:40 Uhr), danach tut der Ablauf nichts mehr (seit 19.12.2026).</li>
 <li><b>💾 Speicher sparen</b> – Code-Änderungen erzeugen kein neues Morgenvideo mehr im Repo (seit 19.12.2026).</li>
+<li><b>🛟 Ausfallschutz Wetterdaten</b> – Open-Meteo → Reserve (max. 30 Min) → frische DWD-Daten; Push bei DWD-Einsatz (seit 20.12.2026).</li>
 <li><b>🛡️ Wetter-Wächter</b> (17.12.2026, 11:21 Uhr): Übersicht im Reiter Technik › 🛡️ Wächter. prüft alle 30 Minuten Abläufe, Posts (7/12/19 Uhr) und Live-Daten, um 7:45 Uhr zusätzlich die Nachtbilanz (Max’ Nachtwerte gegen die Messung); nach jedem Post liest eine KI (Groq) Max’ Text gegen die Daten, die Stories prüft Gemini als Bild und meldet nur neue Probleme per Push. Nur Lesen, ändert nichts. <span class="tg">neu 17.12.</span></li>
 <li><b>Nacht-Check (19 Uhr) und Morgen-Check (7 Uhr) <i>(Morgen-Check ebenfalls aus; Nacht-Check am 18.12.2026, 21:37 Uhr ausgeschaltet)</i></b> (17.12.2026, 11:15 Uhr): Direkt vor dem Videobau werden die Messungen der Odenwald-Stationen mit der Vorhersage verglichen – kühlt das Tal abends schnell ab, sagt Max tiefere Nachtwerte; morgens passen „morgens/mittags“ und Reif-Glätte zur Messung. Große Korrekturen kommen als Push. <span class="tg">neu 17.12.</span></li>
 <li><b>Abend- und Nachthinweise passen zur kommenden Nacht</b> (17.12.2026, 09:16 Uhr): „abends klar und kalt“ und „Bodenfrost möglich“ sagt Max nur noch, wenn die kommende Nacht wirklich klar ist – nicht mehr wegen der vergangenen. <span class="tg">neu 17.12.</span></li>
