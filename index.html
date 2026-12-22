@@ -2367,7 +2367,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>22.12.2026, 20:54 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>22.12.2026, 21:21 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2892,6 +2892,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>22.12.2026, 21:21 Uhr</b> – Vorschau neu gebaut: wetter-badkoenig.de/vorschau/ ist jetzt eine Kopie der echten Website mit der neuen Vorhersageseite darin (so, wie sie nach dem Live-Schalten aussähe). Neu in „Bad König“: „Max fasst zusammen“ mit Hinweisen, Sicherheit an den Tageskacheln, „Der Tag in Abschnitten“, „Gut zu wissen“. Neu in „Odenwaldkreis“: Tage mit Tal- und Höhenwerten, Max-Zusammenfassung mit Hinweisen, Spalte „Hinweise“ je Ort, „Täler und Höhen im Vergleich“, „Gut zu wissen im Kreis“ (mit Schneehöhe Lützelbach). Karte, alle neun Orte und alle bisherigen Teile bleiben. Dazu behoben (nur in der Vorschau): Stundentabelle war am Handy rechts abgeschnitten. Der erste Entwurf (vorschau/vorhersage) ist gelöscht. Echte Website unverändert.</li>
 <li><b>22.12.2026, 20:54 Uhr</b> – Vorschauseite für die neue Vorhersageseite angelegt: wetter-badkoenig.de/vorschau/vorhersage/ (zwei getrennte Ansichten „Bad König“ und „Odenwaldkreis“, Tage antippbar, speist sich aus den fertigen Max-Daten, für Suchmaschinen gesperrt). Nur zum Ansehen – an der echten Website ist nichts geändert.</li>
 <li><b>22.12.2026, 19:50 Uhr</b> – Wetter-Wächter: externe KI-Prüfung der Texte und Story-Bilder (Groq/Gemini) ausgeschaltet (Kingman: Meldungen stimmten zu oft nicht, z. B. Tal-Tiefstwert „−1 bis 1 Grad“ gegen den Tageswert 2 Grad verglichen). Die festen Prüfungen bleiben an: fehlgeschlagene/hängende Abläufe, fehlende Posts, Datenfrische, alte Orts-Messwerte, Nachtbilanz.</li>
 <li><b>22.12.2026, 14:15 Uhr</b> – Weihnachtsgruß für den 24.12. eingeplant (von Kingman freigegeben): neuer Ablauf „Weihnachtsgruß 24.12.“ (weihnachtsgruss.yml + weihnachtsgruss_post.py). 10:00 Uhr: Video mit Max wird frisch gebaut (aktueller Wettersatz; bei Fehler oder fehlender Stimme das geprüfte Video vom 22.12.) und auf Facebook, Instagram und YouTube gepostet. 17:00 Uhr: Grußkarte (fb/weihnachtskarte.jpg) auf Facebook und Instagram. Zwei Weckrufe bei cron-job.org („Weihnachtsgruss Video Weckruf“ 9138103, „Weihnachtsgruss Karte Weckruf“ 9138109), GitHub-Zeitplan als Rückfall. Schutz: nur am 24.12.2026, je Teil nur einmal; Push-Nachricht mit Ergebnis.</li>
