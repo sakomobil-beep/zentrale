@@ -2367,7 +2367,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>20.12.2026, 21:04 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>22.12.2026, 13:38 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2891,6 +2891,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>22.12.2026, 13:38 Uhr</b> – Website-Check (14 Seiten, Rechner + Handy: technisch ohne Fehler) und fünf Korrekturen: (1) Wetterwort/Symbol „neblig“ nur noch, wenn die gemeinsame Nebel-Einstufung „wahrscheinlich“ sagt – sonst nach Sonnenstunden (Posts, Bilder, Videos); (2) Posts nennen „mehrere Wettermodelle“ statt „vier“; (3) El-Niño-Seite auf Stand 22.12. (NOAA 10.12.: Chance historisch 25 %, WMO 3.12., neue Rekorde vor Südamerika, JMA Dezember, neue Quellen); (4) favicon.ico ergänzt; (5) Website-Stand aktualisiert. Probe-Morgenvideo ausgelöst.</li>
 <li><b>20.12.2026, 21:04 Uhr</b> – Neuer Weckruf bei cron-job.org „Wochenprognose Weckruf“ (Job 9125502, sonntags 20:05 Uhr, startet wochen-prognose.yml mit probe=false). Anlass: Die Wochenprognose am 20.12. lief nicht (GitHub-Zeitplan hat nicht ausgelöst). Schutz gegen Doppelpost: Der Ablauf hört auf, wenn die Wochenprognose heute schon gepostet ist.</li>
 <li><b>20.12.2026, 20:45 Uhr</b> – Ausfallschutz für Wetterdaten (Kingman: Daten vor dem Post höchstens 30 Min alt): Open-Meteo-Reserve wird nur noch genommen, wenn sie höchstens 30 Minuten alt ist (vorher 2–6 Std.). Sonst holt sich Max frische DWD-Daten (MOSMIX/Messwerte über Bright Sky, kostenlos, ohne Limit) und rechnet damit weiter (neues om_ersatz.py; gilt für Posts, Videos, Odenwald-Stundenwerte und Glätte-Karte). Push-Nachricht, wenn der DWD einspringt. Anlass: 20.12. Abendvideo ausgefallen (Open-Meteo-Tageslimit, Reserve 2,8 Std. alt).</li>
 <li><b>20.12.2026, 17:40 Uhr</b> – Weihnachtswetter-Update auf Wunsch (Stand 20.12., aus der Max-Mischung von 12 Uhr): deutlich milder und nasser als am 19.12. – 24.12. 4–8°, einzelne Schauer; 25.12. 6–10°, vormittags Niesel; 26.12. 7–10°, wechselhaft; Schneedecke Tal und Höhen praktisch null. Neues Bild „Weihnachtswetter Odenwald 2026 Stand 20.12.jpg“ in Drive, nicht gepostet.</li>
@@ -3398,6 +3399,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <li><b>Abend- und Nachthinweise passen zur kommenden Nacht</b> (17.12.2026, 09:16 Uhr): „abends klar und kalt“ und „Bodenfrost möglich“ sagt Max nur noch, wenn die kommende Nacht wirklich klar ist – nicht mehr wegen der vergangenen. <span class="tg">neu 17.12.</span></li>
 <li><b>Modellgewichte 55/30/10/5</b> (19.12.2026, 13:43 Uhr): Max mischt für heute und morgen ICON-D2 55 %, ICON-EU 30 %, ECMWF 10 %, AROME 5 %. <span class="tg">neu 19.12.</span></li>
 <li><b>Kaltluftsee prozentual</b> <i>(am 18.12.2026, 21:31 Uhr wieder abgeschaltet)</i> (18.12.2026, 12:36 Uhr): Max rechnet in den Tälern je nach Wolken und Wind 10 bis 70 % eines Kaltluftsees (−3 Grad) in die Nachtwerte ein. <span class="tg">neu 18.12.</span></li>
+<li><b>Nebel nur nach Einstufung</b> – „neblig“ sagt und zeigt Max nur, wenn Nebel wahrscheinlich ist (22.12.2026, 13:38 Uhr).</li>
 <li><b>Stimmiger Text</b> – keine doppelte Überleitung, Regenzeiten nur einmal (Regenbalken), Tipp und Gruß passend zum Nachmittag, Reif nur bei Kälte (20.12.2026, 07:55 Uhr).</li>
 <li><b>Regen nach Tageszeiten</b> – bei den Regenbalken sagt Max morgens/vormittags/mittags/nachmittags/abends, ob Regen wahrscheinlich, möglich oder es trocken ist – ohne Prozentzahl (19.12.2026, 19:17 Uhr).</li>
 <li><b>Frost-Wortwahl</b> – Max sagt bei 1 Grad (2 Grad ohne dichte Wolken/Wind) „Bodenfrost möglich“, bei 0 bis −1 „Frost möglich“, darunter Frost (19.12.2026, 14:00 Uhr).</li>
