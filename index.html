@@ -2367,7 +2367,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>24.12.2026, 10:25 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>24.12.2026, 17:21 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2892,6 +2892,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>24.12.2026, 17:21 Uhr</b> – Open-Meteo über Cloudflare vorbereitet (von Kingman gewünscht): Alle Abläufe können die Vorhersage zuerst über einen eigenen Cloudflare-Worker holen, dann direkt, dann DWD-Ausfallschutz (om_weg.py, cloudflare/open-meteo.js). Noch nicht aktiv: Worker und Kennwort OM_KEY fehlen noch, bis dahin läuft alles wie bisher. Außerdem: Weihnachtskarte um 17:01 Uhr auf Facebook und Instagram gepostet.</li>
 <li><b>24.12.2026, 10:25 Uhr</b> – Weihnachtsgruß-Video mit Max um 10:02 Uhr automatisch gepostet und geprüft: Facebook, Instagram und YouTube haben den Post angenommen. Die Weihnachtskarte folgt um 17 Uhr (Facebook + Instagram).</li>
 <li><b>23.12.2026, 21:02 Uhr</b> – Themenseiten aktualisiert (Stand 23.12.2026). <i>El Niño</i>: neuer Wochenrekord +3,6 °C im Niño-3.4-Gebiet (Wochen um den 9. und 16.12.) und Rekord beim Dreimonatswert ONI (+2,73 °C, Sep.–Nov.), beide direkt in den NOAA-Dateien geprüft; Kachel, Zeitleiste, Vergleichstabelle und Quellen angepasst. <i>Polarwirbel</i> (Stand war 26.11.): Einleitung, Lage-Absatz und Kasten auf heute gebracht, fünf neue Zeitleisten-Einträge (28.11. bis 22.12.: Wirbel wieder stark, Kälte Mitte Dezember blieb aus, Langfristrechnung zeigt für Januar deutliche Schwächung), Odenwald-Kacheln auf Januar/Februar umgestellt, neue Quellen. Max-Videos auf den Seiten unverändert.</li>
 <li><b>23.12.2026, 20:41 Uhr</b> – „Aktuell Odenwald“ live nachgebessert (von Kingman nach der Vorschau freigegeben): Kartensymbole zeigen Regen, wenn „Max sagt“ für den Ort Regen meldet (beide nutzen jetzt die Netatmo-Regenmesser; in der Zeitreise unverändert); Satz unter 10 Grad „Die höchste Temperatur gibt es gerade in …“; „Verlauf heute“ am Rechner offen rechts unter „Wetter an meinem Ort“ (am Handy weiter eingeklappt); Hinweis „Meterangabe = Höhe der Messstation“ unter der Rangliste. Vorschauseite wieder gelöscht.</li>
