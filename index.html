@@ -2367,7 +2367,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>24.12.2026, 17:29 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>24.12.2026, 17:32 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2891,6 +2891,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>24.12.2026, 17:32 Uhr</b> – Cloudflare-Worker „open-meteo“ angelegt und bereitgestellt (open-meteo.sakomobil.workers.dev). Er lässt ohne Kennwort niemanden durch. Es fehlt nur noch das Kennwort OM_KEY bei Cloudflare und GitHub, bis dahin fragen die Abläufe wie bisher direkt.</li>
 <li><b>24.12.2026, 17:29 Uhr</b> – Aufgeräumt (mit Kingmans Ja): Ablauf „Weihnachtsgruß 24.12.“ bei GitHub und die beiden Weckrufe „Weihnachtsgruss Video“ und „Weihnachtsgruss Karte“ bei cron-job.org gelöscht, Zeile in „Abläufe & Weckrufe“ entfernt. Die Skripte für Video und Karte bleiben als Vorlage fürs nächste Jahr. Die Posts bleiben online.</li>
 <li><b>24.12.2026, 17:21 Uhr</b> – Open-Meteo über Cloudflare vorbereitet (von Kingman gewünscht): Alle Abläufe können die Vorhersage zuerst über einen eigenen Cloudflare-Worker holen, dann direkt, dann DWD-Ausfallschutz (om_weg.py, cloudflare/open-meteo.js). Noch nicht aktiv: Worker und Kennwort OM_KEY fehlen noch, bis dahin läuft alles wie bisher. Außerdem: Weihnachtskarte um 17:01 Uhr auf Facebook und Instagram gepostet.</li>
 <li><b>24.12.2026, 10:25 Uhr</b> – Weihnachtsgruß-Video mit Max um 10:02 Uhr automatisch gepostet und geprüft: Facebook, Instagram und YouTube haben den Post angenommen. Die Weihnachtskarte folgt um 17 Uhr (Facebook + Instagram).</li>
