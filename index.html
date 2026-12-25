@@ -2367,7 +2367,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>25.12.2026, 22:20 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>25.12.2026, 22:32 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2891,6 +2891,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>25.12.2026, 22:32 Uhr</b> – Startseite: Sternenhimmel-Kachel ist auf Wunsch von Kingman wieder da, jetzt unter dem Tageslicht-Zähler. Beide am Rechner etwas kompakter, damit sie mit dem Pollenflug in die Spalte passen. Planeten und Ereignisse werden wieder stündlich berechnet (himmel.py). Außerdem behoben: Auf Tablet-Breite waren diese Kacheln unsichtbar.</li>
 <li><b>25.12.2026, 22:17 Uhr</b> – Startseite: <b>Tageslicht-Zähler</b> statt Sternenhimmel-Ampel unter dem Pollenflug (Wunsch von Kingman). Zeigt das Plus an Tageslicht seit dem kürzesten Tag, getrennt nach abends und morgens, Balken bis zum längsten Tag am 21.6., Tageslänge heute, Unterschied zu morgen, Sonnenuntergang. Ab dem 21.6. zählt er rückwärts bis zum 21.12. Wird nur berechnet, keine Abfrage. Die Planeten-Berechnung (himmel.py) läuft nicht mehr mit; die alte Kachel ist im Repo unter .github/archiv gesichert.</li>
 <li><b>24.12.2026, 17:43 Uhr</b> – Open-Meteo über Cloudflare ist aktiv: Kingman hat das Kennwort OM_KEY bei Cloudflare und GitHub hinterlegt, Testläufe „Widget-Daten“ und „Vorhersage lernen“ holen ihre Vorhersagen über den Worker „open-meteo“.</li>
 <li><b>24.12.2026, 17:32 Uhr</b> – Cloudflare-Worker „open-meteo“ angelegt und bereitgestellt (open-meteo.sakomobil.workers.dev). Er lässt ohne Kennwort niemanden durch. Es fehlt nur noch das Kennwort OM_KEY bei Cloudflare und GitHub, bis dahin fragen die Abläufe wie bisher direkt.</li>
@@ -3404,7 +3405,8 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <li><b>Tafel HEUTE: Tiefstwert der kommenden Nacht</b> (05.12.2026, 00:45 Uhr): Im Morgenvideo zeigt die Tafel HEUTE als Tiefstwert die kommende Nacht (heute auf morgen), wie Website und Karten.</li>
 <li><b>Schneehöhe vom DWD im Morgenvideo</b> (04.12.2026, 21:52 Uhr): Liegt im Odenwald Schnee, sagt Max im Teil HEUTE z. B. „Laut Wetterdienst lagen heute früh in Vielbrunn 7 Zentimeter Schnee, in Beerfelden 5.“ (DWD-Stationen, 7 Uhr). Ohne Schnee kein Satz.</li>
 <li><b>🏔️ Kaltluftsee <i>(am 18.12.2026, 21:49 Uhr entfernt)</i> &amp; 🌿 Pollenflug auf der Startseite</b> (17.12.2026, 15:28 Uhr): in der Videospalte unter den (jetzt schmalen) Videokacheln – Tal gegen Höhe live und DWD-Pollenflug Rhein-Main. <span class="tg">neu 17.12.</span></li>
-<li><b>☀️ Tageslicht-Zähler auf der Startseite</b> (25.12.2026, 22:17 Uhr): unter dem Pollenflug – wie viel länger es seit dem kürzesten Tag hell ist, abends und morgens getrennt, mit Balken bis zum 21.6.; danach rückwärts bis zum 21.12. Ersetzt die Sternenhimmel-Ampel (18.–25.12.). <span class="tg">neu 25.12.</span></li>
+<li><b>☀️ Tageslicht-Zähler auf der Startseite</b> (25.12.2026, 22:17 Uhr): unter dem Pollenflug – wie viel länger es seit dem kürzesten Tag hell ist, abends und morgens getrennt, mit Balken bis zum 21.6.; danach rückwärts bis zum 21.12. <span class="tg">neu 25.12.</span></li>
+<li><b>🔭 Sternenhimmel-Ampel auf der Startseite</b> (18.12.2026, seit 25.12. unter dem Tageslicht-Zähler): lohnt sich heute Nacht ein Blick in den Himmel? Wolken, Mond, Planeten, nächste Ereignisse.</li>
 <li><b>📊 Modellmischung</b> – heute/morgen: ICON-D2 55 / ICON-EU 30 / ECMWF 10 / AROME 5; Tag 2–4: ICON-EU 40 / ECMWF-KI 30 / ICON global 30; ab Tag 5: UKMO 40 / ECMWF-KI 30 / ICON global 30; Wochenprognose-Tendenz aus denselben drei Modellen (Stand 19.12.2026).</li>
 <li><b>❄️ Frost-Regel</b> – 1 °C (2 °C ohne dichte Wolken/Wind): Bodenfrost möglich; 0 bis −1 °C: Frost möglich; unter −1 °C: Frost (seit 19.12.2026).</li>
 <li><b>📼 Videothek über YouTube</b> – Wettervideos der letzten 7 Tage spielen von YouTube (erst beim Klick geladen), keine Videokopien mehr im Repo; Wetterwissen-Folgen bleiben komplett auf der Website (seit 19.12.2026).</li>
