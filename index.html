@@ -2367,7 +2367,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>25.12.2026, 22:34 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>26.12.2026, 09:27 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2891,6 +2891,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>26.12.2026, 09:27 Uhr</b> – Website, Tab „Winterprognose“ auf Stand 26.12.2026 gebracht: DWD-Ausblick neu dabei (61 % zu warmer Winter, 65 % zu warmer Spätwinter), ECMWF, NOAA und Niederschlag aktualisiert, El-Niño-Werte erneuert, Polarwirbel mit Störung im November und möglicher neuer Störung Mitte/Ende Januar, Dezember mit Messwerten der eigenen Station, Quellen erneuert.</li>
 <li><b>25.12.2026, 22:32 Uhr</b> – Startseite: Sternenhimmel-Kachel ist auf Wunsch von Kingman wieder da, jetzt unter dem Tageslicht-Zähler. Beide am Rechner etwas kompakter, damit sie mit dem Pollenflug in die Spalte passen. Planeten und Ereignisse werden wieder stündlich berechnet (himmel.py). Außerdem behoben: Auf Tablet-Breite waren diese Kacheln unsichtbar.</li>
 <li><b>25.12.2026, 22:17 Uhr</b> – Startseite: <b>Tageslicht-Zähler</b> statt Sternenhimmel-Ampel unter dem Pollenflug (Wunsch von Kingman). Zeigt das Plus an Tageslicht seit dem kürzesten Tag, getrennt nach abends und morgens, Balken bis zum längsten Tag am 21.6., Tageslänge heute, Unterschied zu morgen, Sonnenuntergang. Ab dem 21.6. zählt er rückwärts bis zum 21.12. Wird nur berechnet, keine Abfrage. Die Planeten-Berechnung (himmel.py) läuft nicht mehr mit; die alte Kachel ist im Repo unter .github/archiv gesichert.</li>
 <li><b>24.12.2026, 17:43 Uhr</b> – Open-Meteo über Cloudflare ist aktiv: Kingman hat das Kennwort OM_KEY bei Cloudflare und GitHub hinterlegt, Testläufe „Widget-Daten“ und „Vorhersage lernen“ holen ihre Vorhersagen über den Worker „open-meteo“.</li>
