@@ -2367,7 +2367,7 @@ body.dark .wktip.ok{background:#0b3b2e;color:#9fe1cb}body.dark .wktip.warn{backg
   <button class="nW" data-p="notes" data-p2="ideen">📝 Notizen &amp; Ideen</button>
   <button class="nW" data-p="fehler">🚨 Fehlermeldungen <span id="feBadge" style="display:none;background:#d2261b;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px"></span></button>
   <button class="nW" data-p="sich">💾 Sicherung</button>
-  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>31.12.2026, 20:03 Uhr</b></div>
+  <div id="zStand" style="font-size:11px;opacity:.7;padding:0 2px 6px;line-height:1.35">Zentrale-Stand:<br><b>01.01.2027, 17:55 Uhr</b></div>
   <button id="dmBtn" onclick="dmToggle()">🌙 Dunkel</button>
   <div id="fsBox"><div class="fst" id="fsSt"></div><button id="fsBtn" hidden></button></div>
 </nav>
@@ -2763,7 +2763,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <li>Historie mit Tageszusammenfassung und Tagesdiagramm; Statistik mit Regen-Jahressumme, Frost-Statistik, „Temperatur je Monat“; Klima-Tab</li>
 <li>Eigenes Wetterarchiv (data/archiv): Tageswerte seit 01.01.2026 (01.–19.01. von IBADKN32), Stundenwerte seit 20.01.2026, jede Nacht um 0:15 Uhr ergänzt; Sicherung in der Zentrale unter „💾 Sicherung“</li>
 <li>Luftdruck seit 05.11.2026 mit +5,4 hPa kalibriert, ältere Werte rückwirkend korrigiert</li>
-<li>Station (Bresser 8-in-1), Solarwetter (Sonnenwind, Polarlicht-Karte in %, auch im Dark Mode lesbar), Winterprognose 2026/27, Webcams (laden erst auf Klick)</li>
+<li>Station (Bresser 8-in-1), Solarwetter (Sonnenwind, Polarlicht-Karte in %, auch im Dark Mode lesbar), Winterprognose 2026/27, Webcams (11 Kameras, auch Höhenlagen wie Trommturm und Kreidacher Höhe zum Schnee-Check; laden erst auf Klick)</li>
 <li>Themen-Zeile unter dem Hauptmenü: Glätte-Karte (neu, erster Punkt), Solarwetter, Winterprognose, El Niño, Polarwirbel, Vulkane, Sommer 2026 – alle als Reiter ohne Seitenwechsel (30.11.2026, 22:55 Uhr) <span class="tg">neu 30.11.</span></li>
 </ul>
 </div>
@@ -2891,6 +2891,7 @@ function bdkngKopie(){var c=document.getElementById("bdkngCode").value,ok=functi
 <div class="card" style="grid-column:1/-1">
 <h3 style="margin-top:0">📜 Änderungsprotokoll</h3>
 <p style="margin:0 0 6px;opacity:.8">Alle Änderungen mit Datum und Uhrzeit, neueste oben.</p><ul>
+<li><b>01.01.2027, 17:55 Uhr</b> – Webcams: Höchst-Hetschbach und Lindenfels waren offline (bei Windy nicht mehr einbettbar) und sind raus. Neu: Rimbach – Trommturm (610 m), Oberzent – Raubacher Höhe, Wald-Michelbach – Erlebnishöhe (Kreidacher Höhe), Melibokus, Mudau und Michelstadt – Südwest. Jetzt 11 Kameras, auch in Höhenlagen zum Schnee-Check.</li>
 <li><b>31.12.2026, 20:03 Uhr</b> – DWD-Warn-Ablauf repariert: Am 31.12. wurde die Stufe-2-Warnung (schwere Sturmböen) doppelt auf Facebook/Instagram gepostet. Ursache: Der Handy-Push änderte app/push.json, die nicht mitgespeichert wurde und das Speichern blockierte – der Merkzettel „schon gepostet“ ging verloren, der nächste Lauf postete erneut. Jetzt wird app/ mitgespeichert und alle Speicher-Schritte legen fremde Änderungen kurz beiseite (autostash).</li>
 <li><b>31.12.2026, 08:53 Uhr</b> – Max (gemütliches Studio): die Kerze im Glas auf dem Tisch flackert jetzt wie echtes Licht (Flamme und Schein ändern sich ständig, wie beim Adventskranz).</li>
 <li><b>31.12.2026, 08:26 Uhr</b> – Max (Studio für Abendvideo, Wochenausblick, Rückblicke): ab 1.1.2027 gemütlicher außerhalb der Weihnachtsdeko – Stehlampe mit warmem Lichtschein rechts, große Zimmerpflanze links, Kingmans Schlossplatz-Gemälde gerahmt an der Wand, auf dem Tisch Laptop und Kerze im Glas statt Notizzettel (Modul studio_gemuetlich.py). Probevideos zeigen es schon jetzt.</li>
